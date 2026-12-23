@@ -1,0 +1,5 @@
+:root { font-family: system-ui, sans-serif; background: var(--r-ground); color: var(--r-ink); }
+body { margin: 0; }
+#app { max-width: 56rem; margin: auto; padding: 2rem; }
+button { font: inherit; color: var(--r-ink); background: var(--r-panel); border: 2px solid var(--r-line); border-radius: 1rem; min-height: 64px; padding: 1rem; margin: .5rem; cursor: pointer; }
+button:focus-visible { outline: 3px solid var(--r-focus-ring); outline-offset: 3px; }

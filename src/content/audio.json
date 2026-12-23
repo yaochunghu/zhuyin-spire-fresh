@@ -1,0 +1,1277 @@
+{
+  "c.ab_m001.desc": {
+    "file": "audio/teacher/c.ab_m001.desc.mp3",
+    "text": "打三點，數兩顆星。",
+    "kind": "teacher"
+  },
+  "c.ab_m001.name": {
+    "file": "audio/teacher/c.ab_m001.name.mp3",
+    "text": "摘星擊",
+    "kind": "teacher"
+  },
+  "c.ab_m002.desc": {
+    "file": "audio/teacher/c.ab_m002.desc.mp3",
+    "text": "擋四點，數兩顆星。",
+    "kind": "teacher"
+  },
+  "c.ab_m002.name": {
+    "file": "audio/teacher/c.ab_m002.name.mp3",
+    "text": "星光盾",
+    "kind": "teacher"
+  },
+  "c.ab_m003.desc": {
+    "file": "audio/teacher/c.ab_m003.desc.mp3",
+    "text": "打五點。用一個星座，再打五點。",
+    "kind": "teacher"
+  },
+  "c.ab_m003.name": {
+    "file": "audio/teacher/c.ab_m003.name.mp3",
+    "text": "十星閃",
+    "kind": "teacher"
+  },
+  "c.ab_m004.desc": {
+    "file": "audio/teacher/c.ab_m004.desc.mp3",
+    "text": "把星星補到十，最多補五顆。這場只用一次。",
+    "kind": "teacher"
+  },
+  "c.ab_m004.name": {
+    "file": "audio/teacher/c.ab_m004.name.mp3",
+    "text": "湊十訣",
+    "kind": "teacher"
+  },
+  "c.ab_m005.desc": {
+    "file": "audio/teacher/c.ab_m005.desc.mp3",
+    "text": "打兩次，每次兩點。數兩顆星。",
+    "kind": "teacher"
+  },
+  "c.ab_m005.name": {
+    "file": "audio/teacher/c.ab_m005.name.mp3",
+    "text": "雙星連閃",
+    "kind": "teacher"
+  },
+  "c.ab_m006.desc": {
+    "file": "audio/teacher/c.ab_m006.desc.mp3",
+    "text": "數五顆星，抽一張牌。",
+    "kind": "teacher"
+  },
+  "c.ab_m006.name": {
+    "file": "audio/teacher/c.ab_m006.name.mp3",
+    "text": "大摘星",
+    "kind": "teacher"
+  },
+  "c.ab_m009.desc": {
+    "file": "audio/teacher/c.ab_m009.desc.mp3",
+    "text": "打兩點，加兩回合易傷，數一顆星。",
+    "kind": "teacher"
+  },
+  "c.ab_m009.name": {
+    "file": "audio/teacher/c.ab_m009.name.mp3",
+    "text": "看準一指",
+    "kind": "teacher"
+  },
+  "c.ab_m011.desc": {
+    "file": "audio/teacher/c.ab_m011.desc.mp3",
+    "text": "抽一張牌，數一顆星。",
+    "kind": "teacher"
+  },
+  "c.ab_m011.name": {
+    "file": "audio/teacher/c.ab_m011.name.mp3",
+    "text": "數數步",
+    "kind": "teacher"
+  },
+  "c.bo.desc": {
+    "file": "audio/teacher/c.bo.desc.mp3",
+    "text": "打三點。這是基本招。",
+    "kind": "teacher"
+  },
+  "c.bo.name": {
+    "file": "audio/teacher/c.bo.name.mp3",
+    "text": "音波擊",
+    "kind": "teacher"
+  },
+  "c.ge.desc": {
+    "file": "audio/teacher/c.ge.desc.mp3",
+    "text": "打六點。",
+    "kind": "teacher"
+  },
+  "c.ge.name": {
+    "file": "audio/teacher/c.ge.name.mp3",
+    "text": "響亮一擊",
+    "kind": "teacher"
+  },
+  "c.he.desc": {
+    "file": "audio/teacher/c.he.desc.mp3",
+    "text": "打兩點，加兩回合易傷。",
+    "kind": "teacher"
+  },
+  "c.he.name": {
+    "file": "audio/teacher/c.he.name.mp3",
+    "text": "弱點標記",
+    "kind": "teacher"
+  },
+  "c.ke.desc": {
+    "file": "audio/teacher/c.ke.desc.mp3",
+    "text": "擋七點。",
+    "kind": "teacher"
+  },
+  "c.ke.name": {
+    "file": "audio/teacher/c.ke.name.mp3",
+    "text": "厚實音牆",
+    "kind": "teacher"
+  },
+  "c.le.desc": {
+    "file": "audio/teacher/c.le.desc.mp3",
+    "text": "抽兩張牌。",
+    "kind": "teacher"
+  },
+  "c.le.name": {
+    "file": "audio/teacher/c.le.name.mp3",
+    "text": "翻譜",
+    "kind": "teacher"
+  },
+  "c.mo.desc": {
+    "file": "audio/teacher/c.mo.desc.mp3",
+    "text": "擋四點。",
+    "kind": "teacher"
+  },
+  "c.mo.name": {
+    "file": "audio/teacher/c.mo.name.mp3",
+    "text": "音波盾",
+    "kind": "teacher"
+  },
+  "c.po.desc": {
+    "file": "audio/teacher/c.po.desc.mp3",
+    "text": "打五點，加兩回合易傷。",
+    "kind": "teacher"
+  },
+  "c.po.name": {
+    "file": "audio/teacher/c.po.name.mp3",
+    "text": "破綻震",
+    "kind": "teacher"
+  },
+  "c.te.desc": {
+    "file": "audio/teacher/c.te.desc.mp3",
+    "text": "打兩次，每次兩點。這是基本招。",
+    "kind": "teacher"
+  },
+  "c.te.name": {
+    "file": "audio/teacher/c.te.name.mp3",
+    "text": "雙拍連擊",
+    "kind": "teacher"
+  },
+  "ui.click": {
+    "file": "audio/sfx/click_A.mp3",
+    "text": "",
+    "kind": "sfx"
+  },
+  "map.step": {
+    "file": "audio/sfx/mapStep_A.mp3",
+    "text": "",
+    "kind": "sfx"
+  },
+  "card.play": {
+    "file": "audio/sfx/cardPlay_A.mp3",
+    "text": "",
+    "kind": "sfx"
+  },
+  "cast.open": {
+    "file": "audio/sfx/listenOpen_A.mp3",
+    "text": "",
+    "kind": "sfx"
+  },
+  "cast.token": {
+    "file": "audio/sfx/spellKey_A.mp3",
+    "text": "",
+    "kind": "sfx"
+  },
+  "cast.correct": {
+    "file": "audio/sfx/castOk_A.mp3",
+    "text": "",
+    "kind": "sfx"
+  },
+  "cast.wrong": {
+    "file": "audio/sfx/fizzle_A.mp3",
+    "text": "",
+    "kind": "sfx"
+  },
+  "combat.hit": {
+    "file": "audio/sfx/hit_A.mp3",
+    "text": "",
+    "kind": "sfx"
+  },
+  "combat.block": {
+    "file": "audio/sfx/block_A.mp3",
+    "text": "",
+    "kind": "sfx"
+  },
+  "enemy.poof": {
+    "file": "audio/sfx/monsterPoof_A.mp3",
+    "text": "",
+    "kind": "sfx"
+  },
+  "boss.intro": {
+    "file": "audio/sfx/bossIntro_A.mp3",
+    "text": "",
+    "kind": "sfx"
+  },
+  "rest.heal": {
+    "file": "audio/sfx/heal_A.mp3",
+    "text": "",
+    "kind": "sfx"
+  },
+  "stars.gain": {
+    "file": "audio/sfx/ding_A.mp3",
+    "text": "",
+    "kind": "sfx"
+  },
+  "run.win": {
+    "file": "audio/sfx/win_A.mp3",
+    "text": "",
+    "kind": "sfx"
+  },
+  "run.faint": {
+    "file": "audio/sfx/heroFaint_A.mp3",
+    "text": "",
+    "kind": "sfx"
+  },
+  "w.numbers.000": {
+    "file": "audio/teacher/numbers.000.mp3",
+    "text": "八",
+    "kind": "teacher"
+  },
+  "w.family.001": {
+    "file": "audio/teacher/family.001.mp3",
+    "text": "爸爸",
+    "kind": "teacher"
+  },
+  "w.core.003": {
+    "file": "audio/teacher/core.003.mp3",
+    "text": "把",
+    "kind": "teacher"
+  },
+  "w.core.004": {
+    "file": "audio/teacher/core.004.mp3",
+    "text": "白",
+    "kind": "teacher"
+  },
+  "w.core.008": {
+    "file": "audio/teacher/core.008.mp3",
+    "text": "幫",
+    "kind": "teacher"
+  },
+  "w.food.009": {
+    "file": "audio/teacher/food.009.mp3",
+    "text": "包",
+    "kind": "teacher"
+  },
+  "w.core.010": {
+    "file": "audio/teacher/core.010.mp3",
+    "text": "寶",
+    "kind": "teacher"
+  },
+  "w.family.011": {
+    "file": "audio/teacher/family.011.mp3",
+    "text": "寶寶",
+    "kind": "teacher"
+  },
+  "w.home.014": {
+    "file": "audio/teacher/home.014.mp3",
+    "text": "杯子",
+    "kind": "teacher"
+  },
+  "w.core.015": {
+    "file": "audio/teacher/core.015.mp3",
+    "text": "北",
+    "kind": "teacher"
+  },
+  "w.body.018": {
+    "file": "audio/teacher/body.018.mp3",
+    "text": "鼻子",
+    "kind": "teacher"
+  },
+  "w.core.019": {
+    "file": "audio/teacher/core.019.mp3",
+    "text": "比",
+    "kind": "teacher"
+  },
+  "w.school.020": {
+    "file": "audio/teacher/school.020.mp3",
+    "text": "筆",
+    "kind": "teacher"
+  },
+  "w.core.021": {
+    "file": "audio/teacher/core.021.mp3",
+    "text": "必",
+    "kind": "teacher"
+  },
+  "w.core.022": {
+    "file": "audio/teacher/core.022.mp3",
+    "text": "邊",
+    "kind": "teacher"
+  },
+  "w.core.023": {
+    "file": "audio/teacher/core.023.mp3",
+    "text": "變",
+    "kind": "teacher"
+  },
+  "w.core.025": {
+    "file": "audio/teacher/core.025.mp3",
+    "text": "別",
+    "kind": "teacher"
+  },
+  "w.food.026": {
+    "file": "audio/teacher/food.026.mp3",
+    "text": "冰",
+    "kind": "teacher"
+  },
+  "w.core.032": {
+    "file": "audio/teacher/core.032.mp3",
+    "text": "不",
+    "kind": "teacher"
+  },
+  "w.home.033": {
+    "file": "audio/teacher/home.033.mp3",
+    "text": "布",
+    "kind": "teacher"
+  },
+  "w.core.035": {
+    "file": "audio/teacher/core.035.mp3",
+    "text": "部",
+    "kind": "teacher"
+  },
+  "w.core.041": {
+    "file": "audio/teacher/core.041.mp3",
+    "text": "爆",
+    "kind": "teacher"
+  },
+  "w.core.049": {
+    "file": "audio/teacher/core.049.mp3",
+    "text": "兵",
+    "kind": "teacher"
+  },
+  "w.core.051": {
+    "file": "audio/teacher/core.051.mp3",
+    "text": "博",
+    "kind": "teacher"
+  },
+  "w.park.094": {
+    "file": "audio/teacher/park.094.mp3",
+    "text": "爬",
+    "kind": "teacher"
+  },
+  "w.core.095": {
+    "file": "audio/teacher/core.095.mp3",
+    "text": "怕",
+    "kind": "teacher"
+  },
+  "w.core.096": {
+    "file": "audio/teacher/core.096.mp3",
+    "text": "拍",
+    "kind": "teacher"
+  },
+  "w.core.097": {
+    "file": "audio/teacher/core.097.mp3",
+    "text": "排",
+    "kind": "teacher"
+  },
+  "w.core.098": {
+    "file": "audio/teacher/core.098.mp3",
+    "text": "牌",
+    "kind": "teacher"
+  },
+  "w.home.099": {
+    "file": "audio/teacher/home.099.mp3",
+    "text": "盤",
+    "kind": "teacher"
+  },
+  "w.core.100": {
+    "file": "audio/teacher/core.100.mp3",
+    "text": "旁",
+    "kind": "teacher"
+  },
+  "w.body.101": {
+    "file": "audio/teacher/body.101.mp3",
+    "text": "胖",
+    "kind": "teacher"
+  },
+  "w.park.102": {
+    "file": "audio/teacher/park.102.mp3",
+    "text": "跑",
+    "kind": "teacher"
+  },
+  "w.park.103": {
+    "file": "audio/teacher/park.103.mp3",
+    "text": "跑步",
+    "kind": "teacher"
+  },
+  "w.home.104": {
+    "file": "audio/teacher/home.104.mp3",
+    "text": "泡",
+    "kind": "teacher"
+  },
+  "w.core.105": {
+    "file": "audio/teacher/core.105.mp3",
+    "text": "泡泡",
+    "kind": "teacher"
+  },
+  "w.family.106": {
+    "file": "audio/teacher/family.106.mp3",
+    "text": "陪",
+    "kind": "teacher"
+  },
+  "w.core.107": {
+    "file": "audio/teacher/core.107.mp3",
+    "text": "配",
+    "kind": "teacher"
+  },
+  "w.core.109": {
+    "file": "audio/teacher/core.109.mp3",
+    "text": "朋",
+    "kind": "teacher"
+  },
+  "w.park.110": {
+    "file": "audio/teacher/park.110.mp3",
+    "text": "朋友",
+    "kind": "teacher"
+  },
+  "w.body.111": {
+    "file": "audio/teacher/body.111.mp3",
+    "text": "皮",
+    "kind": "teacher"
+  },
+  "w.core.114": {
+    "file": "audio/teacher/core.114.mp3",
+    "text": "偏",
+    "kind": "teacher"
+  },
+  "w.core.115": {
+    "file": "audio/teacher/core.115.mp3",
+    "text": "片",
+    "kind": "teacher"
+  },
+  "w.core.117": {
+    "file": "audio/teacher/core.117.mp3",
+    "text": "票",
+    "kind": "teacher"
+  },
+  "w.core.119": {
+    "file": "audio/teacher/core.119.mp3",
+    "text": "平",
+    "kind": "teacher"
+  },
+  "w.food.121": {
+    "file": "audio/teacher/food.121.mp3",
+    "text": "蘋果",
+    "kind": "teacher"
+  },
+  "w.core.124": {
+    "file": "audio/teacher/core.124.mp3",
+    "text": "破",
+    "kind": "teacher"
+  },
+  "w.core.126": {
+    "file": "audio/teacher/core.126.mp3",
+    "text": "普",
+    "kind": "teacher"
+  },
+  "w.family.054": {
+    "file": "audio/teacher/family.054.mp3",
+    "text": "媽",
+    "kind": "teacher"
+  },
+  "w.family.055": {
+    "file": "audio/teacher/family.055.mp3",
+    "text": "媽媽",
+    "kind": "teacher"
+  },
+  "w.animals.057": {
+    "file": "audio/teacher/animals.057.mp3",
+    "text": "馬",
+    "kind": "teacher"
+  },
+  "w.core.059": {
+    "file": "audio/teacher/core.059.mp3",
+    "text": "買",
+    "kind": "teacher"
+  },
+  "w.core.060": {
+    "file": "audio/teacher/core.060.mp3",
+    "text": "賣",
+    "kind": "teacher"
+  },
+  "w.core.061": {
+    "file": "audio/teacher/core.061.mp3",
+    "text": "滿",
+    "kind": "teacher"
+  },
+  "w.core.063": {
+    "file": "audio/teacher/core.063.mp3",
+    "text": "忙",
+    "kind": "teacher"
+  },
+  "w.animals.065": {
+    "file": "audio/teacher/animals.065.mp3",
+    "text": "貓",
+    "kind": "teacher"
+  },
+  "w.animals.066": {
+    "file": "audio/teacher/animals.066.mp3",
+    "text": "貓咪",
+    "kind": "teacher"
+  },
+  "w.home.067": {
+    "file": "audio/teacher/home.067.mp3",
+    "text": "帽",
+    "kind": "teacher"
+  },
+  "w.home.068": {
+    "file": "audio/teacher/home.068.mp3",
+    "text": "帽子",
+    "kind": "teacher"
+  },
+  "w.core.069": {
+    "file": "audio/teacher/core.069.mp3",
+    "text": "沒",
+    "kind": "teacher"
+  },
+  "w.home.072": {
+    "file": "audio/teacher/home.072.mp3",
+    "text": "門",
+    "kind": "teacher"
+  },
+  "w.core.073": {
+    "file": "audio/teacher/core.073.mp3",
+    "text": "們",
+    "kind": "teacher"
+  },
+  "w.core.074": {
+    "file": "audio/teacher/core.074.mp3",
+    "text": "夢",
+    "kind": "teacher"
+  },
+  "w.food.075": {
+    "file": "audio/teacher/food.075.mp3",
+    "text": "米",
+    "kind": "teacher"
+  },
+  "w.core.076": {
+    "file": "audio/teacher/core.076.mp3",
+    "text": "密",
+    "kind": "teacher"
+  },
+  "w.core.080": {
+    "file": "audio/teacher/core.080.mp3",
+    "text": "妙",
+    "kind": "teacher"
+  },
+  "w.core.081": {
+    "file": "audio/teacher/core.081.mp3",
+    "text": "民",
+    "kind": "teacher"
+  },
+  "w.core.082": {
+    "file": "audio/teacher/core.082.mp3",
+    "text": "明",
+    "kind": "teacher"
+  },
+  "w.core.086": {
+    "file": "audio/teacher/core.086.mp3",
+    "text": "魔",
+    "kind": "teacher"
+  },
+  "w.core.087": {
+    "file": "audio/teacher/core.087.mp3",
+    "text": "末",
+    "kind": "teacher"
+  },
+  "w.core.093": {
+    "file": "audio/teacher/core.093.mp3",
+    "text": "幕",
+    "kind": "teacher"
+  },
+  "w.family.316": {
+    "file": "audio/teacher/family.316.mp3",
+    "text": "他",
+    "kind": "teacher"
+  },
+  "w.family.317": {
+    "file": "audio/teacher/family.317.mp3",
+    "text": "她",
+    "kind": "teacher"
+  },
+  "w.core.318": {
+    "file": "audio/teacher/core.318.mp3",
+    "text": "它",
+    "kind": "teacher"
+  },
+  "w.core.319": {
+    "file": "audio/teacher/core.319.mp3",
+    "text": "塔",
+    "kind": "teacher"
+  },
+  "w.nature.321": {
+    "file": "audio/teacher/nature.321.mp3",
+    "text": "太",
+    "kind": "teacher"
+  },
+  "w.nature.322": {
+    "file": "audio/teacher/nature.322.mp3",
+    "text": "太陽",
+    "kind": "teacher"
+  },
+  "w.core.323": {
+    "file": "audio/teacher/core.323.mp3",
+    "text": "臺",
+    "kind": "teacher"
+  },
+  "w.core.325": {
+    "file": "audio/teacher/core.325.mp3",
+    "text": "談",
+    "kind": "teacher"
+  },
+  "w.food.326": {
+    "file": "audio/teacher/food.326.mp3",
+    "text": "糖",
+    "kind": "teacher"
+  },
+  "w.food.327": {
+    "file": "audio/teacher/food.327.mp3",
+    "text": "糖果",
+    "kind": "teacher"
+  },
+  "w.core.332": {
+    "file": "audio/teacher/core.332.mp3",
+    "text": "討",
+    "kind": "teacher"
+  },
+  "w.core.334": {
+    "file": "audio/teacher/core.334.mp3",
+    "text": "特",
+    "kind": "teacher"
+  },
+  "w.core.337": {
+    "file": "audio/teacher/core.337.mp3",
+    "text": "提",
+    "kind": "teacher"
+  },
+  "w.nature.340": {
+    "file": "audio/teacher/nature.340.mp3",
+    "text": "天",
+    "kind": "teacher"
+  },
+  "w.core.343": {
+    "file": "audio/teacher/core.343.mp3",
+    "text": "挑",
+    "kind": "teacher"
+  },
+  "w.core.344": {
+    "file": "audio/teacher/core.344.mp3",
+    "text": "條",
+    "kind": "teacher"
+  },
+  "w.body.348": {
+    "file": "audio/teacher/body.348.mp3",
+    "text": "聽",
+    "kind": "teacher"
+  },
+  "w.core.349": {
+    "file": "audio/teacher/core.349.mp3",
+    "text": "停",
+    "kind": "teacher"
+  },
+  "w.core.351": {
+    "file": "audio/teacher/core.351.mp3",
+    "text": "通",
+    "kind": "teacher"
+  },
+  "w.core.352": {
+    "file": "audio/teacher/core.352.mp3",
+    "text": "同",
+    "kind": "teacher"
+  },
+  "w.core.358": {
+    "file": "audio/teacher/core.358.mp3",
+    "text": "透",
+    "kind": "teacher"
+  },
+  "w.animals.361": {
+    "file": "audio/teacher/animals.361.mp3",
+    "text": "兔",
+    "kind": "teacher"
+  },
+  "w.animals.362": {
+    "file": "audio/teacher/animals.362.mp3",
+    "text": "兔子",
+    "kind": "teacher"
+  },
+  "w.core.363": {
+    "file": "audio/teacher/core.363.mp3",
+    "text": "團",
+    "kind": "teacher"
+  },
+  "w.core.364": {
+    "file": "audio/teacher/core.364.mp3",
+    "text": "推",
+    "kind": "teacher"
+  },
+  "w.core.366": {
+    "file": "audio/teacher/core.366.mp3",
+    "text": "退",
+    "kind": "teacher"
+  },
+  "w.core.369": {
+    "file": "audio/teacher/core.369.mp3",
+    "text": "拉",
+    "kind": "teacher"
+  },
+  "w.core.371": {
+    "file": "audio/teacher/core.371.mp3",
+    "text": "來",
+    "kind": "teacher"
+  },
+  "w.core.372": {
+    "file": "audio/teacher/core.372.mp3",
+    "text": "藍",
+    "kind": "teacher"
+  },
+  "w.park.374": {
+    "file": "audio/teacher/park.374.mp3",
+    "text": "籃球",
+    "kind": "teacher"
+  },
+  "w.animals.379": {
+    "file": "audio/teacher/animals.379.mp3",
+    "text": "老虎",
+    "kind": "teacher"
+  },
+  "w.animals.380": {
+    "file": "audio/teacher/animals.380.mp3",
+    "text": "老鼠",
+    "kind": "teacher"
+  },
+  "w.core.385": {
+    "file": "audio/teacher/core.385.mp3",
+    "text": "離",
+    "kind": "teacher"
+  },
+  "w.core.387": {
+    "file": "audio/teacher/core.387.mp3",
+    "text": "里",
+    "kind": "teacher"
+  },
+  "w.core.390": {
+    "file": "audio/teacher/core.390.mp3",
+    "text": "麗",
+    "kind": "teacher"
+  },
+  "w.core.391": {
+    "file": "audio/teacher/core.391.mp3",
+    "text": "連",
+    "kind": "teacher"
+  },
+  "w.core.398": {
+    "file": "audio/teacher/core.398.mp3",
+    "text": "聊",
+    "kind": "teacher"
+  },
+  "w.core.402": {
+    "file": "audio/teacher/core.402.mp3",
+    "text": "另",
+    "kind": "teacher"
+  },
+  "w.core.404": {
+    "file": "audio/teacher/core.404.mp3",
+    "text": "留",
+    "kind": "teacher"
+  },
+  "w.core.412": {
+    "file": "audio/teacher/core.412.mp3",
+    "text": "路",
+    "kind": "teacher"
+  },
+  "w.core.415": {
+    "file": "audio/teacher/core.415.mp3",
+    "text": "旅",
+    "kind": "teacher"
+  },
+  "w.core.416": {
+    "file": "audio/teacher/core.416.mp3",
+    "text": "亂",
+    "kind": "teacher"
+  },
+  "w.core.417": {
+    "file": "audio/teacher/core.417.mp3",
+    "text": "輪",
+    "kind": "teacher"
+  },
+  "w.core.419": {
+    "file": "audio/teacher/core.419.mp3",
+    "text": "羅",
+    "kind": "teacher"
+  },
+  "w.core.189": {
+    "file": "audio/teacher/core.189.mp3",
+    "text": "該",
+    "kind": "teacher"
+  },
+  "w.core.190": {
+    "file": "audio/teacher/core.190.mp3",
+    "text": "改",
+    "kind": "teacher"
+  },
+  "w.core.196": {
+    "file": "audio/teacher/core.196.mp3",
+    "text": "敢",
+    "kind": "teacher"
+  },
+  "w.core.198": {
+    "file": "audio/teacher/core.198.mp3",
+    "text": "剛",
+    "kind": "teacher"
+  },
+  "w.core.199": {
+    "file": "audio/teacher/core.199.mp3",
+    "text": "鋼",
+    "kind": "teacher"
+  },
+  "w.core.200": {
+    "file": "audio/teacher/core.200.mp3",
+    "text": "高",
+    "kind": "teacher"
+  },
+  "w.family.204": {
+    "file": "audio/teacher/family.204.mp3",
+    "text": "哥",
+    "kind": "teacher"
+  },
+  "w.family.205": {
+    "file": "audio/teacher/family.205.mp3",
+    "text": "哥哥",
+    "kind": "teacher"
+  },
+  "w.core.206": {
+    "file": "audio/teacher/core.206.mp3",
+    "text": "歌",
+    "kind": "teacher"
+  },
+  "w.core.209": {
+    "file": "audio/teacher/core.209.mp3",
+    "text": "各",
+    "kind": "teacher"
+  },
+  "w.core.210": {
+    "file": "audio/teacher/core.210.mp3",
+    "text": "給",
+    "kind": "teacher"
+  },
+  "w.core.213": {
+    "file": "audio/teacher/core.213.mp3",
+    "text": "更",
+    "kind": "teacher"
+  },
+  "w.core.214": {
+    "file": "audio/teacher/core.214.mp3",
+    "text": "工",
+    "kind": "teacher"
+  },
+  "w.core.215": {
+    "file": "audio/teacher/core.215.mp3",
+    "text": "公",
+    "kind": "teacher"
+  },
+  "w.park.216": {
+    "file": "audio/teacher/park.216.mp3",
+    "text": "公園",
+    "kind": "teacher"
+  },
+  "w.core.218": {
+    "file": "audio/teacher/core.218.mp3",
+    "text": "弓",
+    "kind": "teacher"
+  },
+  "w.core.219": {
+    "file": "audio/teacher/core.219.mp3",
+    "text": "共",
+    "kind": "teacher"
+  },
+  "w.animals.220": {
+    "file": "audio/teacher/animals.220.mp3",
+    "text": "狗",
+    "kind": "teacher"
+  },
+  "w.core.221": {
+    "file": "audio/teacher/core.221.mp3",
+    "text": "夠",
+    "kind": "teacher"
+  },
+  "w.core.222": {
+    "file": "audio/teacher/core.222.mp3",
+    "text": "勾",
+    "kind": "teacher"
+  },
+  "w.core.223": {
+    "file": "audio/teacher/core.223.mp3",
+    "text": "古",
+    "kind": "teacher"
+  },
+  "w.core.225": {
+    "file": "audio/teacher/core.225.mp3",
+    "text": "鼓",
+    "kind": "teacher"
+  },
+  "w.core.227": {
+    "file": "audio/teacher/core.227.mp3",
+    "text": "固",
+    "kind": "teacher"
+  },
+  "w.core.232": {
+    "file": "audio/teacher/core.232.mp3",
+    "text": "怪",
+    "kind": "teacher"
+  },
+  "w.core.234": {
+    "file": "audio/teacher/core.234.mp3",
+    "text": "官",
+    "kind": "teacher"
+  },
+  "w.core.235": {
+    "file": "audio/teacher/core.235.mp3",
+    "text": "管",
+    "kind": "teacher"
+  },
+  "w.core.236": {
+    "file": "audio/teacher/core.236.mp3",
+    "text": "館",
+    "kind": "teacher"
+  },
+  "w.core.238": {
+    "file": "audio/teacher/core.238.mp3",
+    "text": "廣",
+    "kind": "teacher"
+  },
+  "w.core.239": {
+    "file": "audio/teacher/core.239.mp3",
+    "text": "逛",
+    "kind": "teacher"
+  },
+  "w.core.240": {
+    "file": "audio/teacher/core.240.mp3",
+    "text": "貴",
+    "kind": "teacher"
+  },
+  "w.core.245": {
+    "file": "audio/teacher/core.245.mp3",
+    "text": "過",
+    "kind": "teacher"
+  },
+  "w.core.272": {
+    "file": "audio/teacher/core.272.mp3",
+    "text": "卡",
+    "kind": "teacher"
+  },
+  "w.home.273": {
+    "file": "audio/teacher/home.273.mp3",
+    "text": "開",
+    "kind": "teacher"
+  },
+  "w.core.274": {
+    "file": "audio/teacher/core.274.mp3",
+    "text": "凱",
+    "kind": "teacher"
+  },
+  "w.body.275": {
+    "file": "audio/teacher/body.275.mp3",
+    "text": "看",
+    "kind": "teacher"
+  },
+  "w.core.281": {
+    "file": "audio/teacher/core.281.mp3",
+    "text": "靠",
+    "kind": "teacher"
+  },
+  "w.body.285": {
+    "file": "audio/teacher/body.285.mp3",
+    "text": "咳嗽",
+    "kind": "teacher"
+  },
+  "w.core.286": {
+    "file": "audio/teacher/core.286.mp3",
+    "text": "可",
+    "kind": "teacher"
+  },
+  "w.food.287": {
+    "file": "audio/teacher/food.287.mp3",
+    "text": "可樂",
+    "kind": "teacher"
+  },
+  "w.core.290": {
+    "file": "audio/teacher/core.290.mp3",
+    "text": "客",
+    "kind": "teacher"
+  },
+  "w.core.293": {
+    "file": "audio/teacher/core.293.mp3",
+    "text": "肯",
+    "kind": "teacher"
+  },
+  "w.core.295": {
+    "file": "audio/teacher/core.295.mp3",
+    "text": "空",
+    "kind": "teacher"
+  },
+  "w.core.296": {
+    "file": "audio/teacher/core.296.mp3",
+    "text": "孔",
+    "kind": "teacher"
+  },
+  "w.core.297": {
+    "file": "audio/teacher/core.297.mp3",
+    "text": "恐",
+    "kind": "teacher"
+  },
+  "w.core.302": {
+    "file": "audio/teacher/core.302.mp3",
+    "text": "庫",
+    "kind": "teacher"
+  },
+  "w.home.303": {
+    "file": "audio/teacher/home.303.mp3",
+    "text": "褲",
+    "kind": "teacher"
+  },
+  "w.home.304": {
+    "file": "audio/teacher/home.304.mp3",
+    "text": "褲子",
+    "kind": "teacher"
+  },
+  "w.core.305": {
+    "file": "audio/teacher/core.305.mp3",
+    "text": "誇",
+    "kind": "teacher"
+  },
+  "w.core.306": {
+    "file": "audio/teacher/core.306.mp3",
+    "text": "快",
+    "kind": "teacher"
+  },
+  "w.core.307": {
+    "file": "audio/teacher/core.307.mp3",
+    "text": "塊",
+    "kind": "teacher"
+  },
+  "w.core.308": {
+    "file": "audio/teacher/core.308.mp3",
+    "text": "寬",
+    "kind": "teacher"
+  },
+  "w.core.311": {
+    "file": "audio/teacher/core.311.mp3",
+    "text": "狂",
+    "kind": "teacher"
+  },
+  "w.core.312": {
+    "file": "audio/teacher/core.312.mp3",
+    "text": "況",
+    "kind": "teacher"
+  },
+  "w.core.313": {
+    "file": "audio/teacher/core.313.mp3",
+    "text": "虧",
+    "kind": "teacher"
+  },
+  "w.core.129": {
+    "file": "audio/teacher/core.129.mp3",
+    "text": "哈",
+    "kind": "teacher"
+  },
+  "w.core.132": {
+    "file": "audio/teacher/core.132.mp3",
+    "text": "害",
+    "kind": "teacher"
+  },
+  "w.core.136": {
+    "file": "audio/teacher/core.136.mp3",
+    "text": "航",
+    "kind": "teacher"
+  },
+  "w.core.137": {
+    "file": "audio/teacher/core.137.mp3",
+    "text": "好",
+    "kind": "teacher"
+  },
+  "w.core.141": {
+    "file": "audio/teacher/core.141.mp3",
+    "text": "合",
+    "kind": "teacher"
+  },
+  "w.core.142": {
+    "file": "audio/teacher/core.142.mp3",
+    "text": "和",
+    "kind": "teacher"
+  },
+  "w.core.143": {
+    "file": "audio/teacher/core.143.mp3",
+    "text": "何",
+    "kind": "teacher"
+  },
+  "w.core.145": {
+    "file": "audio/teacher/core.145.mp3",
+    "text": "黑",
+    "kind": "teacher"
+  },
+  "w.core.146": {
+    "file": "audio/teacher/core.146.mp3",
+    "text": "很",
+    "kind": "teacher"
+  },
+  "w.core.148": {
+    "file": "audio/teacher/core.148.mp3",
+    "text": "橫",
+    "kind": "teacher"
+  },
+  "w.core.149": {
+    "file": "audio/teacher/core.149.mp3",
+    "text": "紅",
+    "kind": "teacher"
+  },
+  "w.core.152": {
+    "file": "audio/teacher/core.152.mp3",
+    "text": "後",
+    "kind": "teacher"
+  },
+  "w.core.153": {
+    "file": "audio/teacher/core.153.mp3",
+    "text": "厚",
+    "kind": "teacher"
+  },
+  "w.core.154": {
+    "file": "audio/teacher/core.154.mp3",
+    "text": "候",
+    "kind": "teacher"
+  },
+  "w.animals.155": {
+    "file": "audio/teacher/animals.155.mp3",
+    "text": "猴",
+    "kind": "teacher"
+  },
+  "w.animals.156": {
+    "file": "audio/teacher/animals.156.mp3",
+    "text": "猴子",
+    "kind": "teacher"
+  },
+  "w.core.158": {
+    "file": "audio/teacher/core.158.mp3",
+    "text": "忽",
+    "kind": "teacher"
+  },
+  "w.core.162": {
+    "file": "audio/teacher/core.162.mp3",
+    "text": "互",
+    "kind": "teacher"
+  },
+  "w.core.164": {
+    "file": "audio/teacher/core.164.mp3",
+    "text": "護",
+    "kind": "teacher"
+  },
+  "w.nature.165": {
+    "file": "audio/teacher/nature.165.mp3",
+    "text": "花",
+    "kind": "teacher"
+  },
+  "w.core.167": {
+    "file": "audio/teacher/core.167.mp3",
+    "text": "華",
+    "kind": "teacher"
+  },
+  "w.core.170": {
+    "file": "audio/teacher/core.170.mp3",
+    "text": "話",
+    "kind": "teacher"
+  },
+  "w.core.171": {
+    "file": "audio/teacher/core.171.mp3",
+    "text": "懷",
+    "kind": "teacher"
+  },
+  "w.core.172": {
+    "file": "audio/teacher/core.172.mp3",
+    "text": "壞",
+    "kind": "teacher"
+  },
+  "w.core.173": {
+    "file": "audio/teacher/core.173.mp3",
+    "text": "歡",
+    "kind": "teacher"
+  },
+  "w.core.174": {
+    "file": "audio/teacher/core.174.mp3",
+    "text": "還",
+    "kind": "teacher"
+  },
+  "w.core.175": {
+    "file": "audio/teacher/core.175.mp3",
+    "text": "環",
+    "kind": "teacher"
+  },
+  "w.core.176": {
+    "file": "audio/teacher/core.176.mp3",
+    "text": "換",
+    "kind": "teacher"
+  },
+  "w.core.177": {
+    "file": "audio/teacher/core.177.mp3",
+    "text": "黃",
+    "kind": "teacher"
+  },
+  "w.core.178": {
+    "file": "audio/teacher/core.178.mp3",
+    "text": "皇",
+    "kind": "teacher"
+  },
+  "w.core.179": {
+    "file": "audio/teacher/core.179.mp3",
+    "text": "晃",
+    "kind": "teacher"
+  },
+  "w.core.180": {
+    "file": "audio/teacher/core.180.mp3",
+    "text": "回",
+    "kind": "teacher"
+  },
+  "w.core.181": {
+    "file": "audio/teacher/core.181.mp3",
+    "text": "會",
+    "kind": "teacher"
+  },
+  "w.core.182": {
+    "file": "audio/teacher/core.182.mp3",
+    "text": "灰",
+    "kind": "teacher"
+  },
+  "w.nature.183": {
+    "file": "audio/teacher/nature.183.mp3",
+    "text": "火",
+    "kind": "teacher"
+  },
+  "w.core.184": {
+    "file": "audio/teacher/core.184.mp3",
+    "text": "火圈",
+    "kind": "teacher"
+  },
+  "w.core.185": {
+    "file": "audio/teacher/core.185.mp3",
+    "text": "活",
+    "kind": "teacher"
+  },
+  "w.core.186": {
+    "file": "audio/teacher/core.186.mp3",
+    "text": "或",
+    "kind": "teacher"
+  },
+  "w.core.187": {
+    "file": "audio/teacher/core.187.mp3",
+    "text": "貨",
+    "kind": "teacher"
+  }
+}

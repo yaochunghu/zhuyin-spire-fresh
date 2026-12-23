@@ -1,0 +1,11596 @@
+[
+  {
+    "id": "count@1:0",
+    "family": "count",
+    "tier": 1,
+    "question": "⭐⭐⭐ 有幾個？",
+    "answer": 3,
+    "operands": [
+      3
+    ],
+    "op": "count",
+    "key": "3"
+  },
+  {
+    "id": "count@1:1",
+    "family": "count",
+    "tier": 1,
+    "question": "🍎🍎🍎 有幾個？",
+    "answer": 3,
+    "operands": [
+      3
+    ],
+    "op": "count",
+    "key": "3"
+  },
+  {
+    "id": "count@1:2",
+    "family": "count",
+    "tier": 1,
+    "question": "⭐⭐⭐⭐ 有幾個？",
+    "answer": 4,
+    "operands": [
+      4
+    ],
+    "op": "count",
+    "key": "4"
+  },
+  {
+    "id": "count@1:3",
+    "family": "count",
+    "tier": 1,
+    "question": "🍎🍎🍎🍎 有幾個？",
+    "answer": 4,
+    "operands": [
+      4
+    ],
+    "op": "count",
+    "key": "4"
+  },
+  {
+    "id": "count@1:4",
+    "family": "count",
+    "tier": 1,
+    "question": "⭐⭐⭐⭐⭐ 有幾個？",
+    "answer": 5,
+    "operands": [
+      5
+    ],
+    "op": "count",
+    "key": "5"
+  },
+  {
+    "id": "count@1:5",
+    "family": "count",
+    "tier": 1,
+    "question": "🍎🍎🍎🍎🍎 有幾個？",
+    "answer": 5,
+    "operands": [
+      5
+    ],
+    "op": "count",
+    "key": "5"
+  },
+  {
+    "id": "count@1:6",
+    "family": "count",
+    "tier": 1,
+    "question": "⭐⭐⭐⭐⭐⭐ 有幾個？",
+    "answer": 6,
+    "operands": [
+      6
+    ],
+    "op": "count",
+    "key": "6"
+  },
+  {
+    "id": "count@1:7",
+    "family": "count",
+    "tier": 1,
+    "question": "🍎🍎🍎🍎🍎🍎 有幾個？",
+    "answer": 6,
+    "operands": [
+      6
+    ],
+    "op": "count",
+    "key": "6"
+  },
+  {
+    "id": "count@1:8",
+    "family": "count",
+    "tier": 1,
+    "question": "⭐⭐⭐⭐⭐⭐⭐ 有幾個？",
+    "answer": 7,
+    "operands": [
+      7
+    ],
+    "op": "count",
+    "key": "7"
+  },
+  {
+    "id": "count@1:9",
+    "family": "count",
+    "tier": 1,
+    "question": "🍎🍎🍎🍎🍎🍎🍎 有幾個？",
+    "answer": 7,
+    "operands": [
+      7
+    ],
+    "op": "count",
+    "key": "7"
+  },
+  {
+    "id": "count@1:10",
+    "family": "count",
+    "tier": 1,
+    "question": "⭐⭐⭐⭐⭐⭐⭐⭐ 有幾個？",
+    "answer": 8,
+    "operands": [
+      8
+    ],
+    "op": "count",
+    "key": "8"
+  },
+  {
+    "id": "count@1:11",
+    "family": "count",
+    "tier": 1,
+    "question": "🍎🍎🍎🍎🍎🍎🍎🍎 有幾個？",
+    "answer": 8,
+    "operands": [
+      8
+    ],
+    "op": "count",
+    "key": "8"
+  },
+  {
+    "id": "count@1:12",
+    "family": "count",
+    "tier": 1,
+    "question": "⭐⭐⭐⭐⭐⭐⭐⭐⭐ 有幾個？",
+    "answer": 9,
+    "operands": [
+      9
+    ],
+    "op": "count",
+    "key": "9"
+  },
+  {
+    "id": "count@1:13",
+    "family": "count",
+    "tier": 1,
+    "question": "🍎🍎🍎🍎🍎🍎🍎🍎🍎 有幾個？",
+    "answer": 9,
+    "operands": [
+      9
+    ],
+    "op": "count",
+    "key": "9"
+  },
+  {
+    "id": "count@1:14",
+    "family": "count",
+    "tier": 1,
+    "question": "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ 有幾個？",
+    "answer": 10,
+    "operands": [
+      10
+    ],
+    "op": "count",
+    "key": "10"
+  },
+  {
+    "id": "count@1:15",
+    "family": "count",
+    "tier": 1,
+    "question": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎 有幾個？",
+    "answer": 10,
+    "operands": [
+      10
+    ],
+    "op": "count",
+    "key": "10"
+  },
+  {
+    "id": "count@2:16",
+    "family": "count",
+    "tier": 2,
+    "question": "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ 有幾個？",
+    "answer": 11,
+    "operands": [
+      11
+    ],
+    "op": "count",
+    "key": "11"
+  },
+  {
+    "id": "count@2:17",
+    "family": "count",
+    "tier": 2,
+    "question": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎 有幾個？",
+    "answer": 11,
+    "operands": [
+      11
+    ],
+    "op": "count",
+    "key": "11"
+  },
+  {
+    "id": "count@2:18",
+    "family": "count",
+    "tier": 2,
+    "question": "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ 有幾個？",
+    "answer": 12,
+    "operands": [
+      12
+    ],
+    "op": "count",
+    "key": "12"
+  },
+  {
+    "id": "count@2:19",
+    "family": "count",
+    "tier": 2,
+    "question": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎 有幾個？",
+    "answer": 12,
+    "operands": [
+      12
+    ],
+    "op": "count",
+    "key": "12"
+  },
+  {
+    "id": "count@2:20",
+    "family": "count",
+    "tier": 2,
+    "question": "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ 有幾個？",
+    "answer": 13,
+    "operands": [
+      13
+    ],
+    "op": "count",
+    "key": "13"
+  },
+  {
+    "id": "count@2:21",
+    "family": "count",
+    "tier": 2,
+    "question": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎 有幾個？",
+    "answer": 13,
+    "operands": [
+      13
+    ],
+    "op": "count",
+    "key": "13"
+  },
+  {
+    "id": "count@2:22",
+    "family": "count",
+    "tier": 2,
+    "question": "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ 有幾個？",
+    "answer": 14,
+    "operands": [
+      14
+    ],
+    "op": "count",
+    "key": "14"
+  },
+  {
+    "id": "count@2:23",
+    "family": "count",
+    "tier": 2,
+    "question": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎 有幾個？",
+    "answer": 14,
+    "operands": [
+      14
+    ],
+    "op": "count",
+    "key": "14"
+  },
+  {
+    "id": "count@2:24",
+    "family": "count",
+    "tier": 2,
+    "question": "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ 有幾個？",
+    "answer": 15,
+    "operands": [
+      15
+    ],
+    "op": "count",
+    "key": "15"
+  },
+  {
+    "id": "count@2:25",
+    "family": "count",
+    "tier": 2,
+    "question": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎 有幾個？",
+    "answer": 15,
+    "operands": [
+      15
+    ],
+    "op": "count",
+    "key": "15"
+  },
+  {
+    "id": "count@2:26",
+    "family": "count",
+    "tier": 2,
+    "question": "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ 有幾個？",
+    "answer": 16,
+    "operands": [
+      16
+    ],
+    "op": "count",
+    "key": "16"
+  },
+  {
+    "id": "count@2:27",
+    "family": "count",
+    "tier": 2,
+    "question": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎 有幾個？",
+    "answer": 16,
+    "operands": [
+      16
+    ],
+    "op": "count",
+    "key": "16"
+  },
+  {
+    "id": "count@2:28",
+    "family": "count",
+    "tier": 2,
+    "question": "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ 有幾個？",
+    "answer": 17,
+    "operands": [
+      17
+    ],
+    "op": "count",
+    "key": "17"
+  },
+  {
+    "id": "count@2:29",
+    "family": "count",
+    "tier": 2,
+    "question": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎 有幾個？",
+    "answer": 17,
+    "operands": [
+      17
+    ],
+    "op": "count",
+    "key": "17"
+  },
+  {
+    "id": "count@2:30",
+    "family": "count",
+    "tier": 2,
+    "question": "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ 有幾個？",
+    "answer": 18,
+    "operands": [
+      18
+    ],
+    "op": "count",
+    "key": "18"
+  },
+  {
+    "id": "count@2:31",
+    "family": "count",
+    "tier": 2,
+    "question": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎 有幾個？",
+    "answer": 18,
+    "operands": [
+      18
+    ],
+    "op": "count",
+    "key": "18"
+  },
+  {
+    "id": "count@2:32",
+    "family": "count",
+    "tier": 2,
+    "question": "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ 有幾個？",
+    "answer": 19,
+    "operands": [
+      19
+    ],
+    "op": "count",
+    "key": "19"
+  },
+  {
+    "id": "count@2:33",
+    "family": "count",
+    "tier": 2,
+    "question": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎 有幾個？",
+    "answer": 19,
+    "operands": [
+      19
+    ],
+    "op": "count",
+    "key": "19"
+  },
+  {
+    "id": "count@2:34",
+    "family": "count",
+    "tier": 2,
+    "question": "⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐ 有幾個？",
+    "answer": 20,
+    "operands": [
+      20
+    ],
+    "op": "count",
+    "key": "20"
+  },
+  {
+    "id": "count@2:35",
+    "family": "count",
+    "tier": 2,
+    "question": "🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎 有幾個？",
+    "answer": 20,
+    "operands": [
+      20
+    ],
+    "op": "count",
+    "key": "20"
+  },
+  {
+    "id": "make10@1:36",
+    "family": "make10",
+    "tier": 1,
+    "question": "10 可以分成 1 和幾？",
+    "answer": 9,
+    "operands": [
+      10,
+      1
+    ],
+    "op": "make10",
+    "key": "1"
+  },
+  {
+    "id": "make10@1:37",
+    "family": "make10",
+    "tier": 1,
+    "question": "1 和幾合起來是 10？",
+    "answer": 9,
+    "operands": [
+      10,
+      1
+    ],
+    "op": "make10",
+    "key": "1"
+  },
+  {
+    "id": "make10@2:38",
+    "family": "make10",
+    "tier": 2,
+    "question": "⭐ 有 1 顆，還要幾顆才有 10 顆？",
+    "answer": 9,
+    "operands": [
+      10,
+      1
+    ],
+    "op": "make10",
+    "key": "1"
+  },
+  {
+    "id": "make10@2:39",
+    "family": "make10",
+    "tier": 2,
+    "question": "🍎 有 1 顆，還要幾顆才有 10 顆？",
+    "answer": 9,
+    "operands": [
+      10,
+      1
+    ],
+    "op": "make10",
+    "key": "1"
+  },
+  {
+    "id": "make10@1:40",
+    "family": "make10",
+    "tier": 1,
+    "question": "10 可以分成 2 和幾？",
+    "answer": 8,
+    "operands": [
+      10,
+      2
+    ],
+    "op": "make10",
+    "key": "2"
+  },
+  {
+    "id": "make10@1:41",
+    "family": "make10",
+    "tier": 1,
+    "question": "2 和幾合起來是 10？",
+    "answer": 8,
+    "operands": [
+      10,
+      2
+    ],
+    "op": "make10",
+    "key": "2"
+  },
+  {
+    "id": "make10@2:42",
+    "family": "make10",
+    "tier": 2,
+    "question": "⭐⭐ 有 2 顆，還要幾顆才有 10 顆？",
+    "answer": 8,
+    "operands": [
+      10,
+      2
+    ],
+    "op": "make10",
+    "key": "2"
+  },
+  {
+    "id": "make10@2:43",
+    "family": "make10",
+    "tier": 2,
+    "question": "🍎🍎 有 2 顆，還要幾顆才有 10 顆？",
+    "answer": 8,
+    "operands": [
+      10,
+      2
+    ],
+    "op": "make10",
+    "key": "2"
+  },
+  {
+    "id": "make10@1:44",
+    "family": "make10",
+    "tier": 1,
+    "question": "10 可以分成 3 和幾？",
+    "answer": 7,
+    "operands": [
+      10,
+      3
+    ],
+    "op": "make10",
+    "key": "3"
+  },
+  {
+    "id": "make10@1:45",
+    "family": "make10",
+    "tier": 1,
+    "question": "3 和幾合起來是 10？",
+    "answer": 7,
+    "operands": [
+      10,
+      3
+    ],
+    "op": "make10",
+    "key": "3"
+  },
+  {
+    "id": "make10@2:46",
+    "family": "make10",
+    "tier": 2,
+    "question": "⭐⭐⭐ 有 3 顆，還要幾顆才有 10 顆？",
+    "answer": 7,
+    "operands": [
+      10,
+      3
+    ],
+    "op": "make10",
+    "key": "3"
+  },
+  {
+    "id": "make10@2:47",
+    "family": "make10",
+    "tier": 2,
+    "question": "🍎🍎🍎 有 3 顆，還要幾顆才有 10 顆？",
+    "answer": 7,
+    "operands": [
+      10,
+      3
+    ],
+    "op": "make10",
+    "key": "3"
+  },
+  {
+    "id": "make10@1:48",
+    "family": "make10",
+    "tier": 1,
+    "question": "10 可以分成 4 和幾？",
+    "answer": 6,
+    "operands": [
+      10,
+      4
+    ],
+    "op": "make10",
+    "key": "4"
+  },
+  {
+    "id": "make10@1:49",
+    "family": "make10",
+    "tier": 1,
+    "question": "4 和幾合起來是 10？",
+    "answer": 6,
+    "operands": [
+      10,
+      4
+    ],
+    "op": "make10",
+    "key": "4"
+  },
+  {
+    "id": "make10@2:50",
+    "family": "make10",
+    "tier": 2,
+    "question": "⭐⭐⭐⭐ 有 4 顆，還要幾顆才有 10 顆？",
+    "answer": 6,
+    "operands": [
+      10,
+      4
+    ],
+    "op": "make10",
+    "key": "4"
+  },
+  {
+    "id": "make10@2:51",
+    "family": "make10",
+    "tier": 2,
+    "question": "🍎🍎🍎🍎 有 4 顆，還要幾顆才有 10 顆？",
+    "answer": 6,
+    "operands": [
+      10,
+      4
+    ],
+    "op": "make10",
+    "key": "4"
+  },
+  {
+    "id": "make10@1:52",
+    "family": "make10",
+    "tier": 1,
+    "question": "10 可以分成 5 和幾？",
+    "answer": 5,
+    "operands": [
+      10,
+      5
+    ],
+    "op": "make10",
+    "key": "5"
+  },
+  {
+    "id": "make10@1:53",
+    "family": "make10",
+    "tier": 1,
+    "question": "5 和幾合起來是 10？",
+    "answer": 5,
+    "operands": [
+      10,
+      5
+    ],
+    "op": "make10",
+    "key": "5"
+  },
+  {
+    "id": "make10@2:54",
+    "family": "make10",
+    "tier": 2,
+    "question": "⭐⭐⭐⭐⭐ 有 5 顆，還要幾顆才有 10 顆？",
+    "answer": 5,
+    "operands": [
+      10,
+      5
+    ],
+    "op": "make10",
+    "key": "5"
+  },
+  {
+    "id": "make10@2:55",
+    "family": "make10",
+    "tier": 2,
+    "question": "🍎🍎🍎🍎🍎 有 5 顆，還要幾顆才有 10 顆？",
+    "answer": 5,
+    "operands": [
+      10,
+      5
+    ],
+    "op": "make10",
+    "key": "5"
+  },
+  {
+    "id": "make10@1:56",
+    "family": "make10",
+    "tier": 1,
+    "question": "10 可以分成 6 和幾？",
+    "answer": 4,
+    "operands": [
+      10,
+      6
+    ],
+    "op": "make10",
+    "key": "6"
+  },
+  {
+    "id": "make10@1:57",
+    "family": "make10",
+    "tier": 1,
+    "question": "6 和幾合起來是 10？",
+    "answer": 4,
+    "operands": [
+      10,
+      6
+    ],
+    "op": "make10",
+    "key": "6"
+  },
+  {
+    "id": "make10@2:58",
+    "family": "make10",
+    "tier": 2,
+    "question": "⭐⭐⭐⭐⭐⭐ 有 6 顆，還要幾顆才有 10 顆？",
+    "answer": 4,
+    "operands": [
+      10,
+      6
+    ],
+    "op": "make10",
+    "key": "6"
+  },
+  {
+    "id": "make10@2:59",
+    "family": "make10",
+    "tier": 2,
+    "question": "🍎🍎🍎🍎🍎🍎 有 6 顆，還要幾顆才有 10 顆？",
+    "answer": 4,
+    "operands": [
+      10,
+      6
+    ],
+    "op": "make10",
+    "key": "6"
+  },
+  {
+    "id": "make10@1:60",
+    "family": "make10",
+    "tier": 1,
+    "question": "10 可以分成 7 和幾？",
+    "answer": 3,
+    "operands": [
+      10,
+      7
+    ],
+    "op": "make10",
+    "key": "7"
+  },
+  {
+    "id": "make10@1:61",
+    "family": "make10",
+    "tier": 1,
+    "question": "7 和幾合起來是 10？",
+    "answer": 3,
+    "operands": [
+      10,
+      7
+    ],
+    "op": "make10",
+    "key": "7"
+  },
+  {
+    "id": "make10@2:62",
+    "family": "make10",
+    "tier": 2,
+    "question": "⭐⭐⭐⭐⭐⭐⭐ 有 7 顆，還要幾顆才有 10 顆？",
+    "answer": 3,
+    "operands": [
+      10,
+      7
+    ],
+    "op": "make10",
+    "key": "7"
+  },
+  {
+    "id": "make10@2:63",
+    "family": "make10",
+    "tier": 2,
+    "question": "🍎🍎🍎🍎🍎🍎🍎 有 7 顆，還要幾顆才有 10 顆？",
+    "answer": 3,
+    "operands": [
+      10,
+      7
+    ],
+    "op": "make10",
+    "key": "7"
+  },
+  {
+    "id": "make10@1:64",
+    "family": "make10",
+    "tier": 1,
+    "question": "10 可以分成 8 和幾？",
+    "answer": 2,
+    "operands": [
+      10,
+      8
+    ],
+    "op": "make10",
+    "key": "8"
+  },
+  {
+    "id": "make10@1:65",
+    "family": "make10",
+    "tier": 1,
+    "question": "8 和幾合起來是 10？",
+    "answer": 2,
+    "operands": [
+      10,
+      8
+    ],
+    "op": "make10",
+    "key": "8"
+  },
+  {
+    "id": "make10@2:66",
+    "family": "make10",
+    "tier": 2,
+    "question": "⭐⭐⭐⭐⭐⭐⭐⭐ 有 8 顆，還要幾顆才有 10 顆？",
+    "answer": 2,
+    "operands": [
+      10,
+      8
+    ],
+    "op": "make10",
+    "key": "8"
+  },
+  {
+    "id": "make10@2:67",
+    "family": "make10",
+    "tier": 2,
+    "question": "🍎🍎🍎🍎🍎🍎🍎🍎 有 8 顆，還要幾顆才有 10 顆？",
+    "answer": 2,
+    "operands": [
+      10,
+      8
+    ],
+    "op": "make10",
+    "key": "8"
+  },
+  {
+    "id": "make10@1:68",
+    "family": "make10",
+    "tier": 1,
+    "question": "10 可以分成 9 和幾？",
+    "answer": 1,
+    "operands": [
+      10,
+      9
+    ],
+    "op": "make10",
+    "key": "9"
+  },
+  {
+    "id": "make10@1:69",
+    "family": "make10",
+    "tier": 1,
+    "question": "9 和幾合起來是 10？",
+    "answer": 1,
+    "operands": [
+      10,
+      9
+    ],
+    "op": "make10",
+    "key": "9"
+  },
+  {
+    "id": "make10@2:70",
+    "family": "make10",
+    "tier": 2,
+    "question": "⭐⭐⭐⭐⭐⭐⭐⭐⭐ 有 9 顆，還要幾顆才有 10 顆？",
+    "answer": 1,
+    "operands": [
+      10,
+      9
+    ],
+    "op": "make10",
+    "key": "9"
+  },
+  {
+    "id": "make10@2:71",
+    "family": "make10",
+    "tier": 2,
+    "question": "🍎🍎🍎🍎🍎🍎🍎🍎🍎 有 9 顆，還要幾顆才有 10 顆？",
+    "answer": 1,
+    "operands": [
+      10,
+      9
+    ],
+    "op": "make10",
+    "key": "9"
+  },
+  {
+    "id": "add10@1:72",
+    "family": "add10",
+    "tier": 1,
+    "question": "0 + 0 = ？",
+    "answer": 0,
+    "operands": [
+      0,
+      0
+    ],
+    "op": "add",
+    "key": "0+0"
+  },
+  {
+    "id": "add10@1:73",
+    "family": "add10",
+    "tier": 1,
+    "question": "0 − 0 = ？",
+    "answer": 0,
+    "operands": [
+      0,
+      0
+    ],
+    "op": "sub",
+    "key": "0-0"
+  },
+  {
+    "id": "add10@1:74",
+    "family": "add10",
+    "tier": 1,
+    "question": "0 + 1 = ？",
+    "answer": 1,
+    "operands": [
+      0,
+      1
+    ],
+    "op": "add",
+    "key": "0+1"
+  },
+  {
+    "id": "add10@1:75",
+    "family": "add10",
+    "tier": 1,
+    "question": "0 + 2 = ？",
+    "answer": 2,
+    "operands": [
+      0,
+      2
+    ],
+    "op": "add",
+    "key": "0+2"
+  },
+  {
+    "id": "add10@1:76",
+    "family": "add10",
+    "tier": 1,
+    "question": "0 + 3 = ？",
+    "answer": 3,
+    "operands": [
+      0,
+      3
+    ],
+    "op": "add",
+    "key": "0+3"
+  },
+  {
+    "id": "add10@1:77",
+    "family": "add10",
+    "tier": 1,
+    "question": "0 + 4 = ？",
+    "answer": 4,
+    "operands": [
+      0,
+      4
+    ],
+    "op": "add",
+    "key": "0+4"
+  },
+  {
+    "id": "add10@1:78",
+    "family": "add10",
+    "tier": 1,
+    "question": "0 + 5 = ？",
+    "answer": 5,
+    "operands": [
+      0,
+      5
+    ],
+    "op": "add",
+    "key": "0+5"
+  },
+  {
+    "id": "add10@1:79",
+    "family": "add10",
+    "tier": 1,
+    "question": "0 + 6 = ？",
+    "answer": 6,
+    "operands": [
+      0,
+      6
+    ],
+    "op": "add",
+    "key": "0+6"
+  },
+  {
+    "id": "add10@1:80",
+    "family": "add10",
+    "tier": 1,
+    "question": "0 + 7 = ？",
+    "answer": 7,
+    "operands": [
+      0,
+      7
+    ],
+    "op": "add",
+    "key": "0+7"
+  },
+  {
+    "id": "add10@1:81",
+    "family": "add10",
+    "tier": 1,
+    "question": "0 + 8 = ？",
+    "answer": 8,
+    "operands": [
+      0,
+      8
+    ],
+    "op": "add",
+    "key": "0+8"
+  },
+  {
+    "id": "add10@1:82",
+    "family": "add10",
+    "tier": 1,
+    "question": "0 + 9 = ？",
+    "answer": 9,
+    "operands": [
+      0,
+      9
+    ],
+    "op": "add",
+    "key": "0+9"
+  },
+  {
+    "id": "add10@1:83",
+    "family": "add10",
+    "tier": 1,
+    "question": "0 + 10 = ？",
+    "answer": 10,
+    "operands": [
+      0,
+      10
+    ],
+    "op": "add",
+    "key": "0+10"
+  },
+  {
+    "id": "add10@1:84",
+    "family": "add10",
+    "tier": 1,
+    "question": "1 + 0 = ？",
+    "answer": 1,
+    "operands": [
+      1,
+      0
+    ],
+    "op": "add",
+    "key": "1+0"
+  },
+  {
+    "id": "add10@1:85",
+    "family": "add10",
+    "tier": 1,
+    "question": "1 − 0 = ？",
+    "answer": 1,
+    "operands": [
+      1,
+      0
+    ],
+    "op": "sub",
+    "key": "1-0"
+  },
+  {
+    "id": "add10@1:86",
+    "family": "add10",
+    "tier": 1,
+    "question": "1 + 1 = ？",
+    "answer": 2,
+    "operands": [
+      1,
+      1
+    ],
+    "op": "add",
+    "key": "1+1"
+  },
+  {
+    "id": "add10@1:87",
+    "family": "add10",
+    "tier": 1,
+    "question": "1 − 1 = ？",
+    "answer": 0,
+    "operands": [
+      1,
+      1
+    ],
+    "op": "sub",
+    "key": "1-1"
+  },
+  {
+    "id": "add10@1:88",
+    "family": "add10",
+    "tier": 1,
+    "question": "1 + 2 = ？",
+    "answer": 3,
+    "operands": [
+      1,
+      2
+    ],
+    "op": "add",
+    "key": "1+2"
+  },
+  {
+    "id": "add10@1:89",
+    "family": "add10",
+    "tier": 1,
+    "question": "1 + 3 = ？",
+    "answer": 4,
+    "operands": [
+      1,
+      3
+    ],
+    "op": "add",
+    "key": "1+3"
+  },
+  {
+    "id": "add10@1:90",
+    "family": "add10",
+    "tier": 1,
+    "question": "1 + 4 = ？",
+    "answer": 5,
+    "operands": [
+      1,
+      4
+    ],
+    "op": "add",
+    "key": "1+4"
+  },
+  {
+    "id": "add10@1:91",
+    "family": "add10",
+    "tier": 1,
+    "question": "1 + 5 = ？",
+    "answer": 6,
+    "operands": [
+      1,
+      5
+    ],
+    "op": "add",
+    "key": "1+5"
+  },
+  {
+    "id": "add10@1:92",
+    "family": "add10",
+    "tier": 1,
+    "question": "1 + 6 = ？",
+    "answer": 7,
+    "operands": [
+      1,
+      6
+    ],
+    "op": "add",
+    "key": "1+6"
+  },
+  {
+    "id": "add10@1:93",
+    "family": "add10",
+    "tier": 1,
+    "question": "1 + 7 = ？",
+    "answer": 8,
+    "operands": [
+      1,
+      7
+    ],
+    "op": "add",
+    "key": "1+7"
+  },
+  {
+    "id": "add10@1:94",
+    "family": "add10",
+    "tier": 1,
+    "question": "1 + 8 = ？",
+    "answer": 9,
+    "operands": [
+      1,
+      8
+    ],
+    "op": "add",
+    "key": "1+8"
+  },
+  {
+    "id": "add10@1:95",
+    "family": "add10",
+    "tier": 1,
+    "question": "1 + 9 = ？",
+    "answer": 10,
+    "operands": [
+      1,
+      9
+    ],
+    "op": "add",
+    "key": "1+9"
+  },
+  {
+    "id": "add10@1:96",
+    "family": "add10",
+    "tier": 1,
+    "question": "2 + 0 = ？",
+    "answer": 2,
+    "operands": [
+      2,
+      0
+    ],
+    "op": "add",
+    "key": "2+0"
+  },
+  {
+    "id": "add10@1:97",
+    "family": "add10",
+    "tier": 1,
+    "question": "2 − 0 = ？",
+    "answer": 2,
+    "operands": [
+      2,
+      0
+    ],
+    "op": "sub",
+    "key": "2-0"
+  },
+  {
+    "id": "add10@1:98",
+    "family": "add10",
+    "tier": 1,
+    "question": "2 + 1 = ？",
+    "answer": 3,
+    "operands": [
+      2,
+      1
+    ],
+    "op": "add",
+    "key": "2+1"
+  },
+  {
+    "id": "add10@1:99",
+    "family": "add10",
+    "tier": 1,
+    "question": "2 − 1 = ？",
+    "answer": 1,
+    "operands": [
+      2,
+      1
+    ],
+    "op": "sub",
+    "key": "2-1"
+  },
+  {
+    "id": "add10@1:100",
+    "family": "add10",
+    "tier": 1,
+    "question": "2 + 2 = ？",
+    "answer": 4,
+    "operands": [
+      2,
+      2
+    ],
+    "op": "add",
+    "key": "2+2"
+  },
+  {
+    "id": "add10@1:101",
+    "family": "add10",
+    "tier": 1,
+    "question": "2 − 2 = ？",
+    "answer": 0,
+    "operands": [
+      2,
+      2
+    ],
+    "op": "sub",
+    "key": "2-2"
+  },
+  {
+    "id": "add10@1:102",
+    "family": "add10",
+    "tier": 1,
+    "question": "2 + 3 = ？",
+    "answer": 5,
+    "operands": [
+      2,
+      3
+    ],
+    "op": "add",
+    "key": "2+3"
+  },
+  {
+    "id": "add10@1:103",
+    "family": "add10",
+    "tier": 1,
+    "question": "2 + 4 = ？",
+    "answer": 6,
+    "operands": [
+      2,
+      4
+    ],
+    "op": "add",
+    "key": "2+4"
+  },
+  {
+    "id": "add10@1:104",
+    "family": "add10",
+    "tier": 1,
+    "question": "2 + 5 = ？",
+    "answer": 7,
+    "operands": [
+      2,
+      5
+    ],
+    "op": "add",
+    "key": "2+5"
+  },
+  {
+    "id": "add10@1:105",
+    "family": "add10",
+    "tier": 1,
+    "question": "2 + 6 = ？",
+    "answer": 8,
+    "operands": [
+      2,
+      6
+    ],
+    "op": "add",
+    "key": "2+6"
+  },
+  {
+    "id": "add10@1:106",
+    "family": "add10",
+    "tier": 1,
+    "question": "2 + 7 = ？",
+    "answer": 9,
+    "operands": [
+      2,
+      7
+    ],
+    "op": "add",
+    "key": "2+7"
+  },
+  {
+    "id": "add10@1:107",
+    "family": "add10",
+    "tier": 1,
+    "question": "2 + 8 = ？",
+    "answer": 10,
+    "operands": [
+      2,
+      8
+    ],
+    "op": "add",
+    "key": "2+8"
+  },
+  {
+    "id": "add10@1:108",
+    "family": "add10",
+    "tier": 1,
+    "question": "3 + 0 = ？",
+    "answer": 3,
+    "operands": [
+      3,
+      0
+    ],
+    "op": "add",
+    "key": "3+0"
+  },
+  {
+    "id": "add10@1:109",
+    "family": "add10",
+    "tier": 1,
+    "question": "3 − 0 = ？",
+    "answer": 3,
+    "operands": [
+      3,
+      0
+    ],
+    "op": "sub",
+    "key": "3-0"
+  },
+  {
+    "id": "add10@1:110",
+    "family": "add10",
+    "tier": 1,
+    "question": "3 + 1 = ？",
+    "answer": 4,
+    "operands": [
+      3,
+      1
+    ],
+    "op": "add",
+    "key": "3+1"
+  },
+  {
+    "id": "add10@1:111",
+    "family": "add10",
+    "tier": 1,
+    "question": "3 − 1 = ？",
+    "answer": 2,
+    "operands": [
+      3,
+      1
+    ],
+    "op": "sub",
+    "key": "3-1"
+  },
+  {
+    "id": "add10@1:112",
+    "family": "add10",
+    "tier": 1,
+    "question": "3 + 2 = ？",
+    "answer": 5,
+    "operands": [
+      3,
+      2
+    ],
+    "op": "add",
+    "key": "3+2"
+  },
+  {
+    "id": "add10@1:113",
+    "family": "add10",
+    "tier": 1,
+    "question": "3 − 2 = ？",
+    "answer": 1,
+    "operands": [
+      3,
+      2
+    ],
+    "op": "sub",
+    "key": "3-2"
+  },
+  {
+    "id": "add10@1:114",
+    "family": "add10",
+    "tier": 1,
+    "question": "3 + 3 = ？",
+    "answer": 6,
+    "operands": [
+      3,
+      3
+    ],
+    "op": "add",
+    "key": "3+3"
+  },
+  {
+    "id": "add10@1:115",
+    "family": "add10",
+    "tier": 1,
+    "question": "3 − 3 = ？",
+    "answer": 0,
+    "operands": [
+      3,
+      3
+    ],
+    "op": "sub",
+    "key": "3-3"
+  },
+  {
+    "id": "add10@1:116",
+    "family": "add10",
+    "tier": 1,
+    "question": "3 + 4 = ？",
+    "answer": 7,
+    "operands": [
+      3,
+      4
+    ],
+    "op": "add",
+    "key": "3+4"
+  },
+  {
+    "id": "add10@1:117",
+    "family": "add10",
+    "tier": 1,
+    "question": "3 + 5 = ？",
+    "answer": 8,
+    "operands": [
+      3,
+      5
+    ],
+    "op": "add",
+    "key": "3+5"
+  },
+  {
+    "id": "add10@1:118",
+    "family": "add10",
+    "tier": 1,
+    "question": "3 + 6 = ？",
+    "answer": 9,
+    "operands": [
+      3,
+      6
+    ],
+    "op": "add",
+    "key": "3+6"
+  },
+  {
+    "id": "add10@1:119",
+    "family": "add10",
+    "tier": 1,
+    "question": "3 + 7 = ？",
+    "answer": 10,
+    "operands": [
+      3,
+      7
+    ],
+    "op": "add",
+    "key": "3+7"
+  },
+  {
+    "id": "add10@1:120",
+    "family": "add10",
+    "tier": 1,
+    "question": "4 + 0 = ？",
+    "answer": 4,
+    "operands": [
+      4,
+      0
+    ],
+    "op": "add",
+    "key": "4+0"
+  },
+  {
+    "id": "add10@1:121",
+    "family": "add10",
+    "tier": 1,
+    "question": "4 − 0 = ？",
+    "answer": 4,
+    "operands": [
+      4,
+      0
+    ],
+    "op": "sub",
+    "key": "4-0"
+  },
+  {
+    "id": "add10@1:122",
+    "family": "add10",
+    "tier": 1,
+    "question": "4 + 1 = ？",
+    "answer": 5,
+    "operands": [
+      4,
+      1
+    ],
+    "op": "add",
+    "key": "4+1"
+  },
+  {
+    "id": "add10@1:123",
+    "family": "add10",
+    "tier": 1,
+    "question": "4 − 1 = ？",
+    "answer": 3,
+    "operands": [
+      4,
+      1
+    ],
+    "op": "sub",
+    "key": "4-1"
+  },
+  {
+    "id": "add10@1:124",
+    "family": "add10",
+    "tier": 1,
+    "question": "4 + 2 = ？",
+    "answer": 6,
+    "operands": [
+      4,
+      2
+    ],
+    "op": "add",
+    "key": "4+2"
+  },
+  {
+    "id": "add10@1:125",
+    "family": "add10",
+    "tier": 1,
+    "question": "4 − 2 = ？",
+    "answer": 2,
+    "operands": [
+      4,
+      2
+    ],
+    "op": "sub",
+    "key": "4-2"
+  },
+  {
+    "id": "add10@1:126",
+    "family": "add10",
+    "tier": 1,
+    "question": "4 + 3 = ？",
+    "answer": 7,
+    "operands": [
+      4,
+      3
+    ],
+    "op": "add",
+    "key": "4+3"
+  },
+  {
+    "id": "add10@1:127",
+    "family": "add10",
+    "tier": 1,
+    "question": "4 − 3 = ？",
+    "answer": 1,
+    "operands": [
+      4,
+      3
+    ],
+    "op": "sub",
+    "key": "4-3"
+  },
+  {
+    "id": "add10@1:128",
+    "family": "add10",
+    "tier": 1,
+    "question": "4 + 4 = ？",
+    "answer": 8,
+    "operands": [
+      4,
+      4
+    ],
+    "op": "add",
+    "key": "4+4"
+  },
+  {
+    "id": "add10@1:129",
+    "family": "add10",
+    "tier": 1,
+    "question": "4 − 4 = ？",
+    "answer": 0,
+    "operands": [
+      4,
+      4
+    ],
+    "op": "sub",
+    "key": "4-4"
+  },
+  {
+    "id": "add10@1:130",
+    "family": "add10",
+    "tier": 1,
+    "question": "4 + 5 = ？",
+    "answer": 9,
+    "operands": [
+      4,
+      5
+    ],
+    "op": "add",
+    "key": "4+5"
+  },
+  {
+    "id": "add10@1:131",
+    "family": "add10",
+    "tier": 1,
+    "question": "4 + 6 = ？",
+    "answer": 10,
+    "operands": [
+      4,
+      6
+    ],
+    "op": "add",
+    "key": "4+6"
+  },
+  {
+    "id": "add10@1:132",
+    "family": "add10",
+    "tier": 1,
+    "question": "5 + 0 = ？",
+    "answer": 5,
+    "operands": [
+      5,
+      0
+    ],
+    "op": "add",
+    "key": "5+0"
+  },
+  {
+    "id": "add10@1:133",
+    "family": "add10",
+    "tier": 1,
+    "question": "5 − 0 = ？",
+    "answer": 5,
+    "operands": [
+      5,
+      0
+    ],
+    "op": "sub",
+    "key": "5-0"
+  },
+  {
+    "id": "add10@1:134",
+    "family": "add10",
+    "tier": 1,
+    "question": "5 + 1 = ？",
+    "answer": 6,
+    "operands": [
+      5,
+      1
+    ],
+    "op": "add",
+    "key": "5+1"
+  },
+  {
+    "id": "add10@1:135",
+    "family": "add10",
+    "tier": 1,
+    "question": "5 − 1 = ？",
+    "answer": 4,
+    "operands": [
+      5,
+      1
+    ],
+    "op": "sub",
+    "key": "5-1"
+  },
+  {
+    "id": "add10@1:136",
+    "family": "add10",
+    "tier": 1,
+    "question": "5 + 2 = ？",
+    "answer": 7,
+    "operands": [
+      5,
+      2
+    ],
+    "op": "add",
+    "key": "5+2"
+  },
+  {
+    "id": "add10@1:137",
+    "family": "add10",
+    "tier": 1,
+    "question": "5 − 2 = ？",
+    "answer": 3,
+    "operands": [
+      5,
+      2
+    ],
+    "op": "sub",
+    "key": "5-2"
+  },
+  {
+    "id": "add10@1:138",
+    "family": "add10",
+    "tier": 1,
+    "question": "5 + 3 = ？",
+    "answer": 8,
+    "operands": [
+      5,
+      3
+    ],
+    "op": "add",
+    "key": "5+3"
+  },
+  {
+    "id": "add10@1:139",
+    "family": "add10",
+    "tier": 1,
+    "question": "5 − 3 = ？",
+    "answer": 2,
+    "operands": [
+      5,
+      3
+    ],
+    "op": "sub",
+    "key": "5-3"
+  },
+  {
+    "id": "add10@1:140",
+    "family": "add10",
+    "tier": 1,
+    "question": "5 + 4 = ？",
+    "answer": 9,
+    "operands": [
+      5,
+      4
+    ],
+    "op": "add",
+    "key": "5+4"
+  },
+  {
+    "id": "add10@1:141",
+    "family": "add10",
+    "tier": 1,
+    "question": "5 − 4 = ？",
+    "answer": 1,
+    "operands": [
+      5,
+      4
+    ],
+    "op": "sub",
+    "key": "5-4"
+  },
+  {
+    "id": "add10@1:142",
+    "family": "add10",
+    "tier": 1,
+    "question": "5 + 5 = ？",
+    "answer": 10,
+    "operands": [
+      5,
+      5
+    ],
+    "op": "add",
+    "key": "5+5"
+  },
+  {
+    "id": "add10@1:143",
+    "family": "add10",
+    "tier": 1,
+    "question": "5 − 5 = ？",
+    "answer": 0,
+    "operands": [
+      5,
+      5
+    ],
+    "op": "sub",
+    "key": "5-5"
+  },
+  {
+    "id": "add10@1:144",
+    "family": "add10",
+    "tier": 1,
+    "question": "6 + 0 = ？",
+    "answer": 6,
+    "operands": [
+      6,
+      0
+    ],
+    "op": "add",
+    "key": "6+0"
+  },
+  {
+    "id": "add10@1:145",
+    "family": "add10",
+    "tier": 1,
+    "question": "6 − 0 = ？",
+    "answer": 6,
+    "operands": [
+      6,
+      0
+    ],
+    "op": "sub",
+    "key": "6-0"
+  },
+  {
+    "id": "add10@1:146",
+    "family": "add10",
+    "tier": 1,
+    "question": "6 + 1 = ？",
+    "answer": 7,
+    "operands": [
+      6,
+      1
+    ],
+    "op": "add",
+    "key": "6+1"
+  },
+  {
+    "id": "add10@1:147",
+    "family": "add10",
+    "tier": 1,
+    "question": "6 − 1 = ？",
+    "answer": 5,
+    "operands": [
+      6,
+      1
+    ],
+    "op": "sub",
+    "key": "6-1"
+  },
+  {
+    "id": "add10@1:148",
+    "family": "add10",
+    "tier": 1,
+    "question": "6 + 2 = ？",
+    "answer": 8,
+    "operands": [
+      6,
+      2
+    ],
+    "op": "add",
+    "key": "6+2"
+  },
+  {
+    "id": "add10@1:149",
+    "family": "add10",
+    "tier": 1,
+    "question": "6 − 2 = ？",
+    "answer": 4,
+    "operands": [
+      6,
+      2
+    ],
+    "op": "sub",
+    "key": "6-2"
+  },
+  {
+    "id": "add10@1:150",
+    "family": "add10",
+    "tier": 1,
+    "question": "6 + 3 = ？",
+    "answer": 9,
+    "operands": [
+      6,
+      3
+    ],
+    "op": "add",
+    "key": "6+3"
+  },
+  {
+    "id": "add10@1:151",
+    "family": "add10",
+    "tier": 1,
+    "question": "6 − 3 = ？",
+    "answer": 3,
+    "operands": [
+      6,
+      3
+    ],
+    "op": "sub",
+    "key": "6-3"
+  },
+  {
+    "id": "add10@1:152",
+    "family": "add10",
+    "tier": 1,
+    "question": "6 + 4 = ？",
+    "answer": 10,
+    "operands": [
+      6,
+      4
+    ],
+    "op": "add",
+    "key": "6+4"
+  },
+  {
+    "id": "add10@1:153",
+    "family": "add10",
+    "tier": 1,
+    "question": "6 − 4 = ？",
+    "answer": 2,
+    "operands": [
+      6,
+      4
+    ],
+    "op": "sub",
+    "key": "6-4"
+  },
+  {
+    "id": "add10@1:154",
+    "family": "add10",
+    "tier": 1,
+    "question": "7 + 0 = ？",
+    "answer": 7,
+    "operands": [
+      7,
+      0
+    ],
+    "op": "add",
+    "key": "7+0"
+  },
+  {
+    "id": "add10@1:155",
+    "family": "add10",
+    "tier": 1,
+    "question": "7 − 0 = ？",
+    "answer": 7,
+    "operands": [
+      7,
+      0
+    ],
+    "op": "sub",
+    "key": "7-0"
+  },
+  {
+    "id": "add10@1:156",
+    "family": "add10",
+    "tier": 1,
+    "question": "7 + 1 = ？",
+    "answer": 8,
+    "operands": [
+      7,
+      1
+    ],
+    "op": "add",
+    "key": "7+1"
+  },
+  {
+    "id": "add10@1:157",
+    "family": "add10",
+    "tier": 1,
+    "question": "7 − 1 = ？",
+    "answer": 6,
+    "operands": [
+      7,
+      1
+    ],
+    "op": "sub",
+    "key": "7-1"
+  },
+  {
+    "id": "add10@1:158",
+    "family": "add10",
+    "tier": 1,
+    "question": "7 + 2 = ？",
+    "answer": 9,
+    "operands": [
+      7,
+      2
+    ],
+    "op": "add",
+    "key": "7+2"
+  },
+  {
+    "id": "add10@1:159",
+    "family": "add10",
+    "tier": 1,
+    "question": "7 − 2 = ？",
+    "answer": 5,
+    "operands": [
+      7,
+      2
+    ],
+    "op": "sub",
+    "key": "7-2"
+  },
+  {
+    "id": "add10@1:160",
+    "family": "add10",
+    "tier": 1,
+    "question": "7 + 3 = ？",
+    "answer": 10,
+    "operands": [
+      7,
+      3
+    ],
+    "op": "add",
+    "key": "7+3"
+  },
+  {
+    "id": "add10@1:161",
+    "family": "add10",
+    "tier": 1,
+    "question": "7 − 3 = ？",
+    "answer": 4,
+    "operands": [
+      7,
+      3
+    ],
+    "op": "sub",
+    "key": "7-3"
+  },
+  {
+    "id": "add10@1:162",
+    "family": "add10",
+    "tier": 1,
+    "question": "8 + 0 = ？",
+    "answer": 8,
+    "operands": [
+      8,
+      0
+    ],
+    "op": "add",
+    "key": "8+0"
+  },
+  {
+    "id": "add10@1:163",
+    "family": "add10",
+    "tier": 1,
+    "question": "8 − 0 = ？",
+    "answer": 8,
+    "operands": [
+      8,
+      0
+    ],
+    "op": "sub",
+    "key": "8-0"
+  },
+  {
+    "id": "add10@1:164",
+    "family": "add10",
+    "tier": 1,
+    "question": "8 + 1 = ？",
+    "answer": 9,
+    "operands": [
+      8,
+      1
+    ],
+    "op": "add",
+    "key": "8+1"
+  },
+  {
+    "id": "add10@1:165",
+    "family": "add10",
+    "tier": 1,
+    "question": "8 − 1 = ？",
+    "answer": 7,
+    "operands": [
+      8,
+      1
+    ],
+    "op": "sub",
+    "key": "8-1"
+  },
+  {
+    "id": "add10@1:166",
+    "family": "add10",
+    "tier": 1,
+    "question": "8 + 2 = ？",
+    "answer": 10,
+    "operands": [
+      8,
+      2
+    ],
+    "op": "add",
+    "key": "8+2"
+  },
+  {
+    "id": "add10@1:167",
+    "family": "add10",
+    "tier": 1,
+    "question": "8 − 2 = ？",
+    "answer": 6,
+    "operands": [
+      8,
+      2
+    ],
+    "op": "sub",
+    "key": "8-2"
+  },
+  {
+    "id": "add10@1:168",
+    "family": "add10",
+    "tier": 1,
+    "question": "9 + 0 = ？",
+    "answer": 9,
+    "operands": [
+      9,
+      0
+    ],
+    "op": "add",
+    "key": "9+0"
+  },
+  {
+    "id": "add10@1:169",
+    "family": "add10",
+    "tier": 1,
+    "question": "9 − 0 = ？",
+    "answer": 9,
+    "operands": [
+      9,
+      0
+    ],
+    "op": "sub",
+    "key": "9-0"
+  },
+  {
+    "id": "add10@1:170",
+    "family": "add10",
+    "tier": 1,
+    "question": "9 + 1 = ？",
+    "answer": 10,
+    "operands": [
+      9,
+      1
+    ],
+    "op": "add",
+    "key": "9+1"
+  },
+  {
+    "id": "add10@1:171",
+    "family": "add10",
+    "tier": 1,
+    "question": "9 − 1 = ？",
+    "answer": 8,
+    "operands": [
+      9,
+      1
+    ],
+    "op": "sub",
+    "key": "9-1"
+  },
+  {
+    "id": "add10@1:172",
+    "family": "add10",
+    "tier": 1,
+    "question": "10 + 0 = ？",
+    "answer": 10,
+    "operands": [
+      10,
+      0
+    ],
+    "op": "add",
+    "key": "10+0"
+  },
+  {
+    "id": "add10@1:173",
+    "family": "add10",
+    "tier": 1,
+    "question": "10 − 0 = ？",
+    "answer": 10,
+    "operands": [
+      10,
+      0
+    ],
+    "op": "sub",
+    "key": "10-0"
+  },
+  {
+    "id": "add20@2:174",
+    "family": "add20",
+    "tier": 2,
+    "question": "10 + 0 = ？",
+    "answer": 10,
+    "operands": [
+      10,
+      0
+    ],
+    "op": "add",
+    "key": "10+0"
+  },
+  {
+    "id": "add20@2:175",
+    "family": "add20",
+    "tier": 2,
+    "question": "10 − 0 = ？",
+    "answer": 10,
+    "operands": [
+      10,
+      0
+    ],
+    "op": "sub",
+    "key": "10-0"
+  },
+  {
+    "id": "add20@2:176",
+    "family": "add20",
+    "tier": 2,
+    "question": "10 + 1 = ？",
+    "answer": 11,
+    "operands": [
+      10,
+      1
+    ],
+    "op": "add",
+    "key": "10+1"
+  },
+  {
+    "id": "add20@2:177",
+    "family": "add20",
+    "tier": 2,
+    "question": "10 + 2 = ？",
+    "answer": 12,
+    "operands": [
+      10,
+      2
+    ],
+    "op": "add",
+    "key": "10+2"
+  },
+  {
+    "id": "add20@2:178",
+    "family": "add20",
+    "tier": 2,
+    "question": "10 + 3 = ？",
+    "answer": 13,
+    "operands": [
+      10,
+      3
+    ],
+    "op": "add",
+    "key": "10+3"
+  },
+  {
+    "id": "add20@2:179",
+    "family": "add20",
+    "tier": 2,
+    "question": "10 + 4 = ？",
+    "answer": 14,
+    "operands": [
+      10,
+      4
+    ],
+    "op": "add",
+    "key": "10+4"
+  },
+  {
+    "id": "add20@2:180",
+    "family": "add20",
+    "tier": 2,
+    "question": "10 + 5 = ？",
+    "answer": 15,
+    "operands": [
+      10,
+      5
+    ],
+    "op": "add",
+    "key": "10+5"
+  },
+  {
+    "id": "add20@2:181",
+    "family": "add20",
+    "tier": 2,
+    "question": "10 + 6 = ？",
+    "answer": 16,
+    "operands": [
+      10,
+      6
+    ],
+    "op": "add",
+    "key": "10+6"
+  },
+  {
+    "id": "add20@2:182",
+    "family": "add20",
+    "tier": 2,
+    "question": "10 + 7 = ？",
+    "answer": 17,
+    "operands": [
+      10,
+      7
+    ],
+    "op": "add",
+    "key": "10+7"
+  },
+  {
+    "id": "add20@2:183",
+    "family": "add20",
+    "tier": 2,
+    "question": "10 + 8 = ？",
+    "answer": 18,
+    "operands": [
+      10,
+      8
+    ],
+    "op": "add",
+    "key": "10+8"
+  },
+  {
+    "id": "add20@2:184",
+    "family": "add20",
+    "tier": 2,
+    "question": "10 + 9 = ？",
+    "answer": 19,
+    "operands": [
+      10,
+      9
+    ],
+    "op": "add",
+    "key": "10+9"
+  },
+  {
+    "id": "add20@2:185",
+    "family": "add20",
+    "tier": 2,
+    "question": "11 + 0 = ？",
+    "answer": 11,
+    "operands": [
+      11,
+      0
+    ],
+    "op": "add",
+    "key": "11+0"
+  },
+  {
+    "id": "add20@2:186",
+    "family": "add20",
+    "tier": 2,
+    "question": "11 − 0 = ？",
+    "answer": 11,
+    "operands": [
+      11,
+      0
+    ],
+    "op": "sub",
+    "key": "11-0"
+  },
+  {
+    "id": "add20@2:187",
+    "family": "add20",
+    "tier": 2,
+    "question": "11 + 1 = ？",
+    "answer": 12,
+    "operands": [
+      11,
+      1
+    ],
+    "op": "add",
+    "key": "11+1"
+  },
+  {
+    "id": "add20@2:188",
+    "family": "add20",
+    "tier": 2,
+    "question": "11 − 1 = ？",
+    "answer": 10,
+    "operands": [
+      11,
+      1
+    ],
+    "op": "sub",
+    "key": "11-1"
+  },
+  {
+    "id": "add20@2:189",
+    "family": "add20",
+    "tier": 2,
+    "question": "11 + 2 = ？",
+    "answer": 13,
+    "operands": [
+      11,
+      2
+    ],
+    "op": "add",
+    "key": "11+2"
+  },
+  {
+    "id": "add20@2:190",
+    "family": "add20",
+    "tier": 2,
+    "question": "11 + 3 = ？",
+    "answer": 14,
+    "operands": [
+      11,
+      3
+    ],
+    "op": "add",
+    "key": "11+3"
+  },
+  {
+    "id": "add20@2:191",
+    "family": "add20",
+    "tier": 2,
+    "question": "11 + 4 = ？",
+    "answer": 15,
+    "operands": [
+      11,
+      4
+    ],
+    "op": "add",
+    "key": "11+4"
+  },
+  {
+    "id": "add20@2:192",
+    "family": "add20",
+    "tier": 2,
+    "question": "11 + 5 = ？",
+    "answer": 16,
+    "operands": [
+      11,
+      5
+    ],
+    "op": "add",
+    "key": "11+5"
+  },
+  {
+    "id": "add20@2:193",
+    "family": "add20",
+    "tier": 2,
+    "question": "11 + 6 = ？",
+    "answer": 17,
+    "operands": [
+      11,
+      6
+    ],
+    "op": "add",
+    "key": "11+6"
+  },
+  {
+    "id": "add20@2:194",
+    "family": "add20",
+    "tier": 2,
+    "question": "11 + 7 = ？",
+    "answer": 18,
+    "operands": [
+      11,
+      7
+    ],
+    "op": "add",
+    "key": "11+7"
+  },
+  {
+    "id": "add20@2:195",
+    "family": "add20",
+    "tier": 2,
+    "question": "11 + 8 = ？",
+    "answer": 19,
+    "operands": [
+      11,
+      8
+    ],
+    "op": "add",
+    "key": "11+8"
+  },
+  {
+    "id": "add20@2:196",
+    "family": "add20",
+    "tier": 2,
+    "question": "12 + 0 = ？",
+    "answer": 12,
+    "operands": [
+      12,
+      0
+    ],
+    "op": "add",
+    "key": "12+0"
+  },
+  {
+    "id": "add20@2:197",
+    "family": "add20",
+    "tier": 2,
+    "question": "12 − 0 = ？",
+    "answer": 12,
+    "operands": [
+      12,
+      0
+    ],
+    "op": "sub",
+    "key": "12-0"
+  },
+  {
+    "id": "add20@2:198",
+    "family": "add20",
+    "tier": 2,
+    "question": "12 + 1 = ？",
+    "answer": 13,
+    "operands": [
+      12,
+      1
+    ],
+    "op": "add",
+    "key": "12+1"
+  },
+  {
+    "id": "add20@2:199",
+    "family": "add20",
+    "tier": 2,
+    "question": "12 − 1 = ？",
+    "answer": 11,
+    "operands": [
+      12,
+      1
+    ],
+    "op": "sub",
+    "key": "12-1"
+  },
+  {
+    "id": "add20@2:200",
+    "family": "add20",
+    "tier": 2,
+    "question": "12 + 2 = ？",
+    "answer": 14,
+    "operands": [
+      12,
+      2
+    ],
+    "op": "add",
+    "key": "12+2"
+  },
+  {
+    "id": "add20@2:201",
+    "family": "add20",
+    "tier": 2,
+    "question": "12 − 2 = ？",
+    "answer": 10,
+    "operands": [
+      12,
+      2
+    ],
+    "op": "sub",
+    "key": "12-2"
+  },
+  {
+    "id": "add20@2:202",
+    "family": "add20",
+    "tier": 2,
+    "question": "12 + 3 = ？",
+    "answer": 15,
+    "operands": [
+      12,
+      3
+    ],
+    "op": "add",
+    "key": "12+3"
+  },
+  {
+    "id": "add20@2:203",
+    "family": "add20",
+    "tier": 2,
+    "question": "12 + 4 = ？",
+    "answer": 16,
+    "operands": [
+      12,
+      4
+    ],
+    "op": "add",
+    "key": "12+4"
+  },
+  {
+    "id": "add20@2:204",
+    "family": "add20",
+    "tier": 2,
+    "question": "12 + 5 = ？",
+    "answer": 17,
+    "operands": [
+      12,
+      5
+    ],
+    "op": "add",
+    "key": "12+5"
+  },
+  {
+    "id": "add20@2:205",
+    "family": "add20",
+    "tier": 2,
+    "question": "12 + 6 = ？",
+    "answer": 18,
+    "operands": [
+      12,
+      6
+    ],
+    "op": "add",
+    "key": "12+6"
+  },
+  {
+    "id": "add20@2:206",
+    "family": "add20",
+    "tier": 2,
+    "question": "12 + 7 = ？",
+    "answer": 19,
+    "operands": [
+      12,
+      7
+    ],
+    "op": "add",
+    "key": "12+7"
+  },
+  {
+    "id": "add20@2:207",
+    "family": "add20",
+    "tier": 2,
+    "question": "13 + 0 = ？",
+    "answer": 13,
+    "operands": [
+      13,
+      0
+    ],
+    "op": "add",
+    "key": "13+0"
+  },
+  {
+    "id": "add20@2:208",
+    "family": "add20",
+    "tier": 2,
+    "question": "13 − 0 = ？",
+    "answer": 13,
+    "operands": [
+      13,
+      0
+    ],
+    "op": "sub",
+    "key": "13-0"
+  },
+  {
+    "id": "add20@2:209",
+    "family": "add20",
+    "tier": 2,
+    "question": "13 + 1 = ？",
+    "answer": 14,
+    "operands": [
+      13,
+      1
+    ],
+    "op": "add",
+    "key": "13+1"
+  },
+  {
+    "id": "add20@2:210",
+    "family": "add20",
+    "tier": 2,
+    "question": "13 − 1 = ？",
+    "answer": 12,
+    "operands": [
+      13,
+      1
+    ],
+    "op": "sub",
+    "key": "13-1"
+  },
+  {
+    "id": "add20@2:211",
+    "family": "add20",
+    "tier": 2,
+    "question": "13 + 2 = ？",
+    "answer": 15,
+    "operands": [
+      13,
+      2
+    ],
+    "op": "add",
+    "key": "13+2"
+  },
+  {
+    "id": "add20@2:212",
+    "family": "add20",
+    "tier": 2,
+    "question": "13 − 2 = ？",
+    "answer": 11,
+    "operands": [
+      13,
+      2
+    ],
+    "op": "sub",
+    "key": "13-2"
+  },
+  {
+    "id": "add20@2:213",
+    "family": "add20",
+    "tier": 2,
+    "question": "13 + 3 = ？",
+    "answer": 16,
+    "operands": [
+      13,
+      3
+    ],
+    "op": "add",
+    "key": "13+3"
+  },
+  {
+    "id": "add20@2:214",
+    "family": "add20",
+    "tier": 2,
+    "question": "13 − 3 = ？",
+    "answer": 10,
+    "operands": [
+      13,
+      3
+    ],
+    "op": "sub",
+    "key": "13-3"
+  },
+  {
+    "id": "add20@2:215",
+    "family": "add20",
+    "tier": 2,
+    "question": "13 + 4 = ？",
+    "answer": 17,
+    "operands": [
+      13,
+      4
+    ],
+    "op": "add",
+    "key": "13+4"
+  },
+  {
+    "id": "add20@2:216",
+    "family": "add20",
+    "tier": 2,
+    "question": "13 + 5 = ？",
+    "answer": 18,
+    "operands": [
+      13,
+      5
+    ],
+    "op": "add",
+    "key": "13+5"
+  },
+  {
+    "id": "add20@2:217",
+    "family": "add20",
+    "tier": 2,
+    "question": "13 + 6 = ？",
+    "answer": 19,
+    "operands": [
+      13,
+      6
+    ],
+    "op": "add",
+    "key": "13+6"
+  },
+  {
+    "id": "add20@2:218",
+    "family": "add20",
+    "tier": 2,
+    "question": "14 + 0 = ？",
+    "answer": 14,
+    "operands": [
+      14,
+      0
+    ],
+    "op": "add",
+    "key": "14+0"
+  },
+  {
+    "id": "add20@2:219",
+    "family": "add20",
+    "tier": 2,
+    "question": "14 − 0 = ？",
+    "answer": 14,
+    "operands": [
+      14,
+      0
+    ],
+    "op": "sub",
+    "key": "14-0"
+  },
+  {
+    "id": "add20@2:220",
+    "family": "add20",
+    "tier": 2,
+    "question": "14 + 1 = ？",
+    "answer": 15,
+    "operands": [
+      14,
+      1
+    ],
+    "op": "add",
+    "key": "14+1"
+  },
+  {
+    "id": "add20@2:221",
+    "family": "add20",
+    "tier": 2,
+    "question": "14 − 1 = ？",
+    "answer": 13,
+    "operands": [
+      14,
+      1
+    ],
+    "op": "sub",
+    "key": "14-1"
+  },
+  {
+    "id": "add20@2:222",
+    "family": "add20",
+    "tier": 2,
+    "question": "14 + 2 = ？",
+    "answer": 16,
+    "operands": [
+      14,
+      2
+    ],
+    "op": "add",
+    "key": "14+2"
+  },
+  {
+    "id": "add20@2:223",
+    "family": "add20",
+    "tier": 2,
+    "question": "14 − 2 = ？",
+    "answer": 12,
+    "operands": [
+      14,
+      2
+    ],
+    "op": "sub",
+    "key": "14-2"
+  },
+  {
+    "id": "add20@2:224",
+    "family": "add20",
+    "tier": 2,
+    "question": "14 + 3 = ？",
+    "answer": 17,
+    "operands": [
+      14,
+      3
+    ],
+    "op": "add",
+    "key": "14+3"
+  },
+  {
+    "id": "add20@2:225",
+    "family": "add20",
+    "tier": 2,
+    "question": "14 − 3 = ？",
+    "answer": 11,
+    "operands": [
+      14,
+      3
+    ],
+    "op": "sub",
+    "key": "14-3"
+  },
+  {
+    "id": "add20@2:226",
+    "family": "add20",
+    "tier": 2,
+    "question": "14 + 4 = ？",
+    "answer": 18,
+    "operands": [
+      14,
+      4
+    ],
+    "op": "add",
+    "key": "14+4"
+  },
+  {
+    "id": "add20@2:227",
+    "family": "add20",
+    "tier": 2,
+    "question": "14 − 4 = ？",
+    "answer": 10,
+    "operands": [
+      14,
+      4
+    ],
+    "op": "sub",
+    "key": "14-4"
+  },
+  {
+    "id": "add20@2:228",
+    "family": "add20",
+    "tier": 2,
+    "question": "14 + 5 = ？",
+    "answer": 19,
+    "operands": [
+      14,
+      5
+    ],
+    "op": "add",
+    "key": "14+5"
+  },
+  {
+    "id": "add20@2:229",
+    "family": "add20",
+    "tier": 2,
+    "question": "15 + 0 = ？",
+    "answer": 15,
+    "operands": [
+      15,
+      0
+    ],
+    "op": "add",
+    "key": "15+0"
+  },
+  {
+    "id": "add20@2:230",
+    "family": "add20",
+    "tier": 2,
+    "question": "15 − 0 = ？",
+    "answer": 15,
+    "operands": [
+      15,
+      0
+    ],
+    "op": "sub",
+    "key": "15-0"
+  },
+  {
+    "id": "add20@2:231",
+    "family": "add20",
+    "tier": 2,
+    "question": "15 + 1 = ？",
+    "answer": 16,
+    "operands": [
+      15,
+      1
+    ],
+    "op": "add",
+    "key": "15+1"
+  },
+  {
+    "id": "add20@2:232",
+    "family": "add20",
+    "tier": 2,
+    "question": "15 − 1 = ？",
+    "answer": 14,
+    "operands": [
+      15,
+      1
+    ],
+    "op": "sub",
+    "key": "15-1"
+  },
+  {
+    "id": "add20@2:233",
+    "family": "add20",
+    "tier": 2,
+    "question": "15 + 2 = ？",
+    "answer": 17,
+    "operands": [
+      15,
+      2
+    ],
+    "op": "add",
+    "key": "15+2"
+  },
+  {
+    "id": "add20@2:234",
+    "family": "add20",
+    "tier": 2,
+    "question": "15 − 2 = ？",
+    "answer": 13,
+    "operands": [
+      15,
+      2
+    ],
+    "op": "sub",
+    "key": "15-2"
+  },
+  {
+    "id": "add20@2:235",
+    "family": "add20",
+    "tier": 2,
+    "question": "15 + 3 = ？",
+    "answer": 18,
+    "operands": [
+      15,
+      3
+    ],
+    "op": "add",
+    "key": "15+3"
+  },
+  {
+    "id": "add20@2:236",
+    "family": "add20",
+    "tier": 2,
+    "question": "15 − 3 = ？",
+    "answer": 12,
+    "operands": [
+      15,
+      3
+    ],
+    "op": "sub",
+    "key": "15-3"
+  },
+  {
+    "id": "add20@2:237",
+    "family": "add20",
+    "tier": 2,
+    "question": "15 + 4 = ？",
+    "answer": 19,
+    "operands": [
+      15,
+      4
+    ],
+    "op": "add",
+    "key": "15+4"
+  },
+  {
+    "id": "add20@2:238",
+    "family": "add20",
+    "tier": 2,
+    "question": "15 − 4 = ？",
+    "answer": 11,
+    "operands": [
+      15,
+      4
+    ],
+    "op": "sub",
+    "key": "15-4"
+  },
+  {
+    "id": "add20@2:239",
+    "family": "add20",
+    "tier": 2,
+    "question": "15 − 5 = ？",
+    "answer": 10,
+    "operands": [
+      15,
+      5
+    ],
+    "op": "sub",
+    "key": "15-5"
+  },
+  {
+    "id": "add20@2:240",
+    "family": "add20",
+    "tier": 2,
+    "question": "16 + 0 = ？",
+    "answer": 16,
+    "operands": [
+      16,
+      0
+    ],
+    "op": "add",
+    "key": "16+0"
+  },
+  {
+    "id": "add20@2:241",
+    "family": "add20",
+    "tier": 2,
+    "question": "16 − 0 = ？",
+    "answer": 16,
+    "operands": [
+      16,
+      0
+    ],
+    "op": "sub",
+    "key": "16-0"
+  },
+  {
+    "id": "add20@2:242",
+    "family": "add20",
+    "tier": 2,
+    "question": "16 + 1 = ？",
+    "answer": 17,
+    "operands": [
+      16,
+      1
+    ],
+    "op": "add",
+    "key": "16+1"
+  },
+  {
+    "id": "add20@2:243",
+    "family": "add20",
+    "tier": 2,
+    "question": "16 − 1 = ？",
+    "answer": 15,
+    "operands": [
+      16,
+      1
+    ],
+    "op": "sub",
+    "key": "16-1"
+  },
+  {
+    "id": "add20@2:244",
+    "family": "add20",
+    "tier": 2,
+    "question": "16 + 2 = ？",
+    "answer": 18,
+    "operands": [
+      16,
+      2
+    ],
+    "op": "add",
+    "key": "16+2"
+  },
+  {
+    "id": "add20@2:245",
+    "family": "add20",
+    "tier": 2,
+    "question": "16 − 2 = ？",
+    "answer": 14,
+    "operands": [
+      16,
+      2
+    ],
+    "op": "sub",
+    "key": "16-2"
+  },
+  {
+    "id": "add20@2:246",
+    "family": "add20",
+    "tier": 2,
+    "question": "16 + 3 = ？",
+    "answer": 19,
+    "operands": [
+      16,
+      3
+    ],
+    "op": "add",
+    "key": "16+3"
+  },
+  {
+    "id": "add20@2:247",
+    "family": "add20",
+    "tier": 2,
+    "question": "16 − 3 = ？",
+    "answer": 13,
+    "operands": [
+      16,
+      3
+    ],
+    "op": "sub",
+    "key": "16-3"
+  },
+  {
+    "id": "add20@2:248",
+    "family": "add20",
+    "tier": 2,
+    "question": "16 − 4 = ？",
+    "answer": 12,
+    "operands": [
+      16,
+      4
+    ],
+    "op": "sub",
+    "key": "16-4"
+  },
+  {
+    "id": "add20@2:249",
+    "family": "add20",
+    "tier": 2,
+    "question": "16 − 5 = ？",
+    "answer": 11,
+    "operands": [
+      16,
+      5
+    ],
+    "op": "sub",
+    "key": "16-5"
+  },
+  {
+    "id": "add20@2:250",
+    "family": "add20",
+    "tier": 2,
+    "question": "16 − 6 = ？",
+    "answer": 10,
+    "operands": [
+      16,
+      6
+    ],
+    "op": "sub",
+    "key": "16-6"
+  },
+  {
+    "id": "add20@2:251",
+    "family": "add20",
+    "tier": 2,
+    "question": "17 + 0 = ？",
+    "answer": 17,
+    "operands": [
+      17,
+      0
+    ],
+    "op": "add",
+    "key": "17+0"
+  },
+  {
+    "id": "add20@2:252",
+    "family": "add20",
+    "tier": 2,
+    "question": "17 − 0 = ？",
+    "answer": 17,
+    "operands": [
+      17,
+      0
+    ],
+    "op": "sub",
+    "key": "17-0"
+  },
+  {
+    "id": "add20@2:253",
+    "family": "add20",
+    "tier": 2,
+    "question": "17 + 1 = ？",
+    "answer": 18,
+    "operands": [
+      17,
+      1
+    ],
+    "op": "add",
+    "key": "17+1"
+  },
+  {
+    "id": "add20@2:254",
+    "family": "add20",
+    "tier": 2,
+    "question": "17 − 1 = ？",
+    "answer": 16,
+    "operands": [
+      17,
+      1
+    ],
+    "op": "sub",
+    "key": "17-1"
+  },
+  {
+    "id": "add20@2:255",
+    "family": "add20",
+    "tier": 2,
+    "question": "17 + 2 = ？",
+    "answer": 19,
+    "operands": [
+      17,
+      2
+    ],
+    "op": "add",
+    "key": "17+2"
+  },
+  {
+    "id": "add20@2:256",
+    "family": "add20",
+    "tier": 2,
+    "question": "17 − 2 = ？",
+    "answer": 15,
+    "operands": [
+      17,
+      2
+    ],
+    "op": "sub",
+    "key": "17-2"
+  },
+  {
+    "id": "add20@2:257",
+    "family": "add20",
+    "tier": 2,
+    "question": "17 − 3 = ？",
+    "answer": 14,
+    "operands": [
+      17,
+      3
+    ],
+    "op": "sub",
+    "key": "17-3"
+  },
+  {
+    "id": "add20@2:258",
+    "family": "add20",
+    "tier": 2,
+    "question": "17 − 4 = ？",
+    "answer": 13,
+    "operands": [
+      17,
+      4
+    ],
+    "op": "sub",
+    "key": "17-4"
+  },
+  {
+    "id": "add20@2:259",
+    "family": "add20",
+    "tier": 2,
+    "question": "17 − 5 = ？",
+    "answer": 12,
+    "operands": [
+      17,
+      5
+    ],
+    "op": "sub",
+    "key": "17-5"
+  },
+  {
+    "id": "add20@2:260",
+    "family": "add20",
+    "tier": 2,
+    "question": "17 − 6 = ？",
+    "answer": 11,
+    "operands": [
+      17,
+      6
+    ],
+    "op": "sub",
+    "key": "17-6"
+  },
+  {
+    "id": "add20@2:261",
+    "family": "add20",
+    "tier": 2,
+    "question": "17 − 7 = ？",
+    "answer": 10,
+    "operands": [
+      17,
+      7
+    ],
+    "op": "sub",
+    "key": "17-7"
+  },
+  {
+    "id": "add20@2:262",
+    "family": "add20",
+    "tier": 2,
+    "question": "18 + 0 = ？",
+    "answer": 18,
+    "operands": [
+      18,
+      0
+    ],
+    "op": "add",
+    "key": "18+0"
+  },
+  {
+    "id": "add20@2:263",
+    "family": "add20",
+    "tier": 2,
+    "question": "18 − 0 = ？",
+    "answer": 18,
+    "operands": [
+      18,
+      0
+    ],
+    "op": "sub",
+    "key": "18-0"
+  },
+  {
+    "id": "add20@2:264",
+    "family": "add20",
+    "tier": 2,
+    "question": "18 + 1 = ？",
+    "answer": 19,
+    "operands": [
+      18,
+      1
+    ],
+    "op": "add",
+    "key": "18+1"
+  },
+  {
+    "id": "add20@2:265",
+    "family": "add20",
+    "tier": 2,
+    "question": "18 − 1 = ？",
+    "answer": 17,
+    "operands": [
+      18,
+      1
+    ],
+    "op": "sub",
+    "key": "18-1"
+  },
+  {
+    "id": "add20@2:266",
+    "family": "add20",
+    "tier": 2,
+    "question": "18 − 2 = ？",
+    "answer": 16,
+    "operands": [
+      18,
+      2
+    ],
+    "op": "sub",
+    "key": "18-2"
+  },
+  {
+    "id": "add20@2:267",
+    "family": "add20",
+    "tier": 2,
+    "question": "18 − 3 = ？",
+    "answer": 15,
+    "operands": [
+      18,
+      3
+    ],
+    "op": "sub",
+    "key": "18-3"
+  },
+  {
+    "id": "add20@2:268",
+    "family": "add20",
+    "tier": 2,
+    "question": "18 − 4 = ？",
+    "answer": 14,
+    "operands": [
+      18,
+      4
+    ],
+    "op": "sub",
+    "key": "18-4"
+  },
+  {
+    "id": "add20@2:269",
+    "family": "add20",
+    "tier": 2,
+    "question": "18 − 5 = ？",
+    "answer": 13,
+    "operands": [
+      18,
+      5
+    ],
+    "op": "sub",
+    "key": "18-5"
+  },
+  {
+    "id": "add20@2:270",
+    "family": "add20",
+    "tier": 2,
+    "question": "18 − 6 = ？",
+    "answer": 12,
+    "operands": [
+      18,
+      6
+    ],
+    "op": "sub",
+    "key": "18-6"
+  },
+  {
+    "id": "add20@2:271",
+    "family": "add20",
+    "tier": 2,
+    "question": "18 − 7 = ？",
+    "answer": 11,
+    "operands": [
+      18,
+      7
+    ],
+    "op": "sub",
+    "key": "18-7"
+  },
+  {
+    "id": "add20@2:272",
+    "family": "add20",
+    "tier": 2,
+    "question": "18 − 8 = ？",
+    "answer": 10,
+    "operands": [
+      18,
+      8
+    ],
+    "op": "sub",
+    "key": "18-8"
+  },
+  {
+    "id": "add20@2:273",
+    "family": "add20",
+    "tier": 2,
+    "question": "19 + 0 = ？",
+    "answer": 19,
+    "operands": [
+      19,
+      0
+    ],
+    "op": "add",
+    "key": "19+0"
+  },
+  {
+    "id": "add20@2:274",
+    "family": "add20",
+    "tier": 2,
+    "question": "19 − 0 = ？",
+    "answer": 19,
+    "operands": [
+      19,
+      0
+    ],
+    "op": "sub",
+    "key": "19-0"
+  },
+  {
+    "id": "add20@2:275",
+    "family": "add20",
+    "tier": 2,
+    "question": "19 − 1 = ？",
+    "answer": 18,
+    "operands": [
+      19,
+      1
+    ],
+    "op": "sub",
+    "key": "19-1"
+  },
+  {
+    "id": "add20@2:276",
+    "family": "add20",
+    "tier": 2,
+    "question": "19 − 2 = ？",
+    "answer": 17,
+    "operands": [
+      19,
+      2
+    ],
+    "op": "sub",
+    "key": "19-2"
+  },
+  {
+    "id": "add20@2:277",
+    "family": "add20",
+    "tier": 2,
+    "question": "19 − 3 = ？",
+    "answer": 16,
+    "operands": [
+      19,
+      3
+    ],
+    "op": "sub",
+    "key": "19-3"
+  },
+  {
+    "id": "add20@2:278",
+    "family": "add20",
+    "tier": 2,
+    "question": "19 − 4 = ？",
+    "answer": 15,
+    "operands": [
+      19,
+      4
+    ],
+    "op": "sub",
+    "key": "19-4"
+  },
+  {
+    "id": "add20@2:279",
+    "family": "add20",
+    "tier": 2,
+    "question": "19 − 5 = ？",
+    "answer": 14,
+    "operands": [
+      19,
+      5
+    ],
+    "op": "sub",
+    "key": "19-5"
+  },
+  {
+    "id": "add20@2:280",
+    "family": "add20",
+    "tier": 2,
+    "question": "19 − 6 = ？",
+    "answer": 13,
+    "operands": [
+      19,
+      6
+    ],
+    "op": "sub",
+    "key": "19-6"
+  },
+  {
+    "id": "add20@2:281",
+    "family": "add20",
+    "tier": 2,
+    "question": "19 − 7 = ？",
+    "answer": 12,
+    "operands": [
+      19,
+      7
+    ],
+    "op": "sub",
+    "key": "19-7"
+  },
+  {
+    "id": "add20@2:282",
+    "family": "add20",
+    "tier": 2,
+    "question": "19 − 8 = ？",
+    "answer": 11,
+    "operands": [
+      19,
+      8
+    ],
+    "op": "sub",
+    "key": "19-8"
+  },
+  {
+    "id": "add20@2:283",
+    "family": "add20",
+    "tier": 2,
+    "question": "19 − 9 = ？",
+    "answer": 10,
+    "operands": [
+      19,
+      9
+    ],
+    "op": "sub",
+    "key": "19-9"
+  },
+  {
+    "id": "compare@2:284",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 0 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      0,
+      0
+    ],
+    "op": "compare",
+    "key": "0:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:285",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 1 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      1
+    ],
+    "op": "compare",
+    "key": "0:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:286",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 2 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      2
+    ],
+    "op": "compare",
+    "key": "0:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:287",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 3 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      3
+    ],
+    "op": "compare",
+    "key": "0:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:288",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 4 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      4
+    ],
+    "op": "compare",
+    "key": "0:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:289",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 5 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      5
+    ],
+    "op": "compare",
+    "key": "0:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:290",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 6 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      6
+    ],
+    "op": "compare",
+    "key": "0:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:291",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 7 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      7
+    ],
+    "op": "compare",
+    "key": "0:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:292",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 8 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      8
+    ],
+    "op": "compare",
+    "key": "0:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:293",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 9 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      9
+    ],
+    "op": "compare",
+    "key": "0:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:294",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 10 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      10
+    ],
+    "op": "compare",
+    "key": "0:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:295",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 11 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      11
+    ],
+    "op": "compare",
+    "key": "0:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:296",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 12 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      12
+    ],
+    "op": "compare",
+    "key": "0:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:297",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 13 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      13
+    ],
+    "op": "compare",
+    "key": "0:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:298",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 14 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      14
+    ],
+    "op": "compare",
+    "key": "0:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:299",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 15 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      15
+    ],
+    "op": "compare",
+    "key": "0:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:300",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 16 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      16
+    ],
+    "op": "compare",
+    "key": "0:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:301",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 17 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      17
+    ],
+    "op": "compare",
+    "key": "0:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:302",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      18
+    ],
+    "op": "compare",
+    "key": "0:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:303",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      19
+    ],
+    "op": "compare",
+    "key": "0:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:304",
+    "family": "compare",
+    "tier": 2,
+    "question": "0 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      0,
+      20
+    ],
+    "op": "compare",
+    "key": "0:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:305",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      1,
+      0
+    ],
+    "op": "compare",
+    "key": "1:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:306",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 1 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      1,
+      1
+    ],
+    "op": "compare",
+    "key": "1:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:307",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 2 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      2
+    ],
+    "op": "compare",
+    "key": "1:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:308",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 3 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      3
+    ],
+    "op": "compare",
+    "key": "1:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:309",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 4 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      4
+    ],
+    "op": "compare",
+    "key": "1:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:310",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 5 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      5
+    ],
+    "op": "compare",
+    "key": "1:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:311",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 6 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      6
+    ],
+    "op": "compare",
+    "key": "1:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:312",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 7 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      7
+    ],
+    "op": "compare",
+    "key": "1:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:313",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 8 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      8
+    ],
+    "op": "compare",
+    "key": "1:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:314",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 9 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      9
+    ],
+    "op": "compare",
+    "key": "1:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:315",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 10 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      10
+    ],
+    "op": "compare",
+    "key": "1:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:316",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 11 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      11
+    ],
+    "op": "compare",
+    "key": "1:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:317",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 12 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      12
+    ],
+    "op": "compare",
+    "key": "1:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:318",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 13 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      13
+    ],
+    "op": "compare",
+    "key": "1:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:319",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 14 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      14
+    ],
+    "op": "compare",
+    "key": "1:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:320",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 15 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      15
+    ],
+    "op": "compare",
+    "key": "1:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:321",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 16 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      16
+    ],
+    "op": "compare",
+    "key": "1:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:322",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 17 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      17
+    ],
+    "op": "compare",
+    "key": "1:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:323",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      18
+    ],
+    "op": "compare",
+    "key": "1:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:324",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      19
+    ],
+    "op": "compare",
+    "key": "1:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:325",
+    "family": "compare",
+    "tier": 2,
+    "question": "1 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      1,
+      20
+    ],
+    "op": "compare",
+    "key": "1:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:326",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      2,
+      0
+    ],
+    "op": "compare",
+    "key": "2:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:327",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      2,
+      1
+    ],
+    "op": "compare",
+    "key": "2:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:328",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 2 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      2,
+      2
+    ],
+    "op": "compare",
+    "key": "2:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:329",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 3 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      3
+    ],
+    "op": "compare",
+    "key": "2:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:330",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 4 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      4
+    ],
+    "op": "compare",
+    "key": "2:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:331",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 5 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      5
+    ],
+    "op": "compare",
+    "key": "2:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:332",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 6 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      6
+    ],
+    "op": "compare",
+    "key": "2:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:333",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 7 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      7
+    ],
+    "op": "compare",
+    "key": "2:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:334",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 8 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      8
+    ],
+    "op": "compare",
+    "key": "2:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:335",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 9 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      9
+    ],
+    "op": "compare",
+    "key": "2:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:336",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 10 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      10
+    ],
+    "op": "compare",
+    "key": "2:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:337",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 11 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      11
+    ],
+    "op": "compare",
+    "key": "2:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:338",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 12 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      12
+    ],
+    "op": "compare",
+    "key": "2:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:339",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 13 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      13
+    ],
+    "op": "compare",
+    "key": "2:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:340",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 14 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      14
+    ],
+    "op": "compare",
+    "key": "2:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:341",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 15 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      15
+    ],
+    "op": "compare",
+    "key": "2:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:342",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 16 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      16
+    ],
+    "op": "compare",
+    "key": "2:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:343",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 17 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      17
+    ],
+    "op": "compare",
+    "key": "2:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:344",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      18
+    ],
+    "op": "compare",
+    "key": "2:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:345",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      19
+    ],
+    "op": "compare",
+    "key": "2:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:346",
+    "family": "compare",
+    "tier": 2,
+    "question": "2 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      2,
+      20
+    ],
+    "op": "compare",
+    "key": "2:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:347",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      3,
+      0
+    ],
+    "op": "compare",
+    "key": "3:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:348",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      3,
+      1
+    ],
+    "op": "compare",
+    "key": "3:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:349",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      3,
+      2
+    ],
+    "op": "compare",
+    "key": "3:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:350",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 3 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      3,
+      3
+    ],
+    "op": "compare",
+    "key": "3:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:351",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 4 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      3,
+      4
+    ],
+    "op": "compare",
+    "key": "3:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:352",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 5 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      3,
+      5
+    ],
+    "op": "compare",
+    "key": "3:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:353",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 6 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      3,
+      6
+    ],
+    "op": "compare",
+    "key": "3:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:354",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 7 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      3,
+      7
+    ],
+    "op": "compare",
+    "key": "3:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:355",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 8 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      3,
+      8
+    ],
+    "op": "compare",
+    "key": "3:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:356",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 9 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      3,
+      9
+    ],
+    "op": "compare",
+    "key": "3:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:357",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 10 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      3,
+      10
+    ],
+    "op": "compare",
+    "key": "3:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:358",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 11 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      3,
+      11
+    ],
+    "op": "compare",
+    "key": "3:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:359",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 12 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      3,
+      12
+    ],
+    "op": "compare",
+    "key": "3:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:360",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 13 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      3,
+      13
+    ],
+    "op": "compare",
+    "key": "3:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:361",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 14 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      3,
+      14
+    ],
+    "op": "compare",
+    "key": "3:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:362",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 15 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      3,
+      15
+    ],
+    "op": "compare",
+    "key": "3:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:363",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 16 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      3,
+      16
+    ],
+    "op": "compare",
+    "key": "3:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:364",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 17 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      3,
+      17
+    ],
+    "op": "compare",
+    "key": "3:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:365",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      3,
+      18
+    ],
+    "op": "compare",
+    "key": "3:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:366",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      3,
+      19
+    ],
+    "op": "compare",
+    "key": "3:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:367",
+    "family": "compare",
+    "tier": 2,
+    "question": "3 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      3,
+      20
+    ],
+    "op": "compare",
+    "key": "3:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:368",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      4,
+      0
+    ],
+    "op": "compare",
+    "key": "4:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:369",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      4,
+      1
+    ],
+    "op": "compare",
+    "key": "4:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:370",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      4,
+      2
+    ],
+    "op": "compare",
+    "key": "4:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:371",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 3 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      4,
+      3
+    ],
+    "op": "compare",
+    "key": "4:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:372",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 4 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      4,
+      4
+    ],
+    "op": "compare",
+    "key": "4:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:373",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 5 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      4,
+      5
+    ],
+    "op": "compare",
+    "key": "4:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:374",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 6 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      4,
+      6
+    ],
+    "op": "compare",
+    "key": "4:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:375",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 7 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      4,
+      7
+    ],
+    "op": "compare",
+    "key": "4:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:376",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 8 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      4,
+      8
+    ],
+    "op": "compare",
+    "key": "4:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:377",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 9 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      4,
+      9
+    ],
+    "op": "compare",
+    "key": "4:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:378",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 10 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      4,
+      10
+    ],
+    "op": "compare",
+    "key": "4:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:379",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 11 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      4,
+      11
+    ],
+    "op": "compare",
+    "key": "4:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:380",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 12 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      4,
+      12
+    ],
+    "op": "compare",
+    "key": "4:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:381",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 13 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      4,
+      13
+    ],
+    "op": "compare",
+    "key": "4:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:382",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 14 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      4,
+      14
+    ],
+    "op": "compare",
+    "key": "4:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:383",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 15 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      4,
+      15
+    ],
+    "op": "compare",
+    "key": "4:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:384",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 16 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      4,
+      16
+    ],
+    "op": "compare",
+    "key": "4:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:385",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 17 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      4,
+      17
+    ],
+    "op": "compare",
+    "key": "4:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:386",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      4,
+      18
+    ],
+    "op": "compare",
+    "key": "4:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:387",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      4,
+      19
+    ],
+    "op": "compare",
+    "key": "4:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:388",
+    "family": "compare",
+    "tier": 2,
+    "question": "4 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      4,
+      20
+    ],
+    "op": "compare",
+    "key": "4:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:389",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      5,
+      0
+    ],
+    "op": "compare",
+    "key": "5:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:390",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      5,
+      1
+    ],
+    "op": "compare",
+    "key": "5:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:391",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      5,
+      2
+    ],
+    "op": "compare",
+    "key": "5:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:392",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 3 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      5,
+      3
+    ],
+    "op": "compare",
+    "key": "5:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:393",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 4 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      5,
+      4
+    ],
+    "op": "compare",
+    "key": "5:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:394",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 5 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      5,
+      5
+    ],
+    "op": "compare",
+    "key": "5:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:395",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 6 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      5,
+      6
+    ],
+    "op": "compare",
+    "key": "5:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:396",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 7 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      5,
+      7
+    ],
+    "op": "compare",
+    "key": "5:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:397",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 8 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      5,
+      8
+    ],
+    "op": "compare",
+    "key": "5:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:398",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 9 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      5,
+      9
+    ],
+    "op": "compare",
+    "key": "5:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:399",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 10 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      5,
+      10
+    ],
+    "op": "compare",
+    "key": "5:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:400",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 11 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      5,
+      11
+    ],
+    "op": "compare",
+    "key": "5:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:401",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 12 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      5,
+      12
+    ],
+    "op": "compare",
+    "key": "5:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:402",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 13 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      5,
+      13
+    ],
+    "op": "compare",
+    "key": "5:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:403",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 14 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      5,
+      14
+    ],
+    "op": "compare",
+    "key": "5:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:404",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 15 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      5,
+      15
+    ],
+    "op": "compare",
+    "key": "5:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:405",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 16 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      5,
+      16
+    ],
+    "op": "compare",
+    "key": "5:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:406",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 17 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      5,
+      17
+    ],
+    "op": "compare",
+    "key": "5:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:407",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      5,
+      18
+    ],
+    "op": "compare",
+    "key": "5:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:408",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      5,
+      19
+    ],
+    "op": "compare",
+    "key": "5:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:409",
+    "family": "compare",
+    "tier": 2,
+    "question": "5 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      5,
+      20
+    ],
+    "op": "compare",
+    "key": "5:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:410",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      6,
+      0
+    ],
+    "op": "compare",
+    "key": "6:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:411",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      6,
+      1
+    ],
+    "op": "compare",
+    "key": "6:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:412",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      6,
+      2
+    ],
+    "op": "compare",
+    "key": "6:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:413",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 3 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      6,
+      3
+    ],
+    "op": "compare",
+    "key": "6:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:414",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 4 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      6,
+      4
+    ],
+    "op": "compare",
+    "key": "6:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:415",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 5 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      6,
+      5
+    ],
+    "op": "compare",
+    "key": "6:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:416",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 6 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      6,
+      6
+    ],
+    "op": "compare",
+    "key": "6:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:417",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 7 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      6,
+      7
+    ],
+    "op": "compare",
+    "key": "6:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:418",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 8 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      6,
+      8
+    ],
+    "op": "compare",
+    "key": "6:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:419",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 9 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      6,
+      9
+    ],
+    "op": "compare",
+    "key": "6:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:420",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 10 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      6,
+      10
+    ],
+    "op": "compare",
+    "key": "6:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:421",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 11 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      6,
+      11
+    ],
+    "op": "compare",
+    "key": "6:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:422",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 12 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      6,
+      12
+    ],
+    "op": "compare",
+    "key": "6:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:423",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 13 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      6,
+      13
+    ],
+    "op": "compare",
+    "key": "6:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:424",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 14 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      6,
+      14
+    ],
+    "op": "compare",
+    "key": "6:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:425",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 15 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      6,
+      15
+    ],
+    "op": "compare",
+    "key": "6:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:426",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 16 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      6,
+      16
+    ],
+    "op": "compare",
+    "key": "6:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:427",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 17 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      6,
+      17
+    ],
+    "op": "compare",
+    "key": "6:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:428",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      6,
+      18
+    ],
+    "op": "compare",
+    "key": "6:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:429",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      6,
+      19
+    ],
+    "op": "compare",
+    "key": "6:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:430",
+    "family": "compare",
+    "tier": 2,
+    "question": "6 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      6,
+      20
+    ],
+    "op": "compare",
+    "key": "6:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:431",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      7,
+      0
+    ],
+    "op": "compare",
+    "key": "7:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:432",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      7,
+      1
+    ],
+    "op": "compare",
+    "key": "7:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:433",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      7,
+      2
+    ],
+    "op": "compare",
+    "key": "7:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:434",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 3 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      7,
+      3
+    ],
+    "op": "compare",
+    "key": "7:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:435",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 4 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      7,
+      4
+    ],
+    "op": "compare",
+    "key": "7:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:436",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 5 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      7,
+      5
+    ],
+    "op": "compare",
+    "key": "7:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:437",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 6 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      7,
+      6
+    ],
+    "op": "compare",
+    "key": "7:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:438",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 7 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      7,
+      7
+    ],
+    "op": "compare",
+    "key": "7:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:439",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 8 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      7,
+      8
+    ],
+    "op": "compare",
+    "key": "7:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:440",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 9 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      7,
+      9
+    ],
+    "op": "compare",
+    "key": "7:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:441",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 10 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      7,
+      10
+    ],
+    "op": "compare",
+    "key": "7:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:442",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 11 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      7,
+      11
+    ],
+    "op": "compare",
+    "key": "7:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:443",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 12 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      7,
+      12
+    ],
+    "op": "compare",
+    "key": "7:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:444",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 13 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      7,
+      13
+    ],
+    "op": "compare",
+    "key": "7:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:445",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 14 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      7,
+      14
+    ],
+    "op": "compare",
+    "key": "7:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:446",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 15 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      7,
+      15
+    ],
+    "op": "compare",
+    "key": "7:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:447",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 16 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      7,
+      16
+    ],
+    "op": "compare",
+    "key": "7:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:448",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 17 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      7,
+      17
+    ],
+    "op": "compare",
+    "key": "7:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:449",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      7,
+      18
+    ],
+    "op": "compare",
+    "key": "7:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:450",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      7,
+      19
+    ],
+    "op": "compare",
+    "key": "7:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:451",
+    "family": "compare",
+    "tier": 2,
+    "question": "7 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      7,
+      20
+    ],
+    "op": "compare",
+    "key": "7:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:452",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      8,
+      0
+    ],
+    "op": "compare",
+    "key": "8:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:453",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      8,
+      1
+    ],
+    "op": "compare",
+    "key": "8:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:454",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      8,
+      2
+    ],
+    "op": "compare",
+    "key": "8:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:455",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 3 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      8,
+      3
+    ],
+    "op": "compare",
+    "key": "8:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:456",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 4 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      8,
+      4
+    ],
+    "op": "compare",
+    "key": "8:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:457",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 5 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      8,
+      5
+    ],
+    "op": "compare",
+    "key": "8:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:458",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 6 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      8,
+      6
+    ],
+    "op": "compare",
+    "key": "8:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:459",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 7 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      8,
+      7
+    ],
+    "op": "compare",
+    "key": "8:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:460",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 8 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      8,
+      8
+    ],
+    "op": "compare",
+    "key": "8:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:461",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 9 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      8,
+      9
+    ],
+    "op": "compare",
+    "key": "8:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:462",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 10 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      8,
+      10
+    ],
+    "op": "compare",
+    "key": "8:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:463",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 11 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      8,
+      11
+    ],
+    "op": "compare",
+    "key": "8:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:464",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 12 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      8,
+      12
+    ],
+    "op": "compare",
+    "key": "8:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:465",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 13 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      8,
+      13
+    ],
+    "op": "compare",
+    "key": "8:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:466",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 14 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      8,
+      14
+    ],
+    "op": "compare",
+    "key": "8:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:467",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 15 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      8,
+      15
+    ],
+    "op": "compare",
+    "key": "8:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:468",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 16 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      8,
+      16
+    ],
+    "op": "compare",
+    "key": "8:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:469",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 17 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      8,
+      17
+    ],
+    "op": "compare",
+    "key": "8:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:470",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      8,
+      18
+    ],
+    "op": "compare",
+    "key": "8:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:471",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      8,
+      19
+    ],
+    "op": "compare",
+    "key": "8:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:472",
+    "family": "compare",
+    "tier": 2,
+    "question": "8 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      8,
+      20
+    ],
+    "op": "compare",
+    "key": "8:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:473",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      9,
+      0
+    ],
+    "op": "compare",
+    "key": "9:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:474",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      9,
+      1
+    ],
+    "op": "compare",
+    "key": "9:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:475",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      9,
+      2
+    ],
+    "op": "compare",
+    "key": "9:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:476",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 3 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      9,
+      3
+    ],
+    "op": "compare",
+    "key": "9:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:477",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 4 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      9,
+      4
+    ],
+    "op": "compare",
+    "key": "9:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:478",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 5 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      9,
+      5
+    ],
+    "op": "compare",
+    "key": "9:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:479",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 6 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      9,
+      6
+    ],
+    "op": "compare",
+    "key": "9:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:480",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 7 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      9,
+      7
+    ],
+    "op": "compare",
+    "key": "9:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:481",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 8 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      9,
+      8
+    ],
+    "op": "compare",
+    "key": "9:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:482",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 9 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      9,
+      9
+    ],
+    "op": "compare",
+    "key": "9:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:483",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 10 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      9,
+      10
+    ],
+    "op": "compare",
+    "key": "9:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:484",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 11 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      9,
+      11
+    ],
+    "op": "compare",
+    "key": "9:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:485",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 12 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      9,
+      12
+    ],
+    "op": "compare",
+    "key": "9:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:486",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 13 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      9,
+      13
+    ],
+    "op": "compare",
+    "key": "9:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:487",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 14 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      9,
+      14
+    ],
+    "op": "compare",
+    "key": "9:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:488",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 15 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      9,
+      15
+    ],
+    "op": "compare",
+    "key": "9:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:489",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 16 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      9,
+      16
+    ],
+    "op": "compare",
+    "key": "9:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:490",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 17 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      9,
+      17
+    ],
+    "op": "compare",
+    "key": "9:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:491",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      9,
+      18
+    ],
+    "op": "compare",
+    "key": "9:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:492",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      9,
+      19
+    ],
+    "op": "compare",
+    "key": "9:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:493",
+    "family": "compare",
+    "tier": 2,
+    "question": "9 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      9,
+      20
+    ],
+    "op": "compare",
+    "key": "9:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:494",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      10,
+      0
+    ],
+    "op": "compare",
+    "key": "10:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:495",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      10,
+      1
+    ],
+    "op": "compare",
+    "key": "10:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:496",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      10,
+      2
+    ],
+    "op": "compare",
+    "key": "10:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:497",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 3 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      10,
+      3
+    ],
+    "op": "compare",
+    "key": "10:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:498",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 4 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      10,
+      4
+    ],
+    "op": "compare",
+    "key": "10:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:499",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 5 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      10,
+      5
+    ],
+    "op": "compare",
+    "key": "10:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:500",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 6 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      10,
+      6
+    ],
+    "op": "compare",
+    "key": "10:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:501",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 7 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      10,
+      7
+    ],
+    "op": "compare",
+    "key": "10:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:502",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 8 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      10,
+      8
+    ],
+    "op": "compare",
+    "key": "10:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:503",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 9 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      10,
+      9
+    ],
+    "op": "compare",
+    "key": "10:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:504",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 10 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      10,
+      10
+    ],
+    "op": "compare",
+    "key": "10:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:505",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 11 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      10,
+      11
+    ],
+    "op": "compare",
+    "key": "10:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:506",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 12 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      10,
+      12
+    ],
+    "op": "compare",
+    "key": "10:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:507",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 13 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      10,
+      13
+    ],
+    "op": "compare",
+    "key": "10:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:508",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 14 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      10,
+      14
+    ],
+    "op": "compare",
+    "key": "10:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:509",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 15 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      10,
+      15
+    ],
+    "op": "compare",
+    "key": "10:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:510",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 16 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      10,
+      16
+    ],
+    "op": "compare",
+    "key": "10:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:511",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 17 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      10,
+      17
+    ],
+    "op": "compare",
+    "key": "10:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:512",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      10,
+      18
+    ],
+    "op": "compare",
+    "key": "10:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:513",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      10,
+      19
+    ],
+    "op": "compare",
+    "key": "10:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:514",
+    "family": "compare",
+    "tier": 2,
+    "question": "10 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      10,
+      20
+    ],
+    "op": "compare",
+    "key": "10:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:515",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      11,
+      0
+    ],
+    "op": "compare",
+    "key": "11:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:516",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      11,
+      1
+    ],
+    "op": "compare",
+    "key": "11:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:517",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      11,
+      2
+    ],
+    "op": "compare",
+    "key": "11:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:518",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 3 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      11,
+      3
+    ],
+    "op": "compare",
+    "key": "11:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:519",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 4 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      11,
+      4
+    ],
+    "op": "compare",
+    "key": "11:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:520",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 5 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      11,
+      5
+    ],
+    "op": "compare",
+    "key": "11:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:521",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 6 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      11,
+      6
+    ],
+    "op": "compare",
+    "key": "11:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:522",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 7 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      11,
+      7
+    ],
+    "op": "compare",
+    "key": "11:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:523",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 8 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      11,
+      8
+    ],
+    "op": "compare",
+    "key": "11:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:524",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 9 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      11,
+      9
+    ],
+    "op": "compare",
+    "key": "11:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:525",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 10 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      11,
+      10
+    ],
+    "op": "compare",
+    "key": "11:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:526",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 11 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      11,
+      11
+    ],
+    "op": "compare",
+    "key": "11:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:527",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 12 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      11,
+      12
+    ],
+    "op": "compare",
+    "key": "11:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:528",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 13 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      11,
+      13
+    ],
+    "op": "compare",
+    "key": "11:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:529",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 14 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      11,
+      14
+    ],
+    "op": "compare",
+    "key": "11:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:530",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 15 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      11,
+      15
+    ],
+    "op": "compare",
+    "key": "11:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:531",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 16 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      11,
+      16
+    ],
+    "op": "compare",
+    "key": "11:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:532",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 17 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      11,
+      17
+    ],
+    "op": "compare",
+    "key": "11:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:533",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      11,
+      18
+    ],
+    "op": "compare",
+    "key": "11:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:534",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      11,
+      19
+    ],
+    "op": "compare",
+    "key": "11:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:535",
+    "family": "compare",
+    "tier": 2,
+    "question": "11 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      11,
+      20
+    ],
+    "op": "compare",
+    "key": "11:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:536",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      12,
+      0
+    ],
+    "op": "compare",
+    "key": "12:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:537",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      12,
+      1
+    ],
+    "op": "compare",
+    "key": "12:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:538",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      12,
+      2
+    ],
+    "op": "compare",
+    "key": "12:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:539",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 3 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      12,
+      3
+    ],
+    "op": "compare",
+    "key": "12:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:540",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 4 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      12,
+      4
+    ],
+    "op": "compare",
+    "key": "12:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:541",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 5 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      12,
+      5
+    ],
+    "op": "compare",
+    "key": "12:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:542",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 6 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      12,
+      6
+    ],
+    "op": "compare",
+    "key": "12:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:543",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 7 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      12,
+      7
+    ],
+    "op": "compare",
+    "key": "12:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:544",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 8 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      12,
+      8
+    ],
+    "op": "compare",
+    "key": "12:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:545",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 9 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      12,
+      9
+    ],
+    "op": "compare",
+    "key": "12:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:546",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 10 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      12,
+      10
+    ],
+    "op": "compare",
+    "key": "12:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:547",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 11 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      12,
+      11
+    ],
+    "op": "compare",
+    "key": "12:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:548",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 12 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      12,
+      12
+    ],
+    "op": "compare",
+    "key": "12:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:549",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 13 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      12,
+      13
+    ],
+    "op": "compare",
+    "key": "12:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:550",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 14 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      12,
+      14
+    ],
+    "op": "compare",
+    "key": "12:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:551",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 15 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      12,
+      15
+    ],
+    "op": "compare",
+    "key": "12:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:552",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 16 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      12,
+      16
+    ],
+    "op": "compare",
+    "key": "12:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:553",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 17 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      12,
+      17
+    ],
+    "op": "compare",
+    "key": "12:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:554",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      12,
+      18
+    ],
+    "op": "compare",
+    "key": "12:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:555",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      12,
+      19
+    ],
+    "op": "compare",
+    "key": "12:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:556",
+    "family": "compare",
+    "tier": 2,
+    "question": "12 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      12,
+      20
+    ],
+    "op": "compare",
+    "key": "12:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:557",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      13,
+      0
+    ],
+    "op": "compare",
+    "key": "13:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:558",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      13,
+      1
+    ],
+    "op": "compare",
+    "key": "13:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:559",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      13,
+      2
+    ],
+    "op": "compare",
+    "key": "13:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:560",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 3 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      13,
+      3
+    ],
+    "op": "compare",
+    "key": "13:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:561",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 4 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      13,
+      4
+    ],
+    "op": "compare",
+    "key": "13:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:562",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 5 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      13,
+      5
+    ],
+    "op": "compare",
+    "key": "13:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:563",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 6 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      13,
+      6
+    ],
+    "op": "compare",
+    "key": "13:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:564",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 7 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      13,
+      7
+    ],
+    "op": "compare",
+    "key": "13:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:565",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 8 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      13,
+      8
+    ],
+    "op": "compare",
+    "key": "13:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:566",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 9 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      13,
+      9
+    ],
+    "op": "compare",
+    "key": "13:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:567",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 10 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      13,
+      10
+    ],
+    "op": "compare",
+    "key": "13:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:568",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 11 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      13,
+      11
+    ],
+    "op": "compare",
+    "key": "13:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:569",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 12 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      13,
+      12
+    ],
+    "op": "compare",
+    "key": "13:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:570",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 13 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      13,
+      13
+    ],
+    "op": "compare",
+    "key": "13:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:571",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 14 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      13,
+      14
+    ],
+    "op": "compare",
+    "key": "13:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:572",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 15 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      13,
+      15
+    ],
+    "op": "compare",
+    "key": "13:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:573",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 16 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      13,
+      16
+    ],
+    "op": "compare",
+    "key": "13:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:574",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 17 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      13,
+      17
+    ],
+    "op": "compare",
+    "key": "13:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:575",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      13,
+      18
+    ],
+    "op": "compare",
+    "key": "13:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:576",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      13,
+      19
+    ],
+    "op": "compare",
+    "key": "13:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:577",
+    "family": "compare",
+    "tier": 2,
+    "question": "13 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      13,
+      20
+    ],
+    "op": "compare",
+    "key": "13:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:578",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      14,
+      0
+    ],
+    "op": "compare",
+    "key": "14:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:579",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      14,
+      1
+    ],
+    "op": "compare",
+    "key": "14:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:580",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      14,
+      2
+    ],
+    "op": "compare",
+    "key": "14:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:581",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 3 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      14,
+      3
+    ],
+    "op": "compare",
+    "key": "14:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:582",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 4 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      14,
+      4
+    ],
+    "op": "compare",
+    "key": "14:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:583",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 5 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      14,
+      5
+    ],
+    "op": "compare",
+    "key": "14:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:584",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 6 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      14,
+      6
+    ],
+    "op": "compare",
+    "key": "14:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:585",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 7 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      14,
+      7
+    ],
+    "op": "compare",
+    "key": "14:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:586",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 8 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      14,
+      8
+    ],
+    "op": "compare",
+    "key": "14:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:587",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 9 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      14,
+      9
+    ],
+    "op": "compare",
+    "key": "14:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:588",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 10 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      14,
+      10
+    ],
+    "op": "compare",
+    "key": "14:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:589",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 11 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      14,
+      11
+    ],
+    "op": "compare",
+    "key": "14:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:590",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 12 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      14,
+      12
+    ],
+    "op": "compare",
+    "key": "14:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:591",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 13 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      14,
+      13
+    ],
+    "op": "compare",
+    "key": "14:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:592",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 14 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      14,
+      14
+    ],
+    "op": "compare",
+    "key": "14:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:593",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 15 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      14,
+      15
+    ],
+    "op": "compare",
+    "key": "14:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:594",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 16 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      14,
+      16
+    ],
+    "op": "compare",
+    "key": "14:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:595",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 17 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      14,
+      17
+    ],
+    "op": "compare",
+    "key": "14:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:596",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      14,
+      18
+    ],
+    "op": "compare",
+    "key": "14:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:597",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      14,
+      19
+    ],
+    "op": "compare",
+    "key": "14:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:598",
+    "family": "compare",
+    "tier": 2,
+    "question": "14 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      14,
+      20
+    ],
+    "op": "compare",
+    "key": "14:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:599",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      15,
+      0
+    ],
+    "op": "compare",
+    "key": "15:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:600",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      15,
+      1
+    ],
+    "op": "compare",
+    "key": "15:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:601",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      15,
+      2
+    ],
+    "op": "compare",
+    "key": "15:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:602",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 3 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      15,
+      3
+    ],
+    "op": "compare",
+    "key": "15:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:603",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 4 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      15,
+      4
+    ],
+    "op": "compare",
+    "key": "15:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:604",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 5 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      15,
+      5
+    ],
+    "op": "compare",
+    "key": "15:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:605",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 6 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      15,
+      6
+    ],
+    "op": "compare",
+    "key": "15:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:606",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 7 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      15,
+      7
+    ],
+    "op": "compare",
+    "key": "15:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:607",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 8 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      15,
+      8
+    ],
+    "op": "compare",
+    "key": "15:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:608",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 9 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      15,
+      9
+    ],
+    "op": "compare",
+    "key": "15:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:609",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 10 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      15,
+      10
+    ],
+    "op": "compare",
+    "key": "15:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:610",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 11 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      15,
+      11
+    ],
+    "op": "compare",
+    "key": "15:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:611",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 12 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      15,
+      12
+    ],
+    "op": "compare",
+    "key": "15:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:612",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 13 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      15,
+      13
+    ],
+    "op": "compare",
+    "key": "15:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:613",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 14 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      15,
+      14
+    ],
+    "op": "compare",
+    "key": "15:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:614",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 15 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      15,
+      15
+    ],
+    "op": "compare",
+    "key": "15:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:615",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 16 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      15,
+      16
+    ],
+    "op": "compare",
+    "key": "15:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:616",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 17 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      15,
+      17
+    ],
+    "op": "compare",
+    "key": "15:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:617",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      15,
+      18
+    ],
+    "op": "compare",
+    "key": "15:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:618",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      15,
+      19
+    ],
+    "op": "compare",
+    "key": "15:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:619",
+    "family": "compare",
+    "tier": 2,
+    "question": "15 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      15,
+      20
+    ],
+    "op": "compare",
+    "key": "15:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:620",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      16,
+      0
+    ],
+    "op": "compare",
+    "key": "16:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:621",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      16,
+      1
+    ],
+    "op": "compare",
+    "key": "16:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:622",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      16,
+      2
+    ],
+    "op": "compare",
+    "key": "16:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:623",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 3 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      16,
+      3
+    ],
+    "op": "compare",
+    "key": "16:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:624",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 4 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      16,
+      4
+    ],
+    "op": "compare",
+    "key": "16:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:625",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 5 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      16,
+      5
+    ],
+    "op": "compare",
+    "key": "16:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:626",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 6 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      16,
+      6
+    ],
+    "op": "compare",
+    "key": "16:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:627",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 7 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      16,
+      7
+    ],
+    "op": "compare",
+    "key": "16:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:628",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 8 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      16,
+      8
+    ],
+    "op": "compare",
+    "key": "16:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:629",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 9 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      16,
+      9
+    ],
+    "op": "compare",
+    "key": "16:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:630",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 10 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      16,
+      10
+    ],
+    "op": "compare",
+    "key": "16:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:631",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 11 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      16,
+      11
+    ],
+    "op": "compare",
+    "key": "16:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:632",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 12 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      16,
+      12
+    ],
+    "op": "compare",
+    "key": "16:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:633",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 13 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      16,
+      13
+    ],
+    "op": "compare",
+    "key": "16:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:634",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 14 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      16,
+      14
+    ],
+    "op": "compare",
+    "key": "16:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:635",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 15 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      16,
+      15
+    ],
+    "op": "compare",
+    "key": "16:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:636",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 16 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      16,
+      16
+    ],
+    "op": "compare",
+    "key": "16:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:637",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 17 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      16,
+      17
+    ],
+    "op": "compare",
+    "key": "16:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:638",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      16,
+      18
+    ],
+    "op": "compare",
+    "key": "16:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:639",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      16,
+      19
+    ],
+    "op": "compare",
+    "key": "16:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:640",
+    "family": "compare",
+    "tier": 2,
+    "question": "16 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      16,
+      20
+    ],
+    "op": "compare",
+    "key": "16:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:641",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      17,
+      0
+    ],
+    "op": "compare",
+    "key": "17:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:642",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      17,
+      1
+    ],
+    "op": "compare",
+    "key": "17:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:643",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      17,
+      2
+    ],
+    "op": "compare",
+    "key": "17:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:644",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 3 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      17,
+      3
+    ],
+    "op": "compare",
+    "key": "17:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:645",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 4 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      17,
+      4
+    ],
+    "op": "compare",
+    "key": "17:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:646",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 5 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      17,
+      5
+    ],
+    "op": "compare",
+    "key": "17:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:647",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 6 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      17,
+      6
+    ],
+    "op": "compare",
+    "key": "17:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:648",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 7 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      17,
+      7
+    ],
+    "op": "compare",
+    "key": "17:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:649",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 8 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      17,
+      8
+    ],
+    "op": "compare",
+    "key": "17:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:650",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 9 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      17,
+      9
+    ],
+    "op": "compare",
+    "key": "17:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:651",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 10 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      17,
+      10
+    ],
+    "op": "compare",
+    "key": "17:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:652",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 11 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      17,
+      11
+    ],
+    "op": "compare",
+    "key": "17:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:653",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 12 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      17,
+      12
+    ],
+    "op": "compare",
+    "key": "17:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:654",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 13 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      17,
+      13
+    ],
+    "op": "compare",
+    "key": "17:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:655",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 14 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      17,
+      14
+    ],
+    "op": "compare",
+    "key": "17:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:656",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 15 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      17,
+      15
+    ],
+    "op": "compare",
+    "key": "17:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:657",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 16 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      17,
+      16
+    ],
+    "op": "compare",
+    "key": "17:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:658",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 17 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      17,
+      17
+    ],
+    "op": "compare",
+    "key": "17:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:659",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 18 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      17,
+      18
+    ],
+    "op": "compare",
+    "key": "17:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:660",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      17,
+      19
+    ],
+    "op": "compare",
+    "key": "17:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:661",
+    "family": "compare",
+    "tier": 2,
+    "question": "17 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      17,
+      20
+    ],
+    "op": "compare",
+    "key": "17:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:662",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      0
+    ],
+    "op": "compare",
+    "key": "18:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:663",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      1
+    ],
+    "op": "compare",
+    "key": "18:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:664",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      2
+    ],
+    "op": "compare",
+    "key": "18:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:665",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 3 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      3
+    ],
+    "op": "compare",
+    "key": "18:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:666",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 4 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      4
+    ],
+    "op": "compare",
+    "key": "18:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:667",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 5 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      5
+    ],
+    "op": "compare",
+    "key": "18:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:668",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 6 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      6
+    ],
+    "op": "compare",
+    "key": "18:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:669",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 7 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      7
+    ],
+    "op": "compare",
+    "key": "18:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:670",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 8 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      8
+    ],
+    "op": "compare",
+    "key": "18:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:671",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 9 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      9
+    ],
+    "op": "compare",
+    "key": "18:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:672",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 10 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      10
+    ],
+    "op": "compare",
+    "key": "18:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:673",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 11 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      11
+    ],
+    "op": "compare",
+    "key": "18:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:674",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 12 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      12
+    ],
+    "op": "compare",
+    "key": "18:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:675",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 13 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      13
+    ],
+    "op": "compare",
+    "key": "18:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:676",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 14 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      14
+    ],
+    "op": "compare",
+    "key": "18:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:677",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 15 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      15
+    ],
+    "op": "compare",
+    "key": "18:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:678",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 16 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      16
+    ],
+    "op": "compare",
+    "key": "18:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:679",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 17 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      18,
+      17
+    ],
+    "op": "compare",
+    "key": "18:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:680",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 18 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      18,
+      18
+    ],
+    "op": "compare",
+    "key": "18:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:681",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 19 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      18,
+      19
+    ],
+    "op": "compare",
+    "key": "18:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:682",
+    "family": "compare",
+    "tier": 2,
+    "question": "18 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      18,
+      20
+    ],
+    "op": "compare",
+    "key": "18:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:683",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      0
+    ],
+    "op": "compare",
+    "key": "19:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:684",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      1
+    ],
+    "op": "compare",
+    "key": "19:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:685",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      2
+    ],
+    "op": "compare",
+    "key": "19:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:686",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 3 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      3
+    ],
+    "op": "compare",
+    "key": "19:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:687",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 4 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      4
+    ],
+    "op": "compare",
+    "key": "19:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:688",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 5 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      5
+    ],
+    "op": "compare",
+    "key": "19:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:689",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 6 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      6
+    ],
+    "op": "compare",
+    "key": "19:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:690",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 7 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      7
+    ],
+    "op": "compare",
+    "key": "19:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:691",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 8 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      8
+    ],
+    "op": "compare",
+    "key": "19:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:692",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 9 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      9
+    ],
+    "op": "compare",
+    "key": "19:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:693",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 10 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      10
+    ],
+    "op": "compare",
+    "key": "19:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:694",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 11 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      11
+    ],
+    "op": "compare",
+    "key": "19:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:695",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 12 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      12
+    ],
+    "op": "compare",
+    "key": "19:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:696",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 13 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      13
+    ],
+    "op": "compare",
+    "key": "19:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:697",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 14 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      14
+    ],
+    "op": "compare",
+    "key": "19:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:698",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 15 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      15
+    ],
+    "op": "compare",
+    "key": "19:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:699",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 16 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      16
+    ],
+    "op": "compare",
+    "key": "19:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:700",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 17 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      17
+    ],
+    "op": "compare",
+    "key": "19:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:701",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 18 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      19,
+      18
+    ],
+    "op": "compare",
+    "key": "19:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:702",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 19 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      19,
+      19
+    ],
+    "op": "compare",
+    "key": "19:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:703",
+    "family": "compare",
+    "tier": 2,
+    "question": "19 和 20 中間要填什麼？",
+    "answer": "<",
+    "operands": [
+      19,
+      20
+    ],
+    "op": "compare",
+    "key": "19:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:704",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 0 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      0
+    ],
+    "op": "compare",
+    "key": "20:0",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:705",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 1 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      1
+    ],
+    "op": "compare",
+    "key": "20:1",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:706",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 2 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      2
+    ],
+    "op": "compare",
+    "key": "20:2",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:707",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 3 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      3
+    ],
+    "op": "compare",
+    "key": "20:3",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:708",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 4 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      4
+    ],
+    "op": "compare",
+    "key": "20:4",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:709",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 5 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      5
+    ],
+    "op": "compare",
+    "key": "20:5",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:710",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 6 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      6
+    ],
+    "op": "compare",
+    "key": "20:6",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:711",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 7 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      7
+    ],
+    "op": "compare",
+    "key": "20:7",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:712",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 8 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      8
+    ],
+    "op": "compare",
+    "key": "20:8",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:713",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 9 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      9
+    ],
+    "op": "compare",
+    "key": "20:9",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:714",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 10 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      10
+    ],
+    "op": "compare",
+    "key": "20:10",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:715",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 11 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      11
+    ],
+    "op": "compare",
+    "key": "20:11",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:716",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 12 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      12
+    ],
+    "op": "compare",
+    "key": "20:12",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:717",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 13 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      13
+    ],
+    "op": "compare",
+    "key": "20:13",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:718",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 14 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      14
+    ],
+    "op": "compare",
+    "key": "20:14",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:719",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 15 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      15
+    ],
+    "op": "compare",
+    "key": "20:15",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:720",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 16 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      16
+    ],
+    "op": "compare",
+    "key": "20:16",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:721",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 17 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      17
+    ],
+    "op": "compare",
+    "key": "20:17",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:722",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 18 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      18
+    ],
+    "op": "compare",
+    "key": "20:18",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:723",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 19 中間要填什麼？",
+    "answer": ">",
+    "operands": [
+      20,
+      19
+    ],
+    "op": "compare",
+    "key": "20:19",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  },
+  {
+    "id": "compare@2:724",
+    "family": "compare",
+    "tier": 2,
+    "question": "20 和 20 中間要填什麼？",
+    "answer": "=",
+    "operands": [
+      20,
+      20
+    ],
+    "op": "compare",
+    "key": "20:20",
+    "choices": [
+      ">",
+      "<",
+      "="
+    ]
+  }
+]

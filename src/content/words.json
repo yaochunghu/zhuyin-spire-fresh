@@ -1,0 +1,4734 @@
+[
+  {
+    "id": "ㄅ:八:ㄅㄚ",
+    "symbol": "ㄅ",
+    "word": "八",
+    "emoji": "8️⃣",
+    "spell": "ㄅㄚ",
+    "packs": [
+      "numbers",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.numbers.000"
+  },
+  {
+    "id": "ㄅ:爸爸:ㄅㄚˋ",
+    "symbol": "ㄅ",
+    "word": "爸爸",
+    "emoji": "👨",
+    "spell": "ㄅㄚˋ",
+    "packs": [
+      "family",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.family.001"
+  },
+  {
+    "id": "ㄅ:拔:ㄅㄚˊ",
+    "symbol": "ㄅ",
+    "word": "拔",
+    "emoji": "🥕",
+    "spell": "ㄅㄚˊ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:把:ㄅㄚˇ",
+    "symbol": "ㄅ",
+    "word": "把",
+    "emoji": "✋",
+    "spell": "ㄅㄚˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.003"
+  },
+  {
+    "id": "ㄅ:白:ㄅㄞˊ",
+    "symbol": "ㄅ",
+    "word": "白",
+    "emoji": "⬜",
+    "spell": "ㄅㄞˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.004"
+  },
+  {
+    "id": "ㄅ:百:ㄅㄞˇ",
+    "symbol": "ㄅ",
+    "word": "百",
+    "emoji": "💯",
+    "spell": "ㄅㄞˇ",
+    "packs": [
+      "numbers"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:班:ㄅㄢ",
+    "symbol": "ㄅ",
+    "word": "班",
+    "emoji": "🏫",
+    "spell": "ㄅㄢ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:半:ㄅㄢˋ",
+    "symbol": "ㄅ",
+    "word": "半",
+    "emoji": "🌓",
+    "spell": "ㄅㄢˋ",
+    "packs": [
+      "numbers"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:幫:ㄅㄤ",
+    "symbol": "ㄅ",
+    "word": "幫",
+    "emoji": "🤝",
+    "spell": "ㄅㄤ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.008"
+  },
+  {
+    "id": "ㄅ:包:ㄅㄠ",
+    "symbol": "ㄅ",
+    "word": "包",
+    "emoji": "🥟",
+    "spell": "ㄅㄠ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.food.009"
+  },
+  {
+    "id": "ㄅ:寶:ㄅㄠˇ",
+    "symbol": "ㄅ",
+    "word": "寶",
+    "emoji": "💎",
+    "spell": "ㄅㄠˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.010"
+  },
+  {
+    "id": "ㄅ:寶寶:ㄅㄠˇ",
+    "symbol": "ㄅ",
+    "word": "寶寶",
+    "emoji": "👶",
+    "spell": "ㄅㄠˇ",
+    "packs": [
+      "family",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.family.011"
+  },
+  {
+    "id": "ㄅ:抱:ㄅㄠˋ",
+    "symbol": "ㄅ",
+    "word": "抱",
+    "emoji": "🤗",
+    "spell": "ㄅㄠˋ",
+    "packs": [
+      "family"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:杯:ㄅㄟ",
+    "symbol": "ㄅ",
+    "word": "杯",
+    "emoji": "☕",
+    "spell": "ㄅㄟ",
+    "packs": [
+      "home",
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:杯子:ㄅㄟ",
+    "symbol": "ㄅ",
+    "word": "杯子",
+    "emoji": "🥤",
+    "spell": "ㄅㄟ",
+    "packs": [
+      "home",
+      "food"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.home.014"
+  },
+  {
+    "id": "ㄅ:北:ㄅㄟˇ",
+    "symbol": "ㄅ",
+    "word": "北",
+    "emoji": "🧭",
+    "spell": "ㄅㄟˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.015"
+  },
+  {
+    "id": "ㄅ:背:ㄅㄟˋ",
+    "symbol": "ㄅ",
+    "word": "背",
+    "emoji": "🎒",
+    "spell": "ㄅㄟˋ",
+    "packs": [
+      "body",
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:本:ㄅㄣˇ",
+    "symbol": "ㄅ",
+    "word": "本",
+    "emoji": "📕",
+    "spell": "ㄅㄣˇ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:鼻子:ㄅㄧˊ",
+    "symbol": "ㄅ",
+    "word": "鼻子",
+    "emoji": "👃",
+    "spell": "ㄅㄧˊ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.body.018"
+  },
+  {
+    "id": "ㄅ:比:ㄅㄧˇ",
+    "symbol": "ㄅ",
+    "word": "比",
+    "emoji": "⚖️",
+    "spell": "ㄅㄧˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.019"
+  },
+  {
+    "id": "ㄅ:筆:ㄅㄧˇ",
+    "symbol": "ㄅ",
+    "word": "筆",
+    "emoji": "✏️",
+    "spell": "ㄅㄧˇ",
+    "packs": [
+      "school",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.school.020"
+  },
+  {
+    "id": "ㄅ:必:ㄅㄧˋ",
+    "symbol": "ㄅ",
+    "word": "必",
+    "emoji": "❗",
+    "spell": "ㄅㄧˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.021"
+  },
+  {
+    "id": "ㄅ:邊:ㄅㄧㄢ",
+    "symbol": "ㄅ",
+    "word": "邊",
+    "emoji": "↔️",
+    "spell": "ㄅㄧㄢ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.022"
+  },
+  {
+    "id": "ㄅ:變:ㄅㄧㄢˋ",
+    "symbol": "ㄅ",
+    "word": "變",
+    "emoji": "🔄",
+    "spell": "ㄅㄧㄢˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.023"
+  },
+  {
+    "id": "ㄅ:表:ㄅㄧㄠˇ",
+    "symbol": "ㄅ",
+    "word": "表",
+    "emoji": "⌚",
+    "spell": "ㄅㄧㄠˇ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:別:ㄅㄧㄝˊ",
+    "symbol": "ㄅ",
+    "word": "別",
+    "emoji": "🚫",
+    "spell": "ㄅㄧㄝˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.025"
+  },
+  {
+    "id": "ㄅ:冰:ㄅㄧㄥ",
+    "symbol": "ㄅ",
+    "word": "冰",
+    "emoji": "🧊",
+    "spell": "ㄅㄧㄥ",
+    "packs": [
+      "food",
+      "nature"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.food.026"
+  },
+  {
+    "id": "ㄅ:冰淇淋:ㄅㄧㄥ",
+    "symbol": "ㄅ",
+    "word": "冰淇淋",
+    "emoji": "🍦",
+    "spell": "ㄅㄧㄥ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:病:ㄅㄧㄥˋ",
+    "symbol": "ㄅ",
+    "word": "病",
+    "emoji": "🤒",
+    "spell": "ㄅㄧㄥˋ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:波:ㄅㄛ",
+    "symbol": "ㄅ",
+    "word": "波",
+    "emoji": "🌊",
+    "spell": "ㄅㄛ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:玻:ㄅㄛ",
+    "symbol": "ㄅ",
+    "word": "玻",
+    "emoji": "🪟",
+    "spell": "ㄅㄛ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:伯:ㄅㄛˊ",
+    "symbol": "ㄅ",
+    "word": "伯",
+    "emoji": "👴",
+    "spell": "ㄅㄛˊ",
+    "packs": [
+      "family"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:不:ㄅㄨˋ",
+    "symbol": "ㄅ",
+    "word": "不",
+    "emoji": "🙅",
+    "spell": "ㄅㄨˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.032"
+  },
+  {
+    "id": "ㄅ:布:ㄅㄨˋ",
+    "symbol": "ㄅ",
+    "word": "布",
+    "emoji": "🧵",
+    "spell": "ㄅㄨˋ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.home.033"
+  },
+  {
+    "id": "ㄅ:步:ㄅㄨˋ",
+    "symbol": "ㄅ",
+    "word": "步",
+    "emoji": "👣",
+    "spell": "ㄅㄨˋ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:部:ㄅㄨˋ",
+    "symbol": "ㄅ",
+    "word": "部",
+    "emoji": "🧩",
+    "spell": "ㄅㄨˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.035"
+  },
+  {
+    "id": "ㄅ:補:ㄅㄨˇ",
+    "symbol": "ㄅ",
+    "word": "補",
+    "emoji": "🩹",
+    "spell": "ㄅㄨˇ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:簿:ㄅㄨˋ",
+    "symbol": "ㄅ",
+    "word": "簿",
+    "emoji": "📓",
+    "spell": "ㄅㄨˋ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:榜:ㄅㄤˇ",
+    "symbol": "ㄅ",
+    "word": "榜",
+    "emoji": "🏆",
+    "spell": "ㄅㄤˇ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:棒:ㄅㄤˋ",
+    "symbol": "ㄅ",
+    "word": "棒",
+    "emoji": "🏏",
+    "spell": "ㄅㄤˋ",
+    "packs": [
+      "park"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:飽:ㄅㄠˇ",
+    "symbol": "ㄅ",
+    "word": "飽",
+    "emoji": "😋",
+    "spell": "ㄅㄠˇ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:爆:ㄅㄠˋ",
+    "symbol": "ㄅ",
+    "word": "爆",
+    "emoji": "💥",
+    "spell": "ㄅㄠˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.041"
+  },
+  {
+    "id": "ㄅ:貝:ㄅㄟˋ",
+    "symbol": "ㄅ",
+    "word": "貝",
+    "emoji": "🐚",
+    "spell": "ㄅㄟˋ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:奔:ㄅㄣ",
+    "symbol": "ㄅ",
+    "word": "奔",
+    "emoji": "🏃",
+    "spell": "ㄅㄣ",
+    "packs": [
+      "park"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:鼻:ㄅㄧˊ",
+    "symbol": "ㄅ",
+    "word": "鼻",
+    "emoji": "👃",
+    "spell": "ㄅㄧˊ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:壁:ㄅㄧˋ",
+    "symbol": "ㄅ",
+    "word": "壁",
+    "emoji": "🧱",
+    "spell": "ㄅㄧˋ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:編:ㄅㄧㄢ",
+    "symbol": "ㄅ",
+    "word": "編",
+    "emoji": "🧶",
+    "spell": "ㄅㄧㄢ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:扁:ㄅㄧㄢˇ",
+    "symbol": "ㄅ",
+    "word": "扁",
+    "emoji": "🫓",
+    "spell": "ㄅㄧㄢˇ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:標:ㄅㄧㄠ",
+    "symbol": "ㄅ",
+    "word": "標",
+    "emoji": "🏷️",
+    "spell": "ㄅㄧㄠ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:兵:ㄅㄧㄥ",
+    "symbol": "ㄅ",
+    "word": "兵",
+    "emoji": "🪖",
+    "spell": "ㄅㄧㄥ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.049"
+  },
+  {
+    "id": "ㄅ:餅:ㄅㄧㄥˇ",
+    "symbol": "ㄅ",
+    "word": "餅",
+    "emoji": "🍪",
+    "spell": "ㄅㄧㄥˇ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:博:ㄅㄛˊ",
+    "symbol": "ㄅ",
+    "word": "博",
+    "emoji": "🎲",
+    "spell": "ㄅㄛˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.051"
+  },
+  {
+    "id": "ㄅ:薄:ㄅㄛˊ",
+    "symbol": "ㄅ",
+    "word": "薄",
+    "emoji": "📄",
+    "spell": "ㄅㄛˊ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄅ:捕:ㄅㄨˇ",
+    "symbol": "ㄅ",
+    "word": "捕",
+    "emoji": "🕸️",
+    "spell": "ㄅㄨˇ",
+    "packs": [
+      "animals"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄆ:爬:ㄆㄚˊ",
+    "symbol": "ㄆ",
+    "word": "爬",
+    "emoji": "🧗",
+    "spell": "ㄆㄚˊ",
+    "packs": [
+      "park",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.park.094"
+  },
+  {
+    "id": "ㄆ:怕:ㄆㄚˋ",
+    "symbol": "ㄆ",
+    "word": "怕",
+    "emoji": "😨",
+    "spell": "ㄆㄚˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.095"
+  },
+  {
+    "id": "ㄆ:拍:ㄆㄞ",
+    "symbol": "ㄆ",
+    "word": "拍",
+    "emoji": "👏",
+    "spell": "ㄆㄞ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.096"
+  },
+  {
+    "id": "ㄆ:排:ㄆㄞˊ",
+    "symbol": "ㄆ",
+    "word": "排",
+    "emoji": "📶",
+    "spell": "ㄆㄞˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.097"
+  },
+  {
+    "id": "ㄆ:牌:ㄆㄞˊ",
+    "symbol": "ㄆ",
+    "word": "牌",
+    "emoji": "🃏",
+    "spell": "ㄆㄞˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.098"
+  },
+  {
+    "id": "ㄆ:盤:ㄆㄢˊ",
+    "symbol": "ㄆ",
+    "word": "盤",
+    "emoji": "🍽️",
+    "spell": "ㄆㄢˊ",
+    "packs": [
+      "home",
+      "food"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.home.099"
+  },
+  {
+    "id": "ㄆ:旁:ㄆㄤˊ",
+    "symbol": "ㄆ",
+    "word": "旁",
+    "emoji": "👉",
+    "spell": "ㄆㄤˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.100"
+  },
+  {
+    "id": "ㄆ:胖:ㄆㄤˋ",
+    "symbol": "ㄆ",
+    "word": "胖",
+    "emoji": "🫧",
+    "spell": "ㄆㄤˋ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.body.101"
+  },
+  {
+    "id": "ㄆ:跑:ㄆㄠˇ",
+    "symbol": "ㄆ",
+    "word": "跑",
+    "emoji": "🏃",
+    "spell": "ㄆㄠˇ",
+    "packs": [
+      "park",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.park.102"
+  },
+  {
+    "id": "ㄆ:跑步:ㄆㄠˇ",
+    "symbol": "ㄆ",
+    "word": "跑步",
+    "emoji": "🏃",
+    "spell": "ㄆㄠˇ",
+    "packs": [
+      "park",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.park.103"
+  },
+  {
+    "id": "ㄆ:泡:ㄆㄠˋ",
+    "symbol": "ㄆ",
+    "word": "泡",
+    "emoji": "🫧",
+    "spell": "ㄆㄠˋ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.home.104"
+  },
+  {
+    "id": "ㄆ:泡泡:ㄆㄠˋ",
+    "symbol": "ㄆ",
+    "word": "泡泡",
+    "emoji": "💭",
+    "spell": "ㄆㄠˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.105"
+  },
+  {
+    "id": "ㄆ:陪:ㄆㄟˊ",
+    "symbol": "ㄆ",
+    "word": "陪",
+    "emoji": "👫",
+    "spell": "ㄆㄟˊ",
+    "packs": [
+      "family"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.family.106"
+  },
+  {
+    "id": "ㄆ:配:ㄆㄟˋ",
+    "symbol": "ㄆ",
+    "word": "配",
+    "emoji": "🔗",
+    "spell": "ㄆㄟˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.107"
+  },
+  {
+    "id": "ㄆ:噴:ㄆㄣ",
+    "symbol": "ㄆ",
+    "word": "噴",
+    "emoji": "💦",
+    "spell": "ㄆㄣ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄆ:朋:ㄆㄥˊ",
+    "symbol": "ㄆ",
+    "word": "朋",
+    "emoji": "🧑‍🤝‍🧑",
+    "spell": "ㄆㄥˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.109"
+  },
+  {
+    "id": "ㄆ:朋友:ㄆㄥˊ",
+    "symbol": "ㄆ",
+    "word": "朋友",
+    "emoji": "👫",
+    "spell": "ㄆㄥˊ",
+    "packs": [
+      "park",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.park.110"
+  },
+  {
+    "id": "ㄆ:皮:ㄆㄧˊ",
+    "symbol": "ㄆ",
+    "word": "皮",
+    "emoji": "🦵",
+    "spell": "ㄆㄧˊ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.body.111"
+  },
+  {
+    "id": "ㄆ:疲:ㄆㄧˊ",
+    "symbol": "ㄆ",
+    "word": "疲",
+    "emoji": "😩",
+    "spell": "ㄆㄧˊ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄆ:匹:ㄆㄧ",
+    "symbol": "ㄆ",
+    "word": "匹",
+    "emoji": "🐴",
+    "spell": "ㄆㄧ",
+    "packs": [
+      "animals"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄆ:偏:ㄆㄧㄢ",
+    "symbol": "ㄆ",
+    "word": "偏",
+    "emoji": "↗️",
+    "spell": "ㄆㄧㄢ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.114"
+  },
+  {
+    "id": "ㄆ:片:ㄆㄧㄢˋ",
+    "symbol": "ㄆ",
+    "word": "片",
+    "emoji": "🧩",
+    "spell": "ㄆㄧㄢˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.115"
+  },
+  {
+    "id": "ㄆ:飄:ㄆㄧㄠ",
+    "symbol": "ㄆ",
+    "word": "飄",
+    "emoji": "🍃",
+    "spell": "ㄆㄧㄠ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄆ:票:ㄆㄧㄠˋ",
+    "symbol": "ㄆ",
+    "word": "票",
+    "emoji": "🎫",
+    "spell": "ㄆㄧㄠˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.117"
+  },
+  {
+    "id": "ㄆ:拼:ㄆㄧㄣ",
+    "symbol": "ㄆ",
+    "word": "拼",
+    "emoji": "🧩",
+    "spell": "ㄆㄧㄣ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄆ:平:ㄆㄧㄥˊ",
+    "symbol": "ㄆ",
+    "word": "平",
+    "emoji": "📏",
+    "spell": "ㄆㄧㄥˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.119"
+  },
+  {
+    "id": "ㄆ:蘋:ㄆㄧㄥˊ",
+    "symbol": "ㄆ",
+    "word": "蘋",
+    "emoji": "🍎",
+    "spell": "ㄆㄧㄥˊ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄆ:蘋果:ㄆㄧㄥˊ",
+    "symbol": "ㄆ",
+    "word": "蘋果",
+    "emoji": "🍎",
+    "spell": "ㄆㄧㄥˊ",
+    "packs": [
+      "food",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.food.121"
+  },
+  {
+    "id": "ㄆ:瓶:ㄆㄧㄥˊ",
+    "symbol": "ㄆ",
+    "word": "瓶",
+    "emoji": "🍾",
+    "spell": "ㄆㄧㄥˊ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄆ:坡:ㄆㄛ",
+    "symbol": "ㄆ",
+    "word": "坡",
+    "emoji": "⛰️",
+    "spell": "ㄆㄛ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄆ:破:ㄆㄛˋ",
+    "symbol": "ㄆ",
+    "word": "破",
+    "emoji": "💔",
+    "spell": "ㄆㄛˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.124"
+  },
+  {
+    "id": "ㄆ:婆:ㄆㄛˊ",
+    "symbol": "ㄆ",
+    "word": "婆",
+    "emoji": "👵",
+    "spell": "ㄆㄛˊ",
+    "packs": [
+      "family"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄆ:普:ㄆㄨˇ",
+    "symbol": "ㄆ",
+    "word": "普",
+    "emoji": "🌍",
+    "spell": "ㄆㄨˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.126"
+  },
+  {
+    "id": "ㄆ:譜:ㄆㄨˇ",
+    "symbol": "ㄆ",
+    "word": "譜",
+    "emoji": "🎼",
+    "spell": "ㄆㄨˇ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄆ:鋪:ㄆㄨˋ",
+    "symbol": "ㄆ",
+    "word": "鋪",
+    "emoji": "🛏️",
+    "spell": "ㄆㄨˋ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄇ:媽:ㄇㄚ",
+    "symbol": "ㄇ",
+    "word": "媽",
+    "emoji": "👩",
+    "spell": "ㄇㄚ",
+    "packs": [
+      "family",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.family.054"
+  },
+  {
+    "id": "ㄇ:媽媽:ㄇㄚ",
+    "symbol": "ㄇ",
+    "word": "媽媽",
+    "emoji": "👩",
+    "spell": "ㄇㄚ",
+    "packs": [
+      "family",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.family.055"
+  },
+  {
+    "id": "ㄇ:麻:ㄇㄚˊ",
+    "symbol": "ㄇ",
+    "word": "麻",
+    "emoji": "🪢",
+    "spell": "ㄇㄚˊ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄇ:馬:ㄇㄚˇ",
+    "symbol": "ㄇ",
+    "word": "馬",
+    "emoji": "🐴",
+    "spell": "ㄇㄚˇ",
+    "packs": [
+      "animals",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.animals.057"
+  },
+  {
+    "id": "ㄇ:買:ㄇㄞˇ",
+    "symbol": "ㄇ",
+    "word": "買",
+    "emoji": "🛒",
+    "spell": "ㄇㄞˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.059"
+  },
+  {
+    "id": "ㄇ:賣:ㄇㄞˋ",
+    "symbol": "ㄇ",
+    "word": "賣",
+    "emoji": "🏷️",
+    "spell": "ㄇㄞˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.060"
+  },
+  {
+    "id": "ㄇ:滿:ㄇㄢˇ",
+    "symbol": "ㄇ",
+    "word": "滿",
+    "emoji": "🈵",
+    "spell": "ㄇㄢˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.061"
+  },
+  {
+    "id": "ㄇ:慢:ㄇㄢˋ",
+    "symbol": "ㄇ",
+    "word": "慢",
+    "emoji": "🐢",
+    "spell": "ㄇㄢˋ",
+    "packs": [
+      "animals"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄇ:忙:ㄇㄤˊ",
+    "symbol": "ㄇ",
+    "word": "忙",
+    "emoji": "😰",
+    "spell": "ㄇㄤˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.063"
+  },
+  {
+    "id": "ㄇ:毛:ㄇㄠˊ",
+    "symbol": "ㄇ",
+    "word": "毛",
+    "emoji": "🪶",
+    "spell": "ㄇㄠˊ",
+    "packs": [
+      "animals"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄇ:貓:ㄇㄠ",
+    "symbol": "ㄇ",
+    "word": "貓",
+    "emoji": "🐱",
+    "spell": "ㄇㄠ",
+    "packs": [
+      "animals",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.animals.065"
+  },
+  {
+    "id": "ㄇ:貓咪:ㄇㄠ",
+    "symbol": "ㄇ",
+    "word": "貓咪",
+    "emoji": "🐱",
+    "spell": "ㄇㄠ",
+    "packs": [
+      "animals",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.animals.066"
+  },
+  {
+    "id": "ㄇ:帽:ㄇㄠˋ",
+    "symbol": "ㄇ",
+    "word": "帽",
+    "emoji": "🎩",
+    "spell": "ㄇㄠˋ",
+    "packs": [
+      "home",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.home.067"
+  },
+  {
+    "id": "ㄇ:帽子:ㄇㄠˋ",
+    "symbol": "ㄇ",
+    "word": "帽子",
+    "emoji": "🎩",
+    "spell": "ㄇㄠˋ",
+    "packs": [
+      "home",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.home.068"
+  },
+  {
+    "id": "ㄇ:沒:ㄇㄟˊ",
+    "symbol": "ㄇ",
+    "word": "沒",
+    "emoji": "🚫",
+    "spell": "ㄇㄟˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.069"
+  },
+  {
+    "id": "ㄇ:美:ㄇㄟˇ",
+    "symbol": "ㄇ",
+    "word": "美",
+    "emoji": "🌸",
+    "spell": "ㄇㄟˇ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄇ:妹:ㄇㄟˋ",
+    "symbol": "ㄇ",
+    "word": "妹",
+    "emoji": "👧",
+    "spell": "ㄇㄟˋ",
+    "packs": [
+      "family"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄇ:門:ㄇㄣˊ",
+    "symbol": "ㄇ",
+    "word": "門",
+    "emoji": "🚪",
+    "spell": "ㄇㄣˊ",
+    "packs": [
+      "home",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.home.072"
+  },
+  {
+    "id": "ㄇ:們:˙ㄇㄣ",
+    "symbol": "ㄇ",
+    "word": "們",
+    "emoji": "👥",
+    "spell": "˙ㄇㄣ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.073"
+  },
+  {
+    "id": "ㄇ:夢:ㄇㄥˋ",
+    "symbol": "ㄇ",
+    "word": "夢",
+    "emoji": "💭",
+    "spell": "ㄇㄥˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.074"
+  },
+  {
+    "id": "ㄇ:米:ㄇㄧˇ",
+    "symbol": "ㄇ",
+    "word": "米",
+    "emoji": "🍚",
+    "spell": "ㄇㄧˇ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.food.075"
+  },
+  {
+    "id": "ㄇ:密:ㄇㄧˋ",
+    "symbol": "ㄇ",
+    "word": "密",
+    "emoji": "🔐",
+    "spell": "ㄇㄧˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.076"
+  },
+  {
+    "id": "ㄇ:棉:ㄇㄧㄢˊ",
+    "symbol": "ㄇ",
+    "word": "棉",
+    "emoji": "☁️",
+    "spell": "ㄇㄧㄢˊ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄇ:麵:ㄇㄧㄢˋ",
+    "symbol": "ㄇ",
+    "word": "麵",
+    "emoji": "🍜",
+    "spell": "ㄇㄧㄢˋ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄇ:秒:ㄇㄧㄠˇ",
+    "symbol": "ㄇ",
+    "word": "秒",
+    "emoji": "⏱️",
+    "spell": "ㄇㄧㄠˇ",
+    "packs": [
+      "numbers"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄇ:妙:ㄇㄧㄠˋ",
+    "symbol": "ㄇ",
+    "word": "妙",
+    "emoji": "✨",
+    "spell": "ㄇㄧㄠˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.080"
+  },
+  {
+    "id": "ㄇ:民:ㄇㄧㄣˊ",
+    "symbol": "ㄇ",
+    "word": "民",
+    "emoji": "🧑",
+    "spell": "ㄇㄧㄣˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.081"
+  },
+  {
+    "id": "ㄇ:明:ㄇㄧㄥˊ",
+    "symbol": "ㄇ",
+    "word": "明",
+    "emoji": "💡",
+    "spell": "ㄇㄧㄥˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.082"
+  },
+  {
+    "id": "ㄇ:名:ㄇㄧㄥˊ",
+    "symbol": "ㄇ",
+    "word": "名",
+    "emoji": "📛",
+    "spell": "ㄇㄧㄥˊ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄇ:鳴:ㄇㄧㄥˊ",
+    "symbol": "ㄇ",
+    "word": "鳴",
+    "emoji": "🔔",
+    "spell": "ㄇㄧㄥˊ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄇ:摸:ㄇㄛ",
+    "symbol": "ㄇ",
+    "word": "摸",
+    "emoji": "✋",
+    "spell": "ㄇㄛ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄇ:魔:ㄇㄛˊ",
+    "symbol": "ㄇ",
+    "word": "魔",
+    "emoji": "🧙",
+    "spell": "ㄇㄛˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.086"
+  },
+  {
+    "id": "ㄇ:末:ㄇㄛˋ",
+    "symbol": "ㄇ",
+    "word": "末",
+    "emoji": "🔚",
+    "spell": "ㄇㄛˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.087"
+  },
+  {
+    "id": "ㄇ:墨:ㄇㄛˋ",
+    "symbol": "ㄇ",
+    "word": "墨",
+    "emoji": "🖋️",
+    "spell": "ㄇㄛˋ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄇ:木:ㄇㄨˋ",
+    "symbol": "ㄇ",
+    "word": "木",
+    "emoji": "🪵",
+    "spell": "ㄇㄨˋ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄇ:目:ㄇㄨˋ",
+    "symbol": "ㄇ",
+    "word": "目",
+    "emoji": "👁️",
+    "spell": "ㄇㄨˋ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄇ:母:ㄇㄨˇ",
+    "symbol": "ㄇ",
+    "word": "母",
+    "emoji": "👩",
+    "spell": "ㄇㄨˇ",
+    "packs": [
+      "family"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄇ:牧:ㄇㄨˋ",
+    "symbol": "ㄇ",
+    "word": "牧",
+    "emoji": "🐑",
+    "spell": "ㄇㄨˋ",
+    "packs": [
+      "animals"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄇ:幕:ㄇㄨˋ",
+    "symbol": "ㄇ",
+    "word": "幕",
+    "emoji": "🎭",
+    "spell": "ㄇㄨˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.093"
+  },
+  {
+    "id": "ㄊ:他:ㄊㄚ",
+    "symbol": "ㄊ",
+    "word": "他",
+    "emoji": "👨",
+    "spell": "ㄊㄚ",
+    "packs": [
+      "family",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.family.316"
+  },
+  {
+    "id": "ㄊ:她:ㄊㄚ",
+    "symbol": "ㄊ",
+    "word": "她",
+    "emoji": "👩",
+    "spell": "ㄊㄚ",
+    "packs": [
+      "family",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.family.317"
+  },
+  {
+    "id": "ㄊ:它:ㄊㄚ",
+    "symbol": "ㄊ",
+    "word": "它",
+    "emoji": "📦",
+    "spell": "ㄊㄚ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.318"
+  },
+  {
+    "id": "ㄊ:塔:ㄊㄚˇ",
+    "symbol": "ㄊ",
+    "word": "塔",
+    "emoji": "🗼",
+    "spell": "ㄊㄚˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.319"
+  },
+  {
+    "id": "ㄊ:踏:ㄊㄚˋ",
+    "symbol": "ㄊ",
+    "word": "踏",
+    "emoji": "👣",
+    "spell": "ㄊㄚˋ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:太:ㄊㄞˋ",
+    "symbol": "ㄊ",
+    "word": "太",
+    "emoji": "☀️",
+    "spell": "ㄊㄞˋ",
+    "packs": [
+      "nature",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.nature.321"
+  },
+  {
+    "id": "ㄊ:太陽:ㄊㄞˋ",
+    "symbol": "ㄊ",
+    "word": "太陽",
+    "emoji": "☀️",
+    "spell": "ㄊㄞˋ",
+    "packs": [
+      "nature",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.nature.322"
+  },
+  {
+    "id": "ㄊ:臺:ㄊㄞˊ",
+    "symbol": "ㄊ",
+    "word": "臺",
+    "emoji": "🏟️",
+    "spell": "ㄊㄞˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.323"
+  },
+  {
+    "id": "ㄊ:抬:ㄊㄞˊ",
+    "symbol": "ㄊ",
+    "word": "抬",
+    "emoji": "🏋️",
+    "spell": "ㄊㄞˊ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:談:ㄊㄢˊ",
+    "symbol": "ㄊ",
+    "word": "談",
+    "emoji": "💬",
+    "spell": "ㄊㄢˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.325"
+  },
+  {
+    "id": "ㄊ:糖:ㄊㄤˊ",
+    "symbol": "ㄊ",
+    "word": "糖",
+    "emoji": "🍬",
+    "spell": "ㄊㄤˊ",
+    "packs": [
+      "food",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.food.326"
+  },
+  {
+    "id": "ㄊ:糖果:ㄊㄤˊ",
+    "symbol": "ㄊ",
+    "word": "糖果",
+    "emoji": "🍬",
+    "spell": "ㄊㄤˊ",
+    "packs": [
+      "food",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.food.327"
+  },
+  {
+    "id": "ㄊ:湯:ㄊㄤ",
+    "symbol": "ㄊ",
+    "word": "湯",
+    "emoji": "🍲",
+    "spell": "ㄊㄤ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:躺:ㄊㄤˇ",
+    "symbol": "ㄊ",
+    "word": "躺",
+    "emoji": "🛏️",
+    "spell": "ㄊㄤˇ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:逃:ㄊㄠˊ",
+    "symbol": "ㄊ",
+    "word": "逃",
+    "emoji": "🏃",
+    "spell": "ㄊㄠˊ",
+    "packs": [
+      "park"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:桃:ㄊㄠˊ",
+    "symbol": "ㄊ",
+    "word": "桃",
+    "emoji": "🍑",
+    "spell": "ㄊㄠˊ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:討:ㄊㄠˇ",
+    "symbol": "ㄊ",
+    "word": "討",
+    "emoji": "🙏",
+    "spell": "ㄊㄠˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.332"
+  },
+  {
+    "id": "ㄊ:套:ㄊㄠˋ",
+    "symbol": "ㄊ",
+    "word": "套",
+    "emoji": "🧤",
+    "spell": "ㄊㄠˋ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:特:ㄊㄜˋ",
+    "symbol": "ㄊ",
+    "word": "特",
+    "emoji": "⭐",
+    "spell": "ㄊㄜˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.334"
+  },
+  {
+    "id": "ㄊ:疼:ㄊㄥˊ",
+    "symbol": "ㄊ",
+    "word": "疼",
+    "emoji": "😣",
+    "spell": "ㄊㄥˊ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:踢:ㄊㄧ",
+    "symbol": "ㄊ",
+    "word": "踢",
+    "emoji": "🦵",
+    "spell": "ㄊㄧ",
+    "packs": [
+      "park"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:提:ㄊㄧˊ",
+    "symbol": "ㄊ",
+    "word": "提",
+    "emoji": "👜",
+    "spell": "ㄊㄧˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.337"
+  },
+  {
+    "id": "ㄊ:題:ㄊㄧˊ",
+    "symbol": "ㄊ",
+    "word": "題",
+    "emoji": "❓",
+    "spell": "ㄊㄧˊ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:體:ㄊㄧˇ",
+    "symbol": "ㄊ",
+    "word": "體",
+    "emoji": "🧍",
+    "spell": "ㄊㄧˇ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:天:ㄊㄧㄢ",
+    "symbol": "ㄊ",
+    "word": "天",
+    "emoji": "🌤️",
+    "spell": "ㄊㄧㄢ",
+    "packs": [
+      "nature",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.nature.340"
+  },
+  {
+    "id": "ㄊ:田:ㄊㄧㄢˊ",
+    "symbol": "ㄊ",
+    "word": "田",
+    "emoji": "🌾",
+    "spell": "ㄊㄧㄢˊ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:甜:ㄊㄧㄢˊ",
+    "symbol": "ㄊ",
+    "word": "甜",
+    "emoji": "🍯",
+    "spell": "ㄊㄧㄢˊ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:挑:ㄊㄧㄠ",
+    "symbol": "ㄊ",
+    "word": "挑",
+    "emoji": "👆",
+    "spell": "ㄊㄧㄠ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.343"
+  },
+  {
+    "id": "ㄊ:條:ㄊㄧㄠˊ",
+    "symbol": "ㄊ",
+    "word": "條",
+    "emoji": "📏",
+    "spell": "ㄊㄧㄠˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.344"
+  },
+  {
+    "id": "ㄊ:跳:ㄊㄧㄠˋ",
+    "symbol": "ㄊ",
+    "word": "跳",
+    "emoji": "🦘",
+    "spell": "ㄊㄧㄠˋ",
+    "packs": [
+      "park",
+      "animals"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:貼:ㄊㄧㄝ",
+    "symbol": "ㄊ",
+    "word": "貼",
+    "emoji": "📎",
+    "spell": "ㄊㄧㄝ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:鐵:ㄊㄧㄝˇ",
+    "symbol": "ㄊ",
+    "word": "鐵",
+    "emoji": "🔩",
+    "spell": "ㄊㄧㄝˇ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:聽:ㄊㄧㄥ",
+    "symbol": "ㄊ",
+    "word": "聽",
+    "emoji": "👂",
+    "spell": "ㄊㄧㄥ",
+    "packs": [
+      "body",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.body.348"
+  },
+  {
+    "id": "ㄊ:停:ㄊㄧㄥˊ",
+    "symbol": "ㄊ",
+    "word": "停",
+    "emoji": "🛑",
+    "spell": "ㄊㄧㄥˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.349"
+  },
+  {
+    "id": "ㄊ:庭:ㄊㄧㄥˊ",
+    "symbol": "ㄊ",
+    "word": "庭",
+    "emoji": "🏡",
+    "spell": "ㄊㄧㄥˊ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:通:ㄊㄨㄥ",
+    "symbol": "ㄊ",
+    "word": "通",
+    "emoji": "🛣️",
+    "spell": "ㄊㄨㄥ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.351"
+  },
+  {
+    "id": "ㄊ:同:ㄊㄨㄥˊ",
+    "symbol": "ㄊ",
+    "word": "同",
+    "emoji": "🤝",
+    "spell": "ㄊㄨㄥˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.352"
+  },
+  {
+    "id": "ㄊ:童:ㄊㄨㄥˊ",
+    "symbol": "ㄊ",
+    "word": "童",
+    "emoji": "🧒",
+    "spell": "ㄊㄨㄥˊ",
+    "packs": [
+      "family"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:桶:ㄊㄨㄥˇ",
+    "symbol": "ㄊ",
+    "word": "桶",
+    "emoji": "🪣",
+    "spell": "ㄊㄨㄥˇ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:痛:ㄊㄨㄥˋ",
+    "symbol": "ㄊ",
+    "word": "痛",
+    "emoji": "😣",
+    "spell": "ㄊㄨㄥˋ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:頭:ㄊㄡˊ",
+    "symbol": "ㄊ",
+    "word": "頭",
+    "emoji": "🗣️",
+    "spell": "ㄊㄡˊ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:投:ㄊㄡˊ",
+    "symbol": "ㄊ",
+    "word": "投",
+    "emoji": "🏀",
+    "spell": "ㄊㄡˊ",
+    "packs": [
+      "park"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:透:ㄊㄡˋ",
+    "symbol": "ㄊ",
+    "word": "透",
+    "emoji": "🪟",
+    "spell": "ㄊㄡˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.358"
+  },
+  {
+    "id": "ㄊ:圖:ㄊㄨˊ",
+    "symbol": "ㄊ",
+    "word": "圖",
+    "emoji": "🗺️",
+    "spell": "ㄊㄨˊ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:土:ㄊㄨˇ",
+    "symbol": "ㄊ",
+    "word": "土",
+    "emoji": "🪨",
+    "spell": "ㄊㄨˇ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:兔:ㄊㄨˋ",
+    "symbol": "ㄊ",
+    "word": "兔",
+    "emoji": "🐰",
+    "spell": "ㄊㄨˋ",
+    "packs": [
+      "animals",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.animals.361"
+  },
+  {
+    "id": "ㄊ:兔子:ㄊㄨˋ",
+    "symbol": "ㄊ",
+    "word": "兔子",
+    "emoji": "🐰",
+    "spell": "ㄊㄨˋ",
+    "packs": [
+      "animals",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.animals.362"
+  },
+  {
+    "id": "ㄊ:團:ㄊㄨㄢˊ",
+    "symbol": "ㄊ",
+    "word": "團",
+    "emoji": "🟠",
+    "spell": "ㄊㄨㄢˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.363"
+  },
+  {
+    "id": "ㄊ:推:ㄊㄨㄟ",
+    "symbol": "ㄊ",
+    "word": "推",
+    "emoji": "👉",
+    "spell": "ㄊㄨㄟ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.364"
+  },
+  {
+    "id": "ㄊ:腿:ㄊㄨㄟˇ",
+    "symbol": "ㄊ",
+    "word": "腿",
+    "emoji": "🦵",
+    "spell": "ㄊㄨㄟˇ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:退:ㄊㄨㄟˋ",
+    "symbol": "ㄊ",
+    "word": "退",
+    "emoji": "🔙",
+    "spell": "ㄊㄨㄟˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.366"
+  },
+  {
+    "id": "ㄊ:拖:ㄊㄨㄛ",
+    "symbol": "ㄊ",
+    "word": "拖",
+    "emoji": "🧲",
+    "spell": "ㄊㄨㄛ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄊ:拖鞋:ㄊㄨㄛ",
+    "symbol": "ㄊ",
+    "word": "拖鞋",
+    "emoji": "🩴",
+    "spell": "ㄊㄨㄛ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:拉:ㄌㄚ",
+    "symbol": "ㄌ",
+    "word": "拉",
+    "emoji": "🧲",
+    "spell": "ㄌㄚ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.369"
+  },
+  {
+    "id": "ㄌ:辣:ㄌㄚˋ",
+    "symbol": "ㄌ",
+    "word": "辣",
+    "emoji": "🌶️",
+    "spell": "ㄌㄚˋ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:來:ㄌㄞˊ",
+    "symbol": "ㄌ",
+    "word": "來",
+    "emoji": "➡️",
+    "spell": "ㄌㄞˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.371"
+  },
+  {
+    "id": "ㄌ:藍:ㄌㄢˊ",
+    "symbol": "ㄌ",
+    "word": "藍",
+    "emoji": "🔵",
+    "spell": "ㄌㄢˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.372"
+  },
+  {
+    "id": "ㄌ:籃:ㄌㄢˊ",
+    "symbol": "ㄌ",
+    "word": "籃",
+    "emoji": "🧺",
+    "spell": "ㄌㄢˊ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:籃球:ㄌㄢˊ",
+    "symbol": "ㄌ",
+    "word": "籃球",
+    "emoji": "🏀",
+    "spell": "ㄌㄢˊ",
+    "packs": [
+      "park",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.park.374"
+  },
+  {
+    "id": "ㄌ:懶:ㄌㄢˇ",
+    "symbol": "ㄌ",
+    "word": "懶",
+    "emoji": "😴",
+    "spell": "ㄌㄢˇ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:浪:ㄌㄤˋ",
+    "symbol": "ㄌ",
+    "word": "浪",
+    "emoji": "🌊",
+    "spell": "ㄌㄤˋ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:狼:ㄌㄤˊ",
+    "symbol": "ㄌ",
+    "word": "狼",
+    "emoji": "🐺",
+    "spell": "ㄌㄤˊ",
+    "packs": [
+      "animals"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:老:ㄌㄠˇ",
+    "symbol": "ㄌ",
+    "word": "老",
+    "emoji": "👴",
+    "spell": "ㄌㄠˇ",
+    "packs": [
+      "family"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:老虎:ㄌㄠˇ",
+    "symbol": "ㄌ",
+    "word": "老虎",
+    "emoji": "🐯",
+    "spell": "ㄌㄠˇ",
+    "packs": [
+      "animals",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.animals.379"
+  },
+  {
+    "id": "ㄌ:老鼠:ㄌㄠˇ",
+    "symbol": "ㄌ",
+    "word": "老鼠",
+    "emoji": "🐭",
+    "spell": "ㄌㄠˇ",
+    "packs": [
+      "animals",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.animals.380"
+  },
+  {
+    "id": "ㄌ:雷:ㄌㄟˊ",
+    "symbol": "ㄌ",
+    "word": "雷",
+    "emoji": "⚡",
+    "spell": "ㄌㄟˊ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:累:ㄌㄟˋ",
+    "symbol": "ㄌ",
+    "word": "累",
+    "emoji": "😫",
+    "spell": "ㄌㄟˋ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:冷:ㄌㄥˇ",
+    "symbol": "ㄌ",
+    "word": "冷",
+    "emoji": "🥶",
+    "spell": "ㄌㄥˇ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:梨:ㄌㄧˊ",
+    "symbol": "ㄌ",
+    "word": "梨",
+    "emoji": "🍐",
+    "spell": "ㄌㄧˊ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:離:ㄌㄧˊ",
+    "symbol": "ㄌ",
+    "word": "離",
+    "emoji": "🚪",
+    "spell": "ㄌㄧˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.385"
+  },
+  {
+    "id": "ㄌ:李:ㄌㄧˇ",
+    "symbol": "ㄌ",
+    "word": "李",
+    "emoji": "🍑",
+    "spell": "ㄌㄧˇ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:里:ㄌㄧˇ",
+    "symbol": "ㄌ",
+    "word": "里",
+    "emoji": "🏘️",
+    "spell": "ㄌㄧˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.387"
+  },
+  {
+    "id": "ㄌ:力:ㄌㄧˋ",
+    "symbol": "ㄌ",
+    "word": "力",
+    "emoji": "💪",
+    "spell": "ㄌㄧˋ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:立:ㄌㄧˋ",
+    "symbol": "ㄌ",
+    "word": "立",
+    "emoji": "🧍",
+    "spell": "ㄌㄧˋ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:麗:ㄌㄧˋ",
+    "symbol": "ㄌ",
+    "word": "麗",
+    "emoji": "✨",
+    "spell": "ㄌㄧˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.390"
+  },
+  {
+    "id": "ㄌ:連:ㄌㄧㄢˊ",
+    "symbol": "ㄌ",
+    "word": "連",
+    "emoji": "🔗",
+    "spell": "ㄌㄧㄢˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.391"
+  },
+  {
+    "id": "ㄌ:臉:ㄌㄧㄢˇ",
+    "symbol": "ㄌ",
+    "word": "臉",
+    "emoji": "😊",
+    "spell": "ㄌㄧㄢˇ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:練:ㄌㄧㄢˋ",
+    "symbol": "ㄌ",
+    "word": "練",
+    "emoji": "🏋️",
+    "spell": "ㄌㄧㄢˋ",
+    "packs": [
+      "park"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:涼:ㄌㄧㄤˊ",
+    "symbol": "ㄌ",
+    "word": "涼",
+    "emoji": "🧊",
+    "spell": "ㄌㄧㄤˊ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:兩:ㄌㄧㄤˇ",
+    "symbol": "ㄌ",
+    "word": "兩",
+    "emoji": "2️⃣",
+    "spell": "ㄌㄧㄤˇ",
+    "packs": [
+      "numbers"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:亮:ㄌㄧㄤˋ",
+    "symbol": "ㄌ",
+    "word": "亮",
+    "emoji": "🌟",
+    "spell": "ㄌㄧㄤˋ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:量:ㄌㄧㄤˋ",
+    "symbol": "ㄌ",
+    "word": "量",
+    "emoji": "⚖️",
+    "spell": "ㄌㄧㄤˋ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:聊:ㄌㄧㄠˊ",
+    "symbol": "ㄌ",
+    "word": "聊",
+    "emoji": "💬",
+    "spell": "ㄌㄧㄠˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.398"
+  },
+  {
+    "id": "ㄌ:林:ㄌㄧㄣˊ",
+    "symbol": "ㄌ",
+    "word": "林",
+    "emoji": "🌲",
+    "spell": "ㄌㄧㄣˊ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:零:ㄌㄧㄥˊ",
+    "symbol": "ㄌ",
+    "word": "零",
+    "emoji": "0️⃣",
+    "spell": "ㄌㄧㄥˊ",
+    "packs": [
+      "numbers"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:領:ㄌㄧㄥˇ",
+    "symbol": "ㄌ",
+    "word": "領",
+    "emoji": "👔",
+    "spell": "ㄌㄧㄥˇ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:另:ㄌㄧㄥˋ",
+    "symbol": "ㄌ",
+    "word": "另",
+    "emoji": "➕",
+    "spell": "ㄌㄧㄥˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.402"
+  },
+  {
+    "id": "ㄌ:流:ㄌㄧㄡˊ",
+    "symbol": "ㄌ",
+    "word": "流",
+    "emoji": "💧",
+    "spell": "ㄌㄧㄡˊ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:留:ㄌㄧㄡˊ",
+    "symbol": "ㄌ",
+    "word": "留",
+    "emoji": "📌",
+    "spell": "ㄌㄧㄡˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.404"
+  },
+  {
+    "id": "ㄌ:溜:ㄌㄧㄡ",
+    "symbol": "ㄌ",
+    "word": "溜",
+    "emoji": "🛝",
+    "spell": "ㄌㄧㄡ",
+    "packs": [
+      "park"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:溜滑梯:ㄌㄧㄡ",
+    "symbol": "ㄌ",
+    "word": "溜滑梯",
+    "emoji": "🛝",
+    "spell": "ㄌㄧㄡ",
+    "packs": [
+      "park"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:六:ㄌㄧㄡˋ",
+    "symbol": "ㄌ",
+    "word": "六",
+    "emoji": "6️⃣",
+    "spell": "ㄌㄧㄡˋ",
+    "packs": [
+      "numbers"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:龍:ㄌㄨㄥˊ",
+    "symbol": "ㄌ",
+    "word": "龍",
+    "emoji": "🐉",
+    "spell": "ㄌㄨㄥˊ",
+    "packs": [
+      "animals"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:籠:ㄌㄨㄥˊ",
+    "symbol": "ㄌ",
+    "word": "籠",
+    "emoji": "🪺",
+    "spell": "ㄌㄨㄥˊ",
+    "packs": [
+      "animals"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:樓:ㄌㄡˊ",
+    "symbol": "ㄌ",
+    "word": "樓",
+    "emoji": "🏢",
+    "spell": "ㄌㄡˊ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:漏:ㄌㄡˋ",
+    "symbol": "ㄌ",
+    "word": "漏",
+    "emoji": "💧",
+    "spell": "ㄌㄡˋ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:路:ㄌㄨˋ",
+    "symbol": "ㄌ",
+    "word": "路",
+    "emoji": "🛤️",
+    "spell": "ㄌㄨˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.412"
+  },
+  {
+    "id": "ㄌ:鹿:ㄌㄨˋ",
+    "symbol": "ㄌ",
+    "word": "鹿",
+    "emoji": "🦌",
+    "spell": "ㄌㄨˋ",
+    "packs": [
+      "animals"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:綠:ㄌㄩˋ",
+    "symbol": "ㄌ",
+    "word": "綠",
+    "emoji": "🟢",
+    "spell": "ㄌㄩˋ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:旅:ㄌㄩˇ",
+    "symbol": "ㄌ",
+    "word": "旅",
+    "emoji": "🧳",
+    "spell": "ㄌㄩˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.415"
+  },
+  {
+    "id": "ㄌ:亂:ㄌㄨㄢˋ",
+    "symbol": "ㄌ",
+    "word": "亂",
+    "emoji": "🌪️",
+    "spell": "ㄌㄨㄢˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.416"
+  },
+  {
+    "id": "ㄌ:輪:ㄌㄨㄣˊ",
+    "symbol": "ㄌ",
+    "word": "輪",
+    "emoji": "⚙️",
+    "spell": "ㄌㄨㄣˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.417"
+  },
+  {
+    "id": "ㄌ:落:ㄌㄨㄛˋ",
+    "symbol": "ㄌ",
+    "word": "落",
+    "emoji": "🍂",
+    "spell": "ㄌㄨㄛˋ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄌ:羅:ㄌㄨㄛˊ",
+    "symbol": "ㄌ",
+    "word": "羅",
+    "emoji": "🕸️",
+    "spell": "ㄌㄨㄛˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.419"
+  },
+  {
+    "id": "ㄍ:嘎:ㄍㄚ",
+    "symbol": "ㄍ",
+    "word": "嘎",
+    "emoji": "🦆",
+    "spell": "ㄍㄚ",
+    "packs": [
+      "animals"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:該:ㄍㄞ",
+    "symbol": "ㄍ",
+    "word": "該",
+    "emoji": "👉",
+    "spell": "ㄍㄞ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.189"
+  },
+  {
+    "id": "ㄍ:改:ㄍㄞˇ",
+    "symbol": "ㄍ",
+    "word": "改",
+    "emoji": "🔧",
+    "spell": "ㄍㄞˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.190"
+  },
+  {
+    "id": "ㄍ:蓋:ㄍㄞˋ",
+    "symbol": "ㄍ",
+    "word": "蓋",
+    "emoji": "🫙",
+    "spell": "ㄍㄞˋ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:乾:ㄍㄢ",
+    "symbol": "ㄍ",
+    "word": "乾",
+    "emoji": "🏜️",
+    "spell": "ㄍㄢ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:甘:ㄍㄢ",
+    "symbol": "ㄍ",
+    "word": "甘",
+    "emoji": "🍬",
+    "spell": "ㄍㄢ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:趕:ㄍㄢˇ",
+    "symbol": "ㄍ",
+    "word": "趕",
+    "emoji": "🏃",
+    "spell": "ㄍㄢˇ",
+    "packs": [
+      "park"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:敢:ㄍㄢˇ",
+    "symbol": "ㄍ",
+    "word": "敢",
+    "emoji": "🦁",
+    "spell": "ㄍㄢˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.196"
+  },
+  {
+    "id": "ㄍ:感:ㄍㄢˇ",
+    "symbol": "ㄍ",
+    "word": "感",
+    "emoji": "💭",
+    "spell": "ㄍㄢˇ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:剛:ㄍㄤ",
+    "symbol": "ㄍ",
+    "word": "剛",
+    "emoji": "💪",
+    "spell": "ㄍㄤ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.198"
+  },
+  {
+    "id": "ㄍ:鋼:ㄍㄤ",
+    "symbol": "ㄍ",
+    "word": "鋼",
+    "emoji": "⚙️",
+    "spell": "ㄍㄤ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.199"
+  },
+  {
+    "id": "ㄍ:高:ㄍㄠ",
+    "symbol": "ㄍ",
+    "word": "高",
+    "emoji": "📏",
+    "spell": "ㄍㄠ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.200"
+  },
+  {
+    "id": "ㄍ:糕:ㄍㄠ",
+    "symbol": "ㄍ",
+    "word": "糕",
+    "emoji": "🍰",
+    "spell": "ㄍㄠ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:告:ㄍㄠˋ",
+    "symbol": "ㄍ",
+    "word": "告",
+    "emoji": "📢",
+    "spell": "ㄍㄠˋ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:哥:ㄍㄜ",
+    "symbol": "ㄍ",
+    "word": "哥",
+    "emoji": "🧒",
+    "spell": "ㄍㄜ",
+    "packs": [
+      "family",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.family.204"
+  },
+  {
+    "id": "ㄍ:哥哥:ㄍㄜ",
+    "symbol": "ㄍ",
+    "word": "哥哥",
+    "emoji": "🧒",
+    "spell": "ㄍㄜ",
+    "packs": [
+      "family",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.family.205"
+  },
+  {
+    "id": "ㄍ:歌:ㄍㄜ",
+    "symbol": "ㄍ",
+    "word": "歌",
+    "emoji": "🎵",
+    "spell": "ㄍㄜ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.206"
+  },
+  {
+    "id": "ㄍ:格:ㄍㄜˊ",
+    "symbol": "ㄍ",
+    "word": "格",
+    "emoji": "🔲",
+    "spell": "ㄍㄜˊ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:個:ㄍㄜˋ",
+    "symbol": "ㄍ",
+    "word": "個",
+    "emoji": "1️⃣",
+    "spell": "ㄍㄜˋ",
+    "packs": [
+      "numbers"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:各:ㄍㄜˋ",
+    "symbol": "ㄍ",
+    "word": "各",
+    "emoji": "🔀",
+    "spell": "ㄍㄜˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.209"
+  },
+  {
+    "id": "ㄍ:給:ㄍㄟˇ",
+    "symbol": "ㄍ",
+    "word": "給",
+    "emoji": "🎁",
+    "spell": "ㄍㄟˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.210"
+  },
+  {
+    "id": "ㄍ:根:ㄍㄣ",
+    "symbol": "ㄍ",
+    "word": "根",
+    "emoji": "🌱",
+    "spell": "ㄍㄣ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:跟:ㄍㄣ",
+    "symbol": "ㄍ",
+    "word": "跟",
+    "emoji": "👣",
+    "spell": "ㄍㄣ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:更:ㄍㄥˋ",
+    "symbol": "ㄍ",
+    "word": "更",
+    "emoji": "📈",
+    "spell": "ㄍㄥˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.213"
+  },
+  {
+    "id": "ㄍ:工:ㄍㄨㄥ",
+    "symbol": "ㄍ",
+    "word": "工",
+    "emoji": "👷",
+    "spell": "ㄍㄨㄥ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.214"
+  },
+  {
+    "id": "ㄍ:公:ㄍㄨㄥ",
+    "symbol": "ㄍ",
+    "word": "公",
+    "emoji": "🏢",
+    "spell": "ㄍㄨㄥ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.215"
+  },
+  {
+    "id": "ㄍ:公園:ㄍㄨㄥ",
+    "symbol": "ㄍ",
+    "word": "公園",
+    "emoji": "🏞️",
+    "spell": "ㄍㄨㄥ",
+    "packs": [
+      "park",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.park.216"
+  },
+  {
+    "id": "ㄍ:功:ㄍㄨㄥ",
+    "symbol": "ㄍ",
+    "word": "功",
+    "emoji": "🏅",
+    "spell": "ㄍㄨㄥ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:弓:ㄍㄨㄥ",
+    "symbol": "ㄍ",
+    "word": "弓",
+    "emoji": "🏹",
+    "spell": "ㄍㄨㄥ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.218"
+  },
+  {
+    "id": "ㄍ:共:ㄍㄨㄥˋ",
+    "symbol": "ㄍ",
+    "word": "共",
+    "emoji": "🤝",
+    "spell": "ㄍㄨㄥˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.219"
+  },
+  {
+    "id": "ㄍ:狗:ㄍㄡˇ",
+    "symbol": "ㄍ",
+    "word": "狗",
+    "emoji": "🐶",
+    "spell": "ㄍㄡˇ",
+    "packs": [
+      "animals",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.animals.220"
+  },
+  {
+    "id": "ㄍ:夠:ㄍㄡˋ",
+    "symbol": "ㄍ",
+    "word": "夠",
+    "emoji": "👍",
+    "spell": "ㄍㄡˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.221"
+  },
+  {
+    "id": "ㄍ:勾:ㄍㄡ",
+    "symbol": "ㄍ",
+    "word": "勾",
+    "emoji": "🪝",
+    "spell": "ㄍㄡ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.222"
+  },
+  {
+    "id": "ㄍ:古:ㄍㄨˇ",
+    "symbol": "ㄍ",
+    "word": "古",
+    "emoji": "🏺",
+    "spell": "ㄍㄨˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.223"
+  },
+  {
+    "id": "ㄍ:骨:ㄍㄨˇ",
+    "symbol": "ㄍ",
+    "word": "骨",
+    "emoji": "🦴",
+    "spell": "ㄍㄨˇ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:鼓:ㄍㄨˇ",
+    "symbol": "ㄍ",
+    "word": "鼓",
+    "emoji": "🥁",
+    "spell": "ㄍㄨˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.225"
+  },
+  {
+    "id": "ㄍ:故:ㄍㄨˋ",
+    "symbol": "ㄍ",
+    "word": "故",
+    "emoji": "📖",
+    "spell": "ㄍㄨˋ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:固:ㄍㄨˋ",
+    "symbol": "ㄍ",
+    "word": "固",
+    "emoji": "🔒",
+    "spell": "ㄍㄨˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.227"
+  },
+  {
+    "id": "ㄍ:瓜:ㄍㄨㄚ",
+    "symbol": "ㄍ",
+    "word": "瓜",
+    "emoji": "🍉",
+    "spell": "ㄍㄨㄚ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:刮:ㄍㄨㄚ",
+    "symbol": "ㄍ",
+    "word": "刮",
+    "emoji": "🌬️",
+    "spell": "ㄍㄨㄚ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:掛:ㄍㄨㄚˋ",
+    "symbol": "ㄍ",
+    "word": "掛",
+    "emoji": "🖼️",
+    "spell": "ㄍㄨㄚˋ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:乖:ㄍㄨㄞ",
+    "symbol": "ㄍ",
+    "word": "乖",
+    "emoji": "😇",
+    "spell": "ㄍㄨㄞ",
+    "packs": [
+      "family"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:怪:ㄍㄨㄞˋ",
+    "symbol": "ㄍ",
+    "word": "怪",
+    "emoji": "👻",
+    "spell": "ㄍㄨㄞˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.232"
+  },
+  {
+    "id": "ㄍ:關:ㄍㄨㄢ",
+    "symbol": "ㄍ",
+    "word": "關",
+    "emoji": "🚪",
+    "spell": "ㄍㄨㄢ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:官:ㄍㄨㄢ",
+    "symbol": "ㄍ",
+    "word": "官",
+    "emoji": "👔",
+    "spell": "ㄍㄨㄢ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.234"
+  },
+  {
+    "id": "ㄍ:管:ㄍㄨㄢˇ",
+    "symbol": "ㄍ",
+    "word": "管",
+    "emoji": "🔧",
+    "spell": "ㄍㄨㄢˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.235"
+  },
+  {
+    "id": "ㄍ:館:ㄍㄨㄢˇ",
+    "symbol": "ㄍ",
+    "word": "館",
+    "emoji": "🏛️",
+    "spell": "ㄍㄨㄢˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.236"
+  },
+  {
+    "id": "ㄍ:光:ㄍㄨㄤ",
+    "symbol": "ㄍ",
+    "word": "光",
+    "emoji": "💡",
+    "spell": "ㄍㄨㄤ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:廣:ㄍㄨㄤˇ",
+    "symbol": "ㄍ",
+    "word": "廣",
+    "emoji": "📐",
+    "spell": "ㄍㄨㄤˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.238"
+  },
+  {
+    "id": "ㄍ:逛:ㄍㄨㄤˋ",
+    "symbol": "ㄍ",
+    "word": "逛",
+    "emoji": "🛍️",
+    "spell": "ㄍㄨㄤˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.239"
+  },
+  {
+    "id": "ㄍ:貴:ㄍㄨㄟˋ",
+    "symbol": "ㄍ",
+    "word": "貴",
+    "emoji": "💎",
+    "spell": "ㄍㄨㄟˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.240"
+  },
+  {
+    "id": "ㄍ:跪:ㄍㄨㄟˋ",
+    "symbol": "ㄍ",
+    "word": "跪",
+    "emoji": "🙏",
+    "spell": "ㄍㄨㄟˋ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:滾:ㄍㄨㄣˇ",
+    "symbol": "ㄍ",
+    "word": "滾",
+    "emoji": "🏀",
+    "spell": "ㄍㄨㄣˇ",
+    "packs": [
+      "park"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:國:ㄍㄨㄛˊ",
+    "symbol": "ㄍ",
+    "word": "國",
+    "emoji": "🏳️",
+    "spell": "ㄍㄨㄛˊ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:果:ㄍㄨㄛˇ",
+    "symbol": "ㄍ",
+    "word": "果",
+    "emoji": "🍎",
+    "spell": "ㄍㄨㄛˇ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄍ:過:ㄍㄨㄛˋ",
+    "symbol": "ㄍ",
+    "word": "過",
+    "emoji": "➡️",
+    "spell": "ㄍㄨㄛˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.245"
+  },
+  {
+    "id": "ㄍ:鍋:ㄍㄨㄛ",
+    "symbol": "ㄍ",
+    "word": "鍋",
+    "emoji": "🍳",
+    "spell": "ㄍㄨㄛ",
+    "packs": [
+      "home",
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:咖:ㄎㄚ",
+    "symbol": "ㄎ",
+    "word": "咖",
+    "emoji": "☕",
+    "spell": "ㄎㄚ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:卡:ㄎㄚˇ",
+    "symbol": "ㄎ",
+    "word": "卡",
+    "emoji": "💳",
+    "spell": "ㄎㄚˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.272"
+  },
+  {
+    "id": "ㄎ:開:ㄎㄞ",
+    "symbol": "ㄎ",
+    "word": "開",
+    "emoji": "🔓",
+    "spell": "ㄎㄞ",
+    "packs": [
+      "home",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.home.273"
+  },
+  {
+    "id": "ㄎ:凱:ㄎㄞˇ",
+    "symbol": "ㄎ",
+    "word": "凱",
+    "emoji": "🏆",
+    "spell": "ㄎㄞˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.274"
+  },
+  {
+    "id": "ㄎ:看:ㄎㄢˋ",
+    "symbol": "ㄎ",
+    "word": "看",
+    "emoji": "👀",
+    "spell": "ㄎㄢˋ",
+    "packs": [
+      "body",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.body.275"
+  },
+  {
+    "id": "ㄎ:砍:ㄎㄢˇ",
+    "symbol": "ㄎ",
+    "word": "砍",
+    "emoji": "🪓",
+    "spell": "ㄎㄢˇ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:康:ㄎㄤ",
+    "symbol": "ㄎ",
+    "word": "康",
+    "emoji": "💪",
+    "spell": "ㄎㄤ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:扛:ㄎㄤˊ",
+    "symbol": "ㄎ",
+    "word": "扛",
+    "emoji": "🏋️",
+    "spell": "ㄎㄤˊ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:考:ㄎㄠˇ",
+    "symbol": "ㄎ",
+    "word": "考",
+    "emoji": "📝",
+    "spell": "ㄎㄠˇ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:烤:ㄎㄠˇ",
+    "symbol": "ㄎ",
+    "word": "烤",
+    "emoji": "🔥",
+    "spell": "ㄎㄠˇ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:靠:ㄎㄠˋ",
+    "symbol": "ㄎ",
+    "word": "靠",
+    "emoji": "🧱",
+    "spell": "ㄎㄠˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.281"
+  },
+  {
+    "id": "ㄎ:科:ㄎㄜ",
+    "symbol": "ㄎ",
+    "word": "科",
+    "emoji": "🔬",
+    "spell": "ㄎㄜ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:棵:ㄎㄜ",
+    "symbol": "ㄎ",
+    "word": "棵",
+    "emoji": "🌳",
+    "spell": "ㄎㄜ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:咳:ㄎㄜˊ",
+    "symbol": "ㄎ",
+    "word": "咳",
+    "emoji": "😷",
+    "spell": "ㄎㄜˊ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:咳嗽:ㄎㄜˊ",
+    "symbol": "ㄎ",
+    "word": "咳嗽",
+    "emoji": "😷",
+    "spell": "ㄎㄜˊ",
+    "packs": [
+      "body",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.body.285"
+  },
+  {
+    "id": "ㄎ:可:ㄎㄜˇ",
+    "symbol": "ㄎ",
+    "word": "可",
+    "emoji": "👍",
+    "spell": "ㄎㄜˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.286"
+  },
+  {
+    "id": "ㄎ:可樂:ㄎㄜˇ",
+    "symbol": "ㄎ",
+    "word": "可樂",
+    "emoji": "🥤",
+    "spell": "ㄎㄜˇ",
+    "packs": [
+      "food",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.food.287"
+  },
+  {
+    "id": "ㄎ:渴:ㄎㄜˇ",
+    "symbol": "ㄎ",
+    "word": "渴",
+    "emoji": "💧",
+    "spell": "ㄎㄜˇ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:克:ㄎㄜˋ",
+    "symbol": "ㄎ",
+    "word": "克",
+    "emoji": "⚖️",
+    "spell": "ㄎㄜˋ",
+    "packs": [
+      "numbers"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:客:ㄎㄜˋ",
+    "symbol": "ㄎ",
+    "word": "客",
+    "emoji": "🙋",
+    "spell": "ㄎㄜˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.290"
+  },
+  {
+    "id": "ㄎ:課:ㄎㄜˋ",
+    "symbol": "ㄎ",
+    "word": "課",
+    "emoji": "📚",
+    "spell": "ㄎㄜˋ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:客廳:ㄎㄜˋ",
+    "symbol": "ㄎ",
+    "word": "客廳",
+    "emoji": "🛋️",
+    "spell": "ㄎㄜˋ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:肯:ㄎㄣˇ",
+    "symbol": "ㄎ",
+    "word": "肯",
+    "emoji": "✅",
+    "spell": "ㄎㄣˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.293"
+  },
+  {
+    "id": "ㄎ:坑:ㄎㄥ",
+    "symbol": "ㄎ",
+    "word": "坑",
+    "emoji": "🕳️",
+    "spell": "ㄎㄥ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:空:ㄎㄨㄥ",
+    "symbol": "ㄎ",
+    "word": "空",
+    "emoji": "🈳",
+    "spell": "ㄎㄨㄥ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.295"
+  },
+  {
+    "id": "ㄎ:孔:ㄎㄨㄥˇ",
+    "symbol": "ㄎ",
+    "word": "孔",
+    "emoji": "🔘",
+    "spell": "ㄎㄨㄥˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.296"
+  },
+  {
+    "id": "ㄎ:恐:ㄎㄨㄥˇ",
+    "symbol": "ㄎ",
+    "word": "恐",
+    "emoji": "😱",
+    "spell": "ㄎㄨㄥˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.297"
+  },
+  {
+    "id": "ㄎ:口:ㄎㄡˇ",
+    "symbol": "ㄎ",
+    "word": "口",
+    "emoji": "👄",
+    "spell": "ㄎㄡˇ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:扣:ㄎㄡˋ",
+    "symbol": "ㄎ",
+    "word": "扣",
+    "emoji": "🔘",
+    "spell": "ㄎㄡˋ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:哭:ㄎㄨ",
+    "symbol": "ㄎ",
+    "word": "哭",
+    "emoji": "😢",
+    "spell": "ㄎㄨ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:苦:ㄎㄨˇ",
+    "symbol": "ㄎ",
+    "word": "苦",
+    "emoji": "😖",
+    "spell": "ㄎㄨˇ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:庫:ㄎㄨˋ",
+    "symbol": "ㄎ",
+    "word": "庫",
+    "emoji": "🏬",
+    "spell": "ㄎㄨˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.302"
+  },
+  {
+    "id": "ㄎ:褲:ㄎㄨˋ",
+    "symbol": "ㄎ",
+    "word": "褲",
+    "emoji": "👖",
+    "spell": "ㄎㄨˋ",
+    "packs": [
+      "home",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.home.303"
+  },
+  {
+    "id": "ㄎ:褲子:ㄎㄨˋ",
+    "symbol": "ㄎ",
+    "word": "褲子",
+    "emoji": "👖",
+    "spell": "ㄎㄨˋ",
+    "packs": [
+      "home",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.home.304"
+  },
+  {
+    "id": "ㄎ:誇:ㄎㄨㄚ",
+    "symbol": "ㄎ",
+    "word": "誇",
+    "emoji": "👏",
+    "spell": "ㄎㄨㄚ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.305"
+  },
+  {
+    "id": "ㄎ:快:ㄎㄨㄞˋ",
+    "symbol": "ㄎ",
+    "word": "快",
+    "emoji": "⚡",
+    "spell": "ㄎㄨㄞˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.306"
+  },
+  {
+    "id": "ㄎ:塊:ㄎㄨㄞˋ",
+    "symbol": "ㄎ",
+    "word": "塊",
+    "emoji": "🧱",
+    "spell": "ㄎㄨㄞˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.307"
+  },
+  {
+    "id": "ㄎ:寬:ㄎㄨㄢ",
+    "symbol": "ㄎ",
+    "word": "寬",
+    "emoji": "↔️",
+    "spell": "ㄎㄨㄢ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.308"
+  },
+  {
+    "id": "ㄎ:筐:ㄎㄨㄤ",
+    "symbol": "ㄎ",
+    "word": "筐",
+    "emoji": "🧺",
+    "spell": "ㄎㄨㄤ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄎ:狂:ㄎㄨㄤˊ",
+    "symbol": "ㄎ",
+    "word": "狂",
+    "emoji": "🤪",
+    "spell": "ㄎㄨㄤˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.311"
+  },
+  {
+    "id": "ㄎ:況:ㄎㄨㄤˋ",
+    "symbol": "ㄎ",
+    "word": "況",
+    "emoji": "📊",
+    "spell": "ㄎㄨㄤˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.312"
+  },
+  {
+    "id": "ㄎ:虧:ㄎㄨㄟ",
+    "symbol": "ㄎ",
+    "word": "虧",
+    "emoji": "📉",
+    "spell": "ㄎㄨㄟ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.313"
+  },
+  {
+    "id": "ㄎ:困:ㄎㄨㄣˋ",
+    "symbol": "ㄎ",
+    "word": "困",
+    "emoji": "😴",
+    "spell": "ㄎㄨㄣˋ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:哈:ㄏㄚ",
+    "symbol": "ㄏ",
+    "word": "哈",
+    "emoji": "😄",
+    "spell": "ㄏㄚ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.129"
+  },
+  {
+    "id": "ㄏ:孩:ㄏㄞˊ",
+    "symbol": "ㄏ",
+    "word": "孩",
+    "emoji": "🧒",
+    "spell": "ㄏㄞˊ",
+    "packs": [
+      "family"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:海:ㄏㄞˇ",
+    "symbol": "ㄏ",
+    "word": "海",
+    "emoji": "🌊",
+    "spell": "ㄏㄞˇ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:害:ㄏㄞˋ",
+    "symbol": "ㄏ",
+    "word": "害",
+    "emoji": "⚠️",
+    "spell": "ㄏㄞˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.132"
+  },
+  {
+    "id": "ㄏ:含:ㄏㄢˊ",
+    "symbol": "ㄏ",
+    "word": "含",
+    "emoji": "👄",
+    "spell": "ㄏㄢˊ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:寒:ㄏㄢˊ",
+    "symbol": "ㄏ",
+    "word": "寒",
+    "emoji": "🥶",
+    "spell": "ㄏㄢˊ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:汗:ㄏㄢˋ",
+    "symbol": "ㄏ",
+    "word": "汗",
+    "emoji": "💦",
+    "spell": "ㄏㄢˋ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:航:ㄏㄤˊ",
+    "symbol": "ㄏ",
+    "word": "航",
+    "emoji": "✈️",
+    "spell": "ㄏㄤˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.136"
+  },
+  {
+    "id": "ㄏ:好:ㄏㄠˇ",
+    "symbol": "ㄏ",
+    "word": "好",
+    "emoji": "👍",
+    "spell": "ㄏㄠˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.137"
+  },
+  {
+    "id": "ㄏ:號:ㄏㄠˋ",
+    "symbol": "ㄏ",
+    "word": "號",
+    "emoji": "#️⃣",
+    "spell": "ㄏㄠˋ",
+    "packs": [
+      "numbers"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:喝:ㄏㄜ",
+    "symbol": "ㄏ",
+    "word": "喝",
+    "emoji": "🥤",
+    "spell": "ㄏㄜ",
+    "packs": [
+      "food"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:河:ㄏㄜˊ",
+    "symbol": "ㄏ",
+    "word": "河",
+    "emoji": "🏞️",
+    "spell": "ㄏㄜˊ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:合:ㄏㄜˊ",
+    "symbol": "ㄏ",
+    "word": "合",
+    "emoji": "🤝",
+    "spell": "ㄏㄜˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.141"
+  },
+  {
+    "id": "ㄏ:和:ㄏㄜˊ",
+    "symbol": "ㄏ",
+    "word": "和",
+    "emoji": "☮️",
+    "spell": "ㄏㄜˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.142"
+  },
+  {
+    "id": "ㄏ:何:ㄏㄜˊ",
+    "symbol": "ㄏ",
+    "word": "何",
+    "emoji": "❓",
+    "spell": "ㄏㄜˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.143"
+  },
+  {
+    "id": "ㄏ:禾:ㄏㄜˊ",
+    "symbol": "ㄏ",
+    "word": "禾",
+    "emoji": "🌾",
+    "spell": "ㄏㄜˊ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:黑:ㄏㄟ",
+    "symbol": "ㄏ",
+    "word": "黑",
+    "emoji": "⬛",
+    "spell": "ㄏㄟ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.145"
+  },
+  {
+    "id": "ㄏ:很:ㄏㄣˇ",
+    "symbol": "ㄏ",
+    "word": "很",
+    "emoji": "💯",
+    "spell": "ㄏㄣˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.146"
+  },
+  {
+    "id": "ㄏ:橫:ㄏㄥˊ",
+    "symbol": "ㄏ",
+    "word": "橫",
+    "emoji": "➖",
+    "spell": "ㄏㄥˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.148"
+  },
+  {
+    "id": "ㄏ:紅:ㄏㄨㄥˊ",
+    "symbol": "ㄏ",
+    "word": "紅",
+    "emoji": "🔴",
+    "spell": "ㄏㄨㄥˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.149"
+  },
+  {
+    "id": "ㄏ:洪:ㄏㄨㄥˊ",
+    "symbol": "ㄏ",
+    "word": "洪",
+    "emoji": "🌊",
+    "spell": "ㄏㄨㄥˊ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:虹:ㄏㄨㄥˊ",
+    "symbol": "ㄏ",
+    "word": "虹",
+    "emoji": "🌈",
+    "spell": "ㄏㄨㄥˊ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:後:ㄏㄡˋ",
+    "symbol": "ㄏ",
+    "word": "後",
+    "emoji": "🔙",
+    "spell": "ㄏㄡˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.152"
+  },
+  {
+    "id": "ㄏ:厚:ㄏㄡˋ",
+    "symbol": "ㄏ",
+    "word": "厚",
+    "emoji": "📚",
+    "spell": "ㄏㄡˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.153"
+  },
+  {
+    "id": "ㄏ:候:ㄏㄡˋ",
+    "symbol": "ㄏ",
+    "word": "候",
+    "emoji": "⏳",
+    "spell": "ㄏㄡˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.154"
+  },
+  {
+    "id": "ㄏ:猴:ㄏㄡˊ",
+    "symbol": "ㄏ",
+    "word": "猴",
+    "emoji": "🐵",
+    "spell": "ㄏㄡˊ",
+    "packs": [
+      "animals",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.animals.155"
+  },
+  {
+    "id": "ㄏ:猴子:ㄏㄡˊ",
+    "symbol": "ㄏ",
+    "word": "猴子",
+    "emoji": "🐵",
+    "spell": "ㄏㄡˊ",
+    "packs": [
+      "animals",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.animals.156"
+  },
+  {
+    "id": "ㄏ:呼:ㄏㄨ",
+    "symbol": "ㄏ",
+    "word": "呼",
+    "emoji": "😮‍💨",
+    "spell": "ㄏㄨ",
+    "packs": [
+      "body"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:忽:ㄏㄨ",
+    "symbol": "ㄏ",
+    "word": "忽",
+    "emoji": "⚡",
+    "spell": "ㄏㄨ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.158"
+  },
+  {
+    "id": "ㄏ:湖:ㄏㄨˊ",
+    "symbol": "ㄏ",
+    "word": "湖",
+    "emoji": "🏞️",
+    "spell": "ㄏㄨˊ",
+    "packs": [
+      "nature"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:狐:ㄏㄨˊ",
+    "symbol": "ㄏ",
+    "word": "狐",
+    "emoji": "🦊",
+    "spell": "ㄏㄨˊ",
+    "packs": [
+      "animals"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:虎:ㄏㄨˇ",
+    "symbol": "ㄏ",
+    "word": "虎",
+    "emoji": "🐯",
+    "spell": "ㄏㄨˇ",
+    "packs": [
+      "animals"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:互:ㄏㄨˋ",
+    "symbol": "ㄏ",
+    "word": "互",
+    "emoji": "🔄",
+    "spell": "ㄏㄨˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.162"
+  },
+  {
+    "id": "ㄏ:戶:ㄏㄨˋ",
+    "symbol": "ㄏ",
+    "word": "戶",
+    "emoji": "🚪",
+    "spell": "ㄏㄨˋ",
+    "packs": [
+      "home"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:護:ㄏㄨˋ",
+    "symbol": "ㄏ",
+    "word": "護",
+    "emoji": "🛡️",
+    "spell": "ㄏㄨˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.164"
+  },
+  {
+    "id": "ㄏ:花:ㄏㄨㄚ",
+    "symbol": "ㄏ",
+    "word": "花",
+    "emoji": "🌸",
+    "spell": "ㄏㄨㄚ",
+    "packs": [
+      "nature",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.nature.165"
+  },
+  {
+    "id": "ㄏ:花園:ㄏㄨㄚ",
+    "symbol": "ㄏ",
+    "word": "花園",
+    "emoji": "🏡",
+    "spell": "ㄏㄨㄚ",
+    "packs": [
+      "home",
+      "park"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:華:ㄏㄨㄚˊ",
+    "symbol": "ㄏ",
+    "word": "華",
+    "emoji": "✨",
+    "spell": "ㄏㄨㄚˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.167"
+  },
+  {
+    "id": "ㄏ:滑:ㄏㄨㄚˊ",
+    "symbol": "ㄏ",
+    "word": "滑",
+    "emoji": "🛝",
+    "spell": "ㄏㄨㄚˊ",
+    "packs": [
+      "park"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:畫:ㄏㄨㄚˋ",
+    "symbol": "ㄏ",
+    "word": "畫",
+    "emoji": "🎨",
+    "spell": "ㄏㄨㄚˋ",
+    "packs": [
+      "school"
+    ],
+    "vocabulary": "broad",
+    "audioId": null
+  },
+  {
+    "id": "ㄏ:話:ㄏㄨㄚˋ",
+    "symbol": "ㄏ",
+    "word": "話",
+    "emoji": "💬",
+    "spell": "ㄏㄨㄚˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.170"
+  },
+  {
+    "id": "ㄏ:懷:ㄏㄨㄞˊ",
+    "symbol": "ㄏ",
+    "word": "懷",
+    "emoji": "💝",
+    "spell": "ㄏㄨㄞˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.171"
+  },
+  {
+    "id": "ㄏ:壞:ㄏㄨㄞˋ",
+    "symbol": "ㄏ",
+    "word": "壞",
+    "emoji": "💔",
+    "spell": "ㄏㄨㄞˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.172"
+  },
+  {
+    "id": "ㄏ:歡:ㄏㄨㄢ",
+    "symbol": "ㄏ",
+    "word": "歡",
+    "emoji": "🎉",
+    "spell": "ㄏㄨㄢ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.173"
+  },
+  {
+    "id": "ㄏ:還:ㄏㄨㄢˊ",
+    "symbol": "ㄏ",
+    "word": "還",
+    "emoji": "↩️",
+    "spell": "ㄏㄨㄢˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.174"
+  },
+  {
+    "id": "ㄏ:環:ㄏㄨㄢˊ",
+    "symbol": "ㄏ",
+    "word": "環",
+    "emoji": "⭕",
+    "spell": "ㄏㄨㄢˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.175"
+  },
+  {
+    "id": "ㄏ:換:ㄏㄨㄢˋ",
+    "symbol": "ㄏ",
+    "word": "換",
+    "emoji": "🔄",
+    "spell": "ㄏㄨㄢˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.176"
+  },
+  {
+    "id": "ㄏ:黃:ㄏㄨㄤˊ",
+    "symbol": "ㄏ",
+    "word": "黃",
+    "emoji": "🟡",
+    "spell": "ㄏㄨㄤˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.177"
+  },
+  {
+    "id": "ㄏ:皇:ㄏㄨㄤˊ",
+    "symbol": "ㄏ",
+    "word": "皇",
+    "emoji": "👑",
+    "spell": "ㄏㄨㄤˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.178"
+  },
+  {
+    "id": "ㄏ:晃:ㄏㄨㄤˋ",
+    "symbol": "ㄏ",
+    "word": "晃",
+    "emoji": "💫",
+    "spell": "ㄏㄨㄤˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.179"
+  },
+  {
+    "id": "ㄏ:回:ㄏㄨㄟˊ",
+    "symbol": "ㄏ",
+    "word": "回",
+    "emoji": "🔙",
+    "spell": "ㄏㄨㄟˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.180"
+  },
+  {
+    "id": "ㄏ:會:ㄏㄨㄟˋ",
+    "symbol": "ㄏ",
+    "word": "會",
+    "emoji": "📅",
+    "spell": "ㄏㄨㄟˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.181"
+  },
+  {
+    "id": "ㄏ:灰:ㄏㄨㄟ",
+    "symbol": "ㄏ",
+    "word": "灰",
+    "emoji": "⬜",
+    "spell": "ㄏㄨㄟ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.182"
+  },
+  {
+    "id": "ㄏ:火:ㄏㄨㄛˇ",
+    "symbol": "ㄏ",
+    "word": "火",
+    "emoji": "🔥",
+    "spell": "ㄏㄨㄛˇ",
+    "packs": [
+      "nature",
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.nature.183"
+  },
+  {
+    "id": "ㄏ:火圈:ㄏㄨㄛˇ",
+    "symbol": "ㄏ",
+    "word": "火圈",
+    "emoji": "🔥",
+    "spell": "ㄏㄨㄛˇ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.184"
+  },
+  {
+    "id": "ㄏ:活:ㄏㄨㄛˊ",
+    "symbol": "ㄏ",
+    "word": "活",
+    "emoji": "✨",
+    "spell": "ㄏㄨㄛˊ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.185"
+  },
+  {
+    "id": "ㄏ:或:ㄏㄨㄛˋ",
+    "symbol": "ㄏ",
+    "word": "或",
+    "emoji": "🔀",
+    "spell": "ㄏㄨㄛˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.186"
+  },
+  {
+    "id": "ㄏ:貨:ㄏㄨㄛˋ",
+    "symbol": "ㄏ",
+    "word": "貨",
+    "emoji": "📦",
+    "spell": "ㄏㄨㄛˋ",
+    "packs": [
+      "core"
+    ],
+    "vocabulary": "core",
+    "audioId": "w.core.187"
+  }
+]
