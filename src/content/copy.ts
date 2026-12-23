@@ -5,7 +5,7 @@ export const COPY = {
   untaken: '沒走', done: '走過了', current: '在這裡', next: '往這裡走', locked: '還沒到',
   endTurn: '結束回合', energy: '能量', hp: '生命', block: '護盾', vulnerable: '易傷',
   stars: '星星', constellations: '星座', retry: '再算一次', skipReward: '先不要',
-  reward: '選一張牌', listen: '聽老師說', replay: '再聽一次', submit: '出招', cancel: '先不要',
+  reward: '選一張牌', listen: '聽老師說', replay: '再聽一次', submit: '出招',
   hint: '提示', correct: '拼對了！', mathCorrect: '算對了！', wrong: '一起看看答案',
   answer: '答案是', back: '返回', close: '關閉', settings: '設定',
   theme: '外觀', system: '跟隨裝置', light: '淺色', dark: '深色', pencil: '鉛筆線', sound: '聲音', on: '開', off: '關',

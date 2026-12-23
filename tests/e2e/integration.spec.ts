@@ -29,8 +29,8 @@ async function begin(page: Page, hero: HeroId, theme: string, pencil: boolean, k
   await page.evaluate(({ theme, pencil }) => localStorage.setItem('zhuyin-spire-slice-settings-v1', JSON.stringify({ theme, pencil, sound: false })), { theme, pencil });
   await page.reload();
   await activate(page, page.getByRole('button', { name: hero === 'echoMage' ? '共鳴武者 留里克' : '數星人 琉', exact: true }), keyboard);
-  await mkdir('/tmp/zr-shots-int', { recursive: true });
-  await page.screenshot({ path: `/tmp/zr-shots-int/${hero}-${theme}-title.png`, fullPage: true });
+  await mkdir('test-results/screenshots/integration', { recursive: true });
+  await page.screenshot({ path: `test-results/screenshots/integration/${hero}-${theme}-title.png`, fullPage: true });
   await activate(page, page.getByRole('button', { name: '開始爬塔', exact: true }), keyboard);
   expect((await read(page)).run.hero).toBe(hero);
   // Select a reproducible seed through the documented save format, before any encounter.
@@ -53,7 +53,7 @@ for (const hero of ['echoMage', 'abacusFist'] as const) for (const theme of ['li
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.setViewportSize({ width: 1024, height: 768 });
     await begin(page, hero, theme, theme === 'light', keyboard);
-    await mkdir('/tmp/zr-shots-int', { recursive: true });
+    await mkdir('test-results/screenshots/integration', { recursive: true });
     const seen = new Set<string>();
     let fights = 0, rewards = 0, rests = 0, ten = false, bank = false, misses = 0, restarted = false;
     for (let action = 0; action < 1500; action++) {
@@ -62,11 +62,11 @@ for (const hero of ['echoMage', 'abacusFist'] as const) for (const theme of ['li
       const scene = `${r.phase}-${r.step}${r.castResult ? '-result' : r.prompt ? '-cast' : ''}`;
       if (!seen.has(scene)) {
         seen.add(scene);
-        await page.screenshot({ path: `/tmp/zr-shots-int/${hero}-${theme}-${scene}.png`, fullPage: true });
+        await page.screenshot({ path: `test-results/screenshots/integration/${hero}-${theme}-${scene}.png`, fullPage: true });
         for (const size of [{width:390,height:844}, {width:640,height:360}, {width:844,height:390}, {width:1280,height:720}]) {
           await page.setViewportSize(size);
           expect(await layoutProblems(page, true), `${scene} ${size.width}`).toEqual([]);
-          if (size.width === 390) await page.screenshot({ path: `/tmp/zr-shots-int/${hero}-${theme}-${scene}-phone.png`, fullPage: true });
+          if (size.width === 390) await page.screenshot({ path: `test-results/screenshots/integration/${hero}-${theme}-${scene}-phone.png`, fullPage: true });
         }
         await page.setViewportSize({width:1024,height:768});
       }
@@ -94,7 +94,7 @@ for (const hero of ['echoMage', 'abacusFist'] as const) for (const theme of ['li
           ten = true;
           if (!bank && c.constellations > 0) {
             bank = true;
-            await page.screenshot({ path: `/tmp/zr-shots-int/${hero}-${theme}-constellation.png`, fullPage: true });
+            await page.screenshot({ path: `test-results/screenshots/integration/${hero}-${theme}-constellation.png`, fullPage: true });
           }
         }
         if (r.castResult) {
@@ -115,7 +115,7 @@ for (const hero of ['echoMage', 'abacusFist'] as const) for (const theme of ['li
             restarted = true; continue;
           }
           const p = r.prompt;
-          if (p.retry) await expect(page.getByRole('button', {name:'先不要',exact:true})).toHaveCount(0);
+          await expect(page.getByRole('button', {name:'先不要',exact:true})).toHaveCount(0);
           if (!p.retry && !p.hintUsed && r.step === 0 && misses >= (hero === 'abacusFist' ? 2 : 1)) {
             if (!r.history[`hint:${r.step}`]) {
               await activate(page, page.getByRole('button', {name:'提示',exact:true}), keyboard);
@@ -137,7 +137,7 @@ for (const hero of ['echoMage', 'abacusFist'] as const) for (const theme of ['li
           if (wrong) {
             misses++;
             const after = (await read(page)).run;
-            expect(after.combat!.energy).toBe(c.energy - CARDS[c.hand.find(x => x.uid === p.cardUid)!.cardId].cost);
+            expect(after.combat!.energy).toBe(c.energy);
             expect(after.combat!.hand.some(x => x.uid === p.cardUid)).toBe(false);
             expect(after.castResult!.correct).toBe(false);
           }
@@ -150,7 +150,12 @@ for (const hero of ['echoMage', 'abacusFist'] as const) for (const theme of ['li
           });
           if (available.length) {
             if (c.targetUid !== target.uid) await activate(page, page.locator(`[data-focus-key="enemy-${target.uid}"]`), keyboard);
-            await activate(page, page.locator(`[data-focus-key="card-${available[0]!.uid}"]`), keyboard);
+            const card = available[0]!;
+            await activate(page, page.locator(`[data-focus-key="card-${card.uid}"]`), keyboard);
+            const opened = (await read(page)).run;
+            expect(opened.prompt!.cardUid).toBe(card.uid);
+            expect(opened.combat!.energy).toBe(c.energy - CARDS[card.cardId].cost);
+            expect(opened.combat!.hand.some(x => x.uid === card.uid)).toBe(false);
           } else {
             await activate(page, page.getByRole('button', { name: '結束回合', exact: true }), keyboard);
             if (await page.getByRole('heading', { name: '休息一下', exact: true }).count()) throw new Error(`Unexpected faint at step ${r.step}`);
@@ -162,7 +167,7 @@ for (const hero of ['echoMage', 'abacusFist'] as const) for (const theme of ['li
     await expect(page.getByRole('heading', { name: '好棒！', exact: true })).toBeVisible();
     expect([fights, rewards, rests]).toEqual([4,4,1]);
     if (hero === 'abacusFist') expect(ten && bank).toBe(true);
-    await page.screenshot({ path: `/tmp/zr-shots-int/${hero}-${theme}-win.png`, fullPage: true });
+    await page.screenshot({ path: `test-results/screenshots/integration/${hero}-${theme}-win.png`, fullPage: true });
     await expect(page.getByRole('heading', { name: '今天的音', exact: true })).toBeVisible();
     expect(await page.evaluate(() => 'uiTest' in window)).toBe(false);
     await activate(page, page.getByRole('button', { name: '再玩一次', exact: true }), keyboard);
@@ -176,7 +181,33 @@ for (const hero of ['echoMage', 'abacusFist'] as const) test(`REAL ${hero}: gent
   for (let turn = 0; turn < 30 && await page.locator('.end-turn').count(); turn++) await page.locator('.end-turn').click();
   await expect(page.getByRole('heading', { name: '休息一下', exact: true })).toBeVisible();
   await expect(page.getByText('下次再一起認注音')).toBeVisible();
-  await page.screenshot({ path: `/tmp/zr-shots-int/${hero}-faint.png`, fullPage: true });
+  await page.screenshot({ path: `test-results/screenshots/integration/${hero}-faint.png`, fullPage: true });
   await page.reload();
   await expect(page.getByRole('button', { name: '開始爬塔', exact: true })).toBeVisible();
+});
+
+for (const hero of ['echoMage', 'abacusFist'] as const) test(`REAL ${hero}: unanswered prompt stays open through Escape and settings`, async ({ page }) => {
+  await begin(page, hero, 'light', true, false);
+  await page.getByRole('button', { name: /史萊姆雙人組/ }).click();
+  const initial = await read(page), card = initial.run.combat!.hand[0]!;
+  await page.locator(`[data-focus-key="card-${card.uid}"]`).click();
+  const opened = await read(page), dialog = page.getByRole('dialog', { name: '出招', exact: true });
+  expect(opened.run.combat!.energy).toBe(initial.run.combat!.energy - CARDS[card.cardId].cost);
+  expect(opened.run.combat!.hand).toHaveLength(initial.run.combat!.hand.length - 1);
+  await expect(dialog.getByRole('button', { name: '先不要', exact: true })).toHaveCount(0);
+  await page.keyboard.press('Escape');
+  await expect(dialog).toBeVisible();
+  expect(await read(page)).toEqual(opened);
+  await dialog.getByRole('button', { name: '設定', exact: true }).click();
+  await expect(page.getByRole('dialog', { name: '設定', exact: true })).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(page.getByRole('dialog', { name: '設定', exact: true })).toHaveCount(0);
+  await expect(dialog).toBeVisible();
+  await expect(dialog.getByRole('button', { name: '設定', exact: true })).toBeFocused();
+  await page.keyboard.press('Escape');
+  await expect(dialog).toBeVisible();
+  expect(await read(page)).toEqual(opened);
+  await page.reload();
+  await expect(page.getByText('這場重新開始，一起再試試。')).toBeVisible();
+  expect((await read(page)).run.combat).toEqual(initial.run.combat);
 });

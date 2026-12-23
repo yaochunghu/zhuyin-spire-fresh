@@ -29,6 +29,10 @@ function invariants(engine: Engine): void {
   assert(c.hand.length <= 10 && c.enemies.length <= 3, 'Board bounds invariant');
   const cards = [...c.hand, ...c.drawPile, ...c.discardPile, ...c.exhaustPile];
   assert(cards.length === run.deck.length && new Set(cards.map(card => card.uid)).size === cards.length, 'Card conservation invariant');
+  if (run.prompt && !run.castResult) {
+    assert(c.pendingCardUid === run.prompt.cardUid && !c.hand.some(card => card.uid === c.pendingCardUid)
+      && c.discardPile.some(card => card.uid === c.pendingCardUid), 'Prompt card must already be spent');
+  }
   assert(c.enemies.every(e => e.hp >= 0 && e.hp <= e.maxHp && e.block >= 0 && e.totalDamage === (e.intent.kind === 'block' ? 0 : e.intent.value * (e.intent.hits ?? 1))), 'Enemy invariant');
 }
 function score(card: CardDef): number {

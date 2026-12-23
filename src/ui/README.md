@@ -15,8 +15,8 @@ slow windows disable it until the app is remounted. Settings cannot override
 that session fallback. Render randomness never uses the engine RNG.
 
 Dialogs trap focus, keep the board inert, restore their opener, and preserve
-token focus during updates. Space/Enter activate controls; Escape cancels a
-pending cast; Backspace removes the last 注音 token. Counts, corrections and
+token focus during updates. Space/Enter activate controls; Escape closes settings
+and leaves the cast prompt open; Backspace removes the last 注音 token. Counts, corrections and
 battle feedback have text equivalents and live announcements. Listening modes
 hide the word unless a hint or visible adult read-aloud fallback requires it.
 Only local clips or a local zh-TW system voice are used; mute stops both.
@@ -30,8 +30,8 @@ The production smoke also serves dist and checks that no browser oracle exists.
 The browser suite covers both heroes and themes, five required viewports,
 all screens and cast states, glyph pixels, setting persistence, theme/pencil
 geometry, focus, audio cancellation, privacy reset and a 4× CPU frame proxy.
-Review screenshots are generated in the temporary screenshot directory by
-the presentation suite. Vertical page scrolling remains available for longer
+Review screenshots are generated under `test-results/screenshots` by
+the browser suite. Vertical page scrolling remains available for longer
 hands and large text; the matrix forbids horizontal overflow and overlapping
 controls. Short landscape casts use two columns with a dedicated action row.
 

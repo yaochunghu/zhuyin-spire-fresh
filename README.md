@@ -22,7 +22,7 @@ npm run test:e2e
 
 The simulation runs 200 seeds × five personas × both heroes, with deterministic save/load comparisons. Browser tests cover real full runs and isolated presentation states. CI runs these checks on pull requests and pushes to main; it does not deploy.
 
-Tab moves between controls; Enter or Space activates them. Escape closes settings or cancels an unanswered initial cast; Backspace removes the last 注音 token. Settings offer device/light/dark appearance, pencil lines and sound. When audio is unavailable or muted, an adult read-aloud line appears.
+Tab moves between controls; Enter or Space activates them. Escape closes settings; an unanswered cast stays open. Playing a card spends the card and Energy as the prompt opens; Backspace removes the last 注音 token. Settings offer device/light/dark appearance, pencil lines and sound. When audio is unavailable or muted, an adult read-aloud line appears.
 
 Progress saves locally under `zhuyin-spire-slice-` keys. Reload resumes the map, reward or rest. Reload during combat restarts that fight and displays a notice. Reload after an ending returns to the title; 再玩一次 starts with a new seed. 清除這次記錄 removes only this game's local data.
 

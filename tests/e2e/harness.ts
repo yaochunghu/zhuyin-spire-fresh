@@ -106,9 +106,6 @@ const engine: Engine = {
           cardUid: c.cardUid,
         };
         break;
-      case "cancelCast":
-        state.run.prompt = null;
-        break;
       case "hint":
         state.run.prompt!.hintUsed = true;
         break;

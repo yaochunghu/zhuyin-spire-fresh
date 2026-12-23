@@ -10,6 +10,6 @@
 - `src/ui`: DOM controls, SVG recipe renderer, pencil layer and audio channel.
 - `tests/fixtures` and `tests/e2e/harness.*`: isolated presentation fixtures. No production entry imports them.
 
-Stable saves restore map, reward and rest exactly. A fight checkpoint records the complete pre-entry map state; loading a fight restores it and repeats encounter entry. Cast feedback remains visible until dismissed, including the last hit. A math retry spends no additional Energy and cannot be cancelled.
+Stable saves restore map, reward and rest exactly. A fight checkpoint records the complete pre-entry map state; loading a fight restores it and repeats encounter entry. Cast feedback remains visible until dismissed, including the last hit. Opening a cast spends the card and Energy immediately. Unanswered prompts stay open until answered; a math retry spends no additional Energy.
 
 See the engine and UI READMEs for implementation details. Integration browser tests read the documented save format for answers and seed selection; production exposes no test state hook.

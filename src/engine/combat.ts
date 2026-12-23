@@ -145,7 +145,7 @@ export function endCombatTurn(run: RunState, events: GameEvent[]): void {
   drawCards(run, RULES.drawPerTurn);
   refreshTargets(c);
 }
-/** Card leaves the hand before draw effects, and enters its pile after the effects. */
+/** Pay at cast opening; resolution keeps the paid card out of its own draw effects. */
 export function spendCard(run: RunState, uid: string): { uid: string; cardId: keyof typeof CARDS } {
   const c = run.combat!;
   const index = c.hand.findIndex(card => card.uid === uid);

@@ -47,7 +47,7 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
   };
   const send = (command: Command) => {
     if (
-      ["cancelCast", "dismissCastResult", "start", "returnToTitle"].includes(
+      ["dismissCastResult", "start", "returnToTitle"].includes(
         command.type,
       )
     ) {
@@ -647,9 +647,6 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
               "available",
             ),
           );
-        if (!p.retry) actions.append(
-          button("先不要", () => send({ type: "cancelCast" }), "secondary"),
-        );
         content.append(clue, answer);
         modal.append(content, actions);
       }
@@ -773,7 +770,7 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
       if (settingsOpen) {
         settingsOpen = false;
         render();
-      } else if (engine.getState().run.prompt && !engine.getState().run.prompt?.retry && !engine.getState().run.castResult) send({ type: "cancelCast" });
+      }
       return;
     }
     const prompt = engine.getState().run.prompt;

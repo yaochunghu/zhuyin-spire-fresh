@@ -74,6 +74,7 @@ function act(state: GameState, command: Command, events: GameEvent[], defaults: 
       }
       refreshTargets(c); requireRule(c.targetUid, 'No living target');
       c.pendingCardUid = card.uid; run.prompt = createPrompt(run, card);
+      c.discardPile.push(spendCard(run, card.uid));
       events.push({ type: 'castOpened', promptId: run.prompt.id });
       if (run.prompt.audioId) events.push({ type: 'audio', audioId: run.prompt.audioId });
       return;
@@ -83,9 +84,6 @@ function act(state: GameState, command: Command, events: GameEvent[], defaults: 
       requireRule(!run.history[`hint:${run.step}`], 'The fight hint was already used');
       run.history[`hint:${run.step}`] = { attempts: 1, correct: 0, streak: 0, recent: [] };
       run.prompt.hintUsed = true; return;
-    case 'cancelCast':
-      requireRule(run.prompt && !run.castResult && !run.prompt.retry, 'Cannot cancel a resolved cast or retry');
-      run.prompt = null; c.pendingCardUid = null; return;
     case 'answerCast': {
       const prompt = run.prompt;
       requireRule(prompt && c.pendingCardUid && !run.castResult, 'No unanswered cast');
@@ -93,15 +91,12 @@ function act(state: GameState, command: Command, events: GameEvent[], defaults: 
       const retryAvailable = !correct && prompt.kind === 'math' && !prompt.retry && !prompt.hintUsed && !c.mathRetryUsed;
       // The first eligible miss reserves the fight's sole retry, even if declined.
       if (retryAvailable) c.mathRetryUsed = true;
-      const instance = prompt.retry
-        ? [...c.discardPile, ...c.exhaustPile].find(card => card.uid === c.pendingCardUid)
-        : spendCard(run, c.pendingCardUid);
+      // Payment happened at opening. Hold the card out of the draw pool while
+      // applying effects, including on retry, then settle it exactly once.
+      const instance = c.discardPile.find(card => card.uid === c.pendingCardUid);
       requireRule(instance, 'Missing pending card');
       const def = CARDS[instance.cardId];
-      if (prompt.retry) {
-        c.discardPile = c.discardPile.filter(card => card.uid !== instance.uid);
-        c.exhaustPile = c.exhaustPile.filter(card => card.uid !== instance.uid);
-      }
+      c.discardPile = c.discardPile.filter(card => card.uid !== instance.uid);
       if (correct) applyCard(run, def, events);
       (correct && def.exhaust ? c.exhaustPile : c.discardPile).push(instance);
       recordAnswer(run, prompt, correct);

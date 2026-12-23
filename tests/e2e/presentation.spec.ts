@@ -46,7 +46,7 @@ for (const theme of ["light", "dark"] as const)
           external.push(r.url());
       });
       await page.emulateMedia({ colorScheme: theme, reducedMotion: "reduce" });
-      await mkdir("/tmp/zr-shots", { recursive: true });
+      await mkdir("test-results/screenshots/presentation", { recursive: true });
       for (const [scene, query] of Object.entries(scenes)) {
         await open(page, query, hero);
         for (const size of sizes) {
@@ -57,7 +57,7 @@ for (const theme of ["light", "dark"] as const)
           ).toEqual([]);
           if (size.width === 390 || size.width === 1024 || size.width === 640)
             await page.screenshot({
-              path: `/tmp/zr-shots/${hero}-${theme}-${scene}-${size.width}.png`,
+              path: `test-results/screenshots/presentation/${hero}-${theme}-${scene}-${size.width}.png`,
               fullPage: true,
             });
         }
@@ -164,7 +164,7 @@ test("pencil changes art only; crisp glyph pixels and boxes, reduced motion stop
     .poll(() => page.locator(".pencil-grain").first().getAttribute("seed"))
     .not.toBe(seed);
 });
-test("keyboard cast, accessible groups, hint, cancellation and correction", async ({
+test("keyboard cast, accessible groups, mandatory prompt and correction", async ({
   page,
 }) => {
   await open(page, "phase=fight");
@@ -187,7 +187,8 @@ test("keyboard cast, accessible groups, hint, cancellation and correction", asyn
   await expect(card).toBeFocused();
   await card.press("Enter");
   await page.keyboard.press("Escape");
-  await expect(card).toBeFocused();
+  await expect(dialog).toBeVisible();
+  await expect(dialog.getByRole("button", { name: "先不要", exact: true })).toHaveCount(0);
   await open(page, "phase=fight&prompt=1", "abacusFist");
   await page.getByRole("button", { name: "4", exact: true }).press("Enter");
   await expect(

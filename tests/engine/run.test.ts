@@ -109,15 +109,29 @@ describe('engine interface and persistence', () => {
 });
 
 describe('cast lifecycle AC5', () => {
-  it('reserves a card for free, blocks turn/retarget, and cancels without spending', () => {
-    const e = setup(); const hand = e.getState().run.combat!.hand;
-    open(e);
-    expect(e.getState().run.combat!.energy).toBe(3);
-    expect(e.getState().run.combat!.hand).toEqual(hand);
-    expect(e.dispatch({ type: 'endTurn' }).events[0]!.type).toBe('invalidCommand');
-    expect(e.dispatch({ type: 'selectTarget', enemyUid: e.getState().run.combat!.enemies[1]!.uid }).events[0]!.type).toBe('invalidCommand');
-    send(e, { type: 'cancelCast' }); expect(e.getState().run.combat!.hand).toEqual(hand);
-    expect(e.getState().run.combat!.energy).toBe(3);
+  it('spends at prompt opening and cannot dismiss an unanswered prompt', () => {
+    const e = setup(['po']); const initial = e.getState();
+    const prompt = open(e); const pending = e.getState();
+    expect(pending.run.combat!.energy).toBe(1);
+    expect(pending.run.combat!.hand).toHaveLength(0);
+    expect(pending.run.combat!.discardPile).toEqual(initial.run.combat!.hand);
+    expect(pending.run.combat!.enemies).toEqual(initial.run.combat!.enemies);
+    for (const command of [
+      { type: 'dismissCastResult' }, { type: 'endTurn' }, { type: 'retryMath' },
+      { type: 'playCard', cardUid: prompt.cardUid },
+      { type: 'selectTarget', enemyUid: pending.run.combat!.enemies[1]!.uid },
+    ] as const) {
+      expect(e.dispatch(command).events[0]!.type).toBe('invalidCommand');
+      expect(e.getState()).toBe(pending);
+    }
+    const saved = decodeSave(encodeSave(pending))!;
+    expect(saved.game).toEqual(pending);
+    const resumed = createEngine({ save: saved });
+    expect(resumed.getState().run.combat).toEqual(initial.run.combat);
+    expect(resumed.getState().run.restartedFight).toBe(true);
+    open(resumed);
+    expect(resumed.getState().run.prompt).toEqual(prompt);
+    expect(resumed.getState().run.combat).toEqual(pending.run.combat);
   });
   it('requires the full ordered syllable including tone and spends exactly once on wrong', () => {
     const e = setup(['po']); const prompt = open(e);
@@ -135,7 +149,6 @@ describe('cast lifecycle AC5', () => {
     expect(e.getState().run.castResult!.retryAvailable).toBe(true);
     expect(e.getState().run.combat!.energy).toBe(2);
     send(e, { type: 'retryMath' }); expect(e.getState().run.prompt).toMatchObject({ contentId: prompt.contentId, retry: true });
-    expect(e.dispatch({ type: 'cancelCast' }).events[0]!.type).toBe('invalidCommand');
     resolve(e); send(e, { type: 'dismissCastResult' });
     expect(e.getState().run.combat!.energy).toBe(2); expect(e.getState().run.combat!.stars).toBe(2);
     expect(e.getState().run.combat!.discardPile).toHaveLength(1);

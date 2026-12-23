@@ -113,7 +113,7 @@ export type Command =
   | { type: 'selectTarget'; enemyUid: string }
   | { type: 'playCard'; cardUid: string; targetUid?: string }
   | { type: 'answerCast'; tokens: readonly string[] }
-  | { type: 'hint' } | { type: 'cancelCast' } | { type: 'retryMath' }
+  | { type: 'hint' } | { type: 'retryMath' }
   | { type: 'dismissCastResult' } | { type: 'endTurn' }
   | { type: 'chooseReward'; cardId: CardId | null }
   | { type: 'rest' } | { type: 'returnToTitle' };
