@@ -41,6 +41,10 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
   live.setAttribute("role", "status");
   live.setAttribute("aria-live", "polite");
   document.body.append(live);
+  const freshSeed = () => {
+    const seed = crypto.getRandomValues(new Uint32Array(1))[0]!;
+    return seed === engine.getState().run.seed ? (seed + 1) >>> 0 : seed;
+  };
   const send = (command: Command) => {
     if (
       ["cancelCast", "dismissCastResult", "start", "returnToTitle"].includes(
@@ -91,7 +95,7 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
       audio.play().catch(unavailable);
     } else {
       const voice = (window.speechSynthesis?.getVoices() ?? []).find(
-        (v) => v.lang.toLowerCase() === "zh-tw",
+        (v) => v.localService && v.lang.toLowerCase() === "zh-tw",
       );
       if (voice) {
         const utterance = new SpeechSynthesisUtterance(text);
@@ -202,6 +206,7 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
           },
           `hero-pick ${selectedHero === hero.id ? "selected" : ""}`,
         );
+        b.setAttribute("aria-label", `${hero.className} ${hero.name}`);
         b.setAttribute("aria-pressed", String(selectedHero === hero.id));
         b.append(
           heroArt(hero.id === "abacusFist"),
@@ -216,7 +221,7 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
           send({
             type: "start",
             hero: selectedHero,
-            seed: crypto.getRandomValues(new Uint32Array(1))[0]!,
+            seed: freshSeed(),
           }),
         "title-start",
       );
@@ -312,7 +317,11 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
           `fighter enemy ${c.targetUid === enemy.uid ? "selected" : ""}`,
         );
         b.disabled = enemy.hp <= 0;
-        const intent = enemy.intent;
+        const intent = { ...enemy.intent };
+        // The guardian's summon is once per fight and requires a free slot.
+        if (!(enemy.phase === 2 && enemy.patternIndex === 1 && c.enemies.length < RULES.maxEnemies))
+          delete intent.summon;
+        const nextSummons = enemy.nextIntent.summon && enemy.phase === 2 && enemy.patternIndex === 0 && c.enemies.length < RULES.maxEnemies;
         const intentLabel = {
           attack: "攻擊",
           heavy: "重擊",
@@ -331,9 +340,10 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
           ),
         );
         if (intent.summon) chip.append(art("chip.summon"));
+        if (enemy.hp === 0) { chip.replaceChildren(); chip.hidden = true; }
         b.setAttribute(
           "aria-label",
-          `${ENEMIES[enemy.enemyId].name}，生命 ${enemy.hp}，${intentLabel[intent.kind]} ${intent.kind === "block" ? intent.value : enemy.totalDamage}${intent.summon ? "，召喚" : ""}`,
+          `${ENEMIES[enemy.enemyId].name}，生命 ${enemy.hp}，${enemy.hp === 0 ? "休息中" : `${intentLabel[intent.kind]} ${intent.kind === "block" ? intent.value : enemy.totalDamage}${intent.summon ? "，召喚" : ""}`}`,
         );
         b.setAttribute("aria-pressed", String(c.targetUid === enemy.uid));
         b.dataset.focusKey = `enemy-${enemy.uid}`;
@@ -341,7 +351,7 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
           chip,
           el(
             "small",
-            `${intentLabel[intent.kind]}${intent.summon ? "・召喚" : ""}`,
+            enemy.hp === 0 ? "休息中" : `${intentLabel[intent.kind]}${intent.summon ? "・召喚" : ""}`,
           ),
           enemyArt(
             enemy.enemyId,
@@ -357,7 +367,7 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
           el("span", `生命 ${enemy.hp} / ${enemy.maxHp}　護盾 ${enemy.block}`),
           el(
             "small",
-            `${enemy.vulnerable ? "易傷 " + enemy.vulnerable + "　" : ""}下回合：${intentLabel[enemy.nextIntent.kind]}${enemy.nextIntent.summon ? "・召喚" : ""}`,
+            enemy.hp === 0 ? "" : `${enemy.vulnerable ? "易傷 " + enemy.vulnerable + "　" : ""}下回合：${intentLabel[enemy.nextIntent.kind]}${nextSummons ? "・召喚" : ""}`,
           ),
         );
         enemies.append(b);
@@ -461,8 +471,10 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
       const stickers = el("div", "", "stickers");
       for (const s of sorted)
         stickers.append(artFace("sticker.frame", { glyph: s }));
+      const earned = el("div", "", "earned");
+      earned.append(stickers);
       section.append(
-        stickers,
+        earned,
         el(
           "p",
           sorted.length ? `你認得了 ${sorted.join(" ")}` : COPY.noStickers,
@@ -473,7 +485,7 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
         const face = card(run.keepsake, () => {});
         keepsake.setAttribute("aria-label", CARDS[run.keepsake].name);
         keepsake.append(...face.childNodes);
-        stickers.append(keepsake);
+        earned.append(keepsake);
       }
       const details = el("details") as HTMLDetailsElement;
       details.open = adultOpen;
@@ -492,7 +504,7 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
             send({
               type: "start",
               hero: run.hero,
-              seed: crypto.getRandomValues(new Uint32Array(1))[0]!,
+              seed: freshSeed(),
             }),
           "primary",
         ),
@@ -520,6 +532,8 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
             "correction",
           ),
         );
+        if (!result.correct && fallback)
+          modal.append(el("p", `${COPY.readAloud}${result.correction}`, "notice"));
         if (result.retryAvailable)
           modal.append(
             decorated(
@@ -623,7 +637,7 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
         }
         if (p.hintUsed)
           answer.append(el("p", `提示：${p.answer.join("")}`, "notice"));
-        else
+        else if (!run.history[`hint:${run.step}`])
           actions.append(
             decorated(
               "提示",
@@ -633,7 +647,7 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
               "available",
             ),
           );
-        actions.append(
+        if (!p.retry) actions.append(
           button("先不要", () => send({ type: "cancelCast" }), "secondary"),
         );
         content.append(clue, answer);
@@ -720,7 +734,7 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
       counts.set(label, count + 1);
       control.dataset.focusKey ??= `${label}-${count}`;
     }
-    const view = `${run.phase}-${settingsOpen ? "settings" : run.prompt ? "cast" : run.castResult ? "result" : "screen"}`;
+    const view = `${run.phase}-${settingsOpen ? "settings" : run.castResult ? "result" : run.prompt ? "cast" : "screen"}`;
     const closingSettings = lastView.endsWith("-settings") && !settingsOpen;
     const restoreKey = closingSettings ? settingsReturnFocus : returnFocus;
     const same = [
@@ -759,7 +773,7 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
       if (settingsOpen) {
         settingsOpen = false;
         render();
-      } else if (engine.getState().run.prompt) send({ type: "cancelCast" });
+      } else if (engine.getState().run.prompt && !engine.getState().run.prompt?.retry && !engine.getState().run.castResult) send({ type: "cancelCast" });
       return;
     }
     const prompt = engine.getState().run.prompt;
@@ -834,6 +848,7 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
     if (correction?.type === "castResolved")
       say(null, correction.result.correction);
   });
+  persistSave(browserStorage(), engine.getState());
   render();
   const initialPrompt = engine.getState().run.prompt;
   if (initialPrompt) {

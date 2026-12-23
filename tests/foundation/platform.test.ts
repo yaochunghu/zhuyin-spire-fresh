@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { createRng, createStreams, random, randomInt, shuffled } from '../../src/platform/rng';
-import { createFixture } from '../../src/fixtures/game';
+import { createFixture } from '../fixtures/game';
 import { decodeSave, encodeSave, loadSave, persistSave } from '../../src/platform/save';
 import { createSettingsStore, resolveTheme } from '../../src/platform/settings';
 import { clearSliceData, SAVE_KEY, SETTINGS_KEY } from '../../src/platform/storage';

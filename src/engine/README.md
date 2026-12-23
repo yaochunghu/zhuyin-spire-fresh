@@ -1,6 +1,6 @@
-# Engine handoff
+# Engine
 
-`createEngine` is the real production factory. It imports no fixture, DOM, storage, timer, wall clock or process-global random source. The public types, approved content, package scripts and UI files were left unchanged. State and transition snapshots are recursively frozen; saves are independent JSON copies. Invalid commands emit one transition with the previous state object and an `invalidCommand` event. Every engine RNG mutation uses the supplied combat, reward or cast stream.
+`createEngine` is the real production factory. It imports no fixture, DOM, storage, timer, wall clock or process-global random source. State and transition snapshots are recursively frozen; saves are independent JSON copies. Invalid commands emit one transition with the previous state object and an `invalidCommand` event. Every engine RNG mutation uses the supplied combat, reward or cast stream.
 
 ## UI integration
 
@@ -45,7 +45,7 @@ The personas use the reference's baseline accuracy, family adjustments, retry/hi
 
 ## Latest verification
 
-All four requested commands passed: build, 84 unit/content tests, 20 content/palette gates, and the full simulation. Simulation runtime was 69.6 seconds for 2,000 runs plus 2,000 complete checkpoint replays.
+The simulation covers 2,000 runs plus 2,000 complete checkpoint replays. See `docs/VERIFICATION.md` for the integration validation results.
 
 | Persona | 共鳴武者 wins / 200 | Win rate | 琉 wins / 200 | Win rate |
 | --- | --- | --- | --- | --- |
@@ -57,4 +57,4 @@ All four requested commands passed: build, 84 unit/content tests, 20 content/pal
 
 The low struggling and 注音-confusable results deserve review; no approved combat or card numbers were changed. Median steady cast-response estimates were 10.46 minutes for 共鳴武者 and 16.59 minutes for 琉, excluding map/reward/rest time. The latter exceeds the proposed twelve-minute target. These are synthetic observations, not new difficulty rulings.
 
-The adversarial parity audit, reference and controlled-policy simulation tables, fixes and remaining intentional differences are recorded in `docs/OPEN_QUESTIONS.md`. The production heuristic is not the reference decision policy; the reported win rates must retain that qualification.
+The adversarial parity audit, reference and controlled-policy simulation tables, fixes and remaining intentional differences are recorded in `docs/ENGINE_AUDIT.md`. The production heuristic is not the reference decision policy; the reported win rates must retain that qualification.

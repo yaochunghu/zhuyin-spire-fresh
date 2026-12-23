@@ -1,34 +1,9 @@
 import { expect, test } from "@playwright/test";
-import { spawn } from "node:child_process";
+import { readdir, readFile } from "node:fs/promises";
 test("built application starts a fight with no test oracle, fixture page or external requests", async ({
   page,
   request,
 }) => {
-  const server = spawn(
-    process.execPath,
-    [
-      "node_modules/vite/bin/vite.js",
-      "preview",
-      "--host",
-      "127.0.0.1",
-      "--port",
-      "4273",
-      "--strictPort",
-    ],
-    { stdio: "ignore" },
-  );
-  try {
-    let ready = false;
-    for (let i = 0; i < 100; i++) {
-      try {
-        if ((await request.get("http://127.0.0.1:4273")).ok()) {
-          ready = true;
-          break;
-        }
-      } catch {}
-      await new Promise((resolve) => setTimeout(resolve, 30));
-    }
-    expect(ready).toBe(true);
     const errors: string[] = [],
       external: string[] = [];
     page.on("pageerror", (e) => errors.push(e.message));
@@ -50,9 +25,10 @@ test("built application starts a fight with no test oracle, fixture page or exte
       "http://127.0.0.1:4273/tests/e2e/harness.html",
     );
     expect(await harness.text()).not.toContain("/tests/e2e/harness.ts");
+    const scripts = (await readdir("dist/assets")).filter(name => name.endsWith(".js"));
+    const bundle = (await Promise.all(scripts.map(name => readFile(`dist/assets/${name}`, "utf8")))).join("\n");
+    for (const marker of ["uiTest", "createFixture", "createFakeEngine", "Synthetic simulation", "tests/e2e", "fixtures/game"])
+      expect(bundle).not.toContain(marker);
     expect(errors).toEqual([]);
     expect(external).toEqual([]);
-  } finally {
-    server.kill();
-  }
 });

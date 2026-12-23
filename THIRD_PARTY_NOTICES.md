@@ -30,7 +30,7 @@ VS-A06, VS-A08 title content and VS-A08 revision 1. They define palette roles,
 parts, layouts and poses for the SVG slice. No third-party artwork, painted
 sprites, web fonts, or reference renderer source code is included. The recipes
 carry no separate third-party asset license in the source notices. 琉's VS-A07
-recipe is pending; the foundation supplies no new character design.
+recipe is pending; the UI uses a temporary stand-in.
 
 ## Development dependencies
 

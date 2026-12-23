@@ -1,0 +1,68 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    name: Build, unit tests, content gates and simulation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Build production application
+        run: npm run build
+      - name: Unit tests
+        run: npm test
+      - name: G1 — 注音 coverage and distractors
+        run: npm run test:gates -- -t '^G1 '
+      - name: G2 — math curriculum and 10,000-draw coverage per cell
+        run: npm run test:gates -- -t '^G2 '
+      - name: G3 and G4 — child copy and audio prerequisites
+        run: npm run test:gates -- -t '^G3 '
+      - name: G5 — seeded reward teaching load
+        run: npm run test:gates -- -t '^G5 '
+      - name: Approved content and palette contrast
+        run: npx vitest run tests/gates/foundation.test.ts tests/gates/palette.test.ts
+      - name: Engine simulation — 200 seeds × 5 personas × both heroes
+        run: npm run sim
+  browser:
+    name: Chromium and WebKit browser acceptance
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Install Chromium and WebKit
+        run: npx playwright install --with-deps chromium webkit
+      - name: Build production application
+        run: npm run build
+      - name: Real-engine runs and presentation smoke
+        run: npm run test:e2e
+      - name: Upload browser evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: browser-evidence
+          path: |
+            test-results
+            /tmp/zr-shots-int
+          if-no-files-found: ignore

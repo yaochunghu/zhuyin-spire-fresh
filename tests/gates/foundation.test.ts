@@ -3,7 +3,7 @@ import { existsSync, readdirSync } from 'node:fs';
 import { AUDIO, CARDS, CARD_POOLS, COPY, HEROES, MATH_ITEMS, STICKER_ORDER, WORDS } from '../../src/content';
 import { ROLE_TABLE } from '../../src/theme';
 
-describe('foundation content (engine draw and reward gates follow in task A)', () => {
+describe('approved content foundation', () => {
   it('contains both complete rosters with shipped starter counts and costs', () => {
     for (const hero of ['echoMage', 'abacusFist'] as const) {
       expect(CARD_POOLS[hero]).toHaveLength(8); expect(HEROES[hero].starterDeck).toHaveLength(10);

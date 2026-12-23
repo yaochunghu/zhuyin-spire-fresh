@@ -1271,3 +1271,19 @@ html[data-pencil="on"] .pencil-trace {
     width: 110px;
   }
 }
+
+.earned {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 16px auto;
+}
+.earned > .stickers {
+  flex: 0 1 560px;
+  align-items: flex-start;
+}
+.earned > .keepsake {
+  flex-shrink: 0;
+}

@@ -1,5 +1,5 @@
 // Browser-only fixture entry. This module is never imported by src or the production HTML.
-import { createFixture, createPromptFixture } from "../../src/fixtures/game";
+import { createFixture, createPromptFixture } from "../fixtures/game";
 import { CARDS, ENEMIES } from "../../src/content";
 import { artFace } from "../../src/ui/art";
 import { mountApp } from "../../src/ui/app";

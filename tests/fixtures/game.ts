@@ -1,7 +1,7 @@
 /** UI development fixtures, deliberately independent of the real combat engine. */
-import { CARDS, DEFAULT_PREFERENCES, ENCOUNTERS, ENEMIES, HEROES, MAP, WORDS, MATH_ITEMS } from '../content';
-import { createStreams } from '../platform/rng';
-import type { CastPrompt, GameState, HeroId, Phase } from '../types';
+import { CARDS, DEFAULT_PREFERENCES, ENCOUNTERS, ENEMIES, HEROES, MAP, WORDS, MATH_ITEMS } from '../../src/content';
+import { createStreams } from '../../src/platform/rng';
+import type { CastPrompt, GameState, HeroId, Phase } from '../../src/types';
 
 export function createFixture(phase: Phase = 'title', hero: HeroId = 'echoMage', seed = 1): GameState {
   const definition = HEROES[hero];

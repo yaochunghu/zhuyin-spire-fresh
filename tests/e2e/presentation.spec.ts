@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
+import { layoutProblems } from "./layout";
 import { mkdir, readdir, readFile } from "node:fs/promises";
 const sizes = [
   { width: 640, height: 360 },
@@ -27,57 +28,6 @@ const scenes: Record<string, string> = {
 async function open(page: Page, scene: string, hero = "echoMage") {
   await page.goto(`/tests/e2e/harness.html?hero=${hero}&${scene}`);
   await expect(page.locator("main")).toBeVisible();
-}
-async function layoutProblems(page: Page) {
-  return page.evaluate(() => {
-    const issues: string[] = [];
-    if (document.documentElement.scrollWidth > innerWidth + 1)
-      issues.push("document horizontal overflow");
-    const dialog = [
-      ...document.querySelectorAll<HTMLElement>("[role=dialog]"),
-    ].at(-1);
-    const scope = dialog ?? document.querySelector("main")!;
-    if (dialog && dialog.scrollWidth > dialog.clientWidth + 1)
-      issues.push("dialog horizontal overflow");
-    if (dialog && dialog.scrollHeight > dialog.clientHeight + 1)
-      issues.push("fixture dialog content exceeds viewport");
-    const controls = [
-      ...scope.querySelectorAll<HTMLElement>("button,summary"),
-    ].filter(
-      (n) => !n.closest("[inert]") && getComputedStyle(n).display !== "none",
-    );
-    for (const n of controls) {
-      const r = n.getBoundingClientRect();
-      if (r.left < -0.5 || r.right > innerWidth + 0.5)
-        issues.push(
-          `${n.getAttribute("aria-label") ?? n.textContent} outside horizontally`,
-        );
-    }
-    for (let i = 0; i < controls.length; i++)
-      for (let j = i + 1; j < controls.length; j++) {
-        const a = controls[i]!,
-          b = controls[j]!;
-        if (a.contains(b) || b.contains(a)) continue;
-        const x = a.getBoundingClientRect(),
-          y = b.getBoundingClientRect();
-        if (
-          Math.min(x.right, y.right) - Math.max(x.left, y.left) > 2 &&
-          Math.min(x.bottom, y.bottom) - Math.max(x.top, y.top) > 2
-        )
-          issues.push(
-            `controls overlap: ${a.getAttribute("aria-label") ?? a.textContent} / ${b.getAttribute("aria-label") ?? b.textContent}`,
-          );
-      }
-    for (const n of document.querySelectorAll(
-      "[data-glyph],.button-label,.hud span,.question,.correction",
-    ))
-      for (let p: Element | null = n; p; p = p.parentElement) {
-        const style = getComputedStyle(p);
-        if (style.filter !== "none")
-          issues.push(`filtered glyph ${n.textContent}`);
-      }
-    return issues;
-  });
 }
 for (const theme of ["light", "dark"] as const)
   for (const hero of ["echoMage", "abacusFist"])
@@ -286,7 +236,9 @@ test("all sixteen card faces use frame recipes and production has no browser har
 test("4× CPU battle frame proxy remains above 24 fps", async ({
   page,
   context,
+  browserName,
 }) => {
+  test.skip(browserName !== "chromium", "CDP throttling is Chromium-only");
   await page.setViewportSize({ width: 1024, height: 768 });
   await open(page, "phase=fight&pack=boss", "abacusFist");
   const cdp = await context.newCDPSession(page);

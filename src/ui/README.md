@@ -19,7 +19,7 @@ token focus during updates. Space/Enter activate controls; Escape cancels a
 pending cast; Backspace removes the last 注音 token. Counts, corrections and
 battle feedback have text equivalents and live announcements. Listening modes
 hide the word unless a hint or visible adult read-aloud fallback requires it.
-Only local clips or an explicitly zh-TW system voice are used; mute stops both.
+Only local clips or a local zh-TW system voice are used; mute stops both.
 
 Browser fixtures and their state hook live under tests/e2e and are separate
 HTML entry points. Vite's production entry does not import those tests.
@@ -35,11 +35,8 @@ the presentation suite. Vertical page scrolling remains available for longer
 hands and large text; the matrix forbids horizontal overflow and overlapping
 controls. Short landscape casts use two columns with a dedicated action row.
 
-The engine barrel in this UI worktree still exports the foundation fake engine.
-Agent A owns its replacement. Therefore this branch does not claim completed
-combat, deterministic full-run replay, real math retry accounting, or full-run
-keyboard smoke until integration. The browser fixture can present those UI
-states without substituting combat behavior into the production UI. The
-foundation fake-engine dependency will also remain in the production bundle
-until A's barrel is integrated; the separate browser harness is absent.
-No shared contract changes were made.
+The application imports the real engine. Full integration tests complete both heroes
+in both themes, exercise map/reward/rest reloads, restart a pending fight,
+check wrong-answer spending and retry controls, and repeat dark-theme runs
+using only Tab and Enter. Fixture screens supplement those real runs for the
+responsive, glyph and presentation matrix; they are not shipped.
