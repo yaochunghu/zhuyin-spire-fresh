@@ -164,6 +164,13 @@ describe('cast lifecycle AC5', () => {
     expect(e.getState().run.combat!.energy).toBe(2); expect(e.getState().run.combat!.stars).toBe(0);
     expect(e.getState().run.combat!.discardPile).toHaveLength(1);
   });
+  it('declining the first math retry cannot offer another retry later in the fight', () => {
+    const e = setup(['ab_m001'], 'abacusFist'); open(e); resolve(e, false);
+    expect(e.getState().run.combat!.mathRetryUsed).toBe(true);
+    send(e, { type: 'dismissCastResult' }); send(e, { type: 'endTurn' });
+    open(e); resolve(e, false);
+    expect(e.getState().run.castResult!.retryAvailable).toBe(false);
+  });
   it('successful final hit defers rewards until feedback is dismissed', () => {
     const e = setup(['ge', 'ge', 'ge', 'bo', 'mo']);
     for (let n = 0; n < 20; n++) {

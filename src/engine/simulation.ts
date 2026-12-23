@@ -117,7 +117,9 @@ export function simulateRun(seed: number, hero: HeroId, persona: Persona, resume
           const bank = prompt.tokens;
           if (prompt.answer.some(token => CONFUSABLE_PAIRS.some(pair => pair.includes(token) && [...pair].some(other => other !== token && bank.includes(other))))) correct = false;
         }
-        if (persona === 'mistap' && random(rng) < 0.08) correct = false;
+        // The reference's extra mistaps use the 注音 keyboard (or a numeric pad).
+        // Slice math is single-choice, so that extra error does not apply.
+        if (persona === 'mistap' && random(rng) < 0.08 && prompt.kind === 'zhuyin') correct = false;
         responseMs += responseTime(persona, timeRng);
         command(engine, { type: 'answerCast', tokens: correct ? prompt.answer : wrongTokens(engine, persona, rng) });
         casts++; streak = correct ? 0 : streak + 1; maxWrongStreak = Math.max(maxWrongStreak, streak);

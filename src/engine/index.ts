@@ -91,6 +91,8 @@ function act(state: GameState, command: Command, events: GameEvent[], defaults: 
       requireRule(prompt && c.pendingCardUid && !run.castResult, 'No unanswered cast');
       const correct = prompt.answer.length === command.tokens.length && prompt.answer.every((s, i) => s === command.tokens[i]);
       const retryAvailable = !correct && prompt.kind === 'math' && !prompt.retry && !prompt.hintUsed && !c.mathRetryUsed;
+      // The first eligible miss reserves the fight's sole retry, even if declined.
+      if (retryAvailable) c.mathRetryUsed = true;
       const instance = prompt.retry
         ? [...c.discardPile, ...c.exhaustPile].find(card => card.uid === c.pendingCardUid)
         : spendCard(run, c.pendingCardUid);
@@ -118,8 +120,8 @@ function act(state: GameState, command: Command, events: GameEvent[], defaults: 
       return;
     }
     case 'retryMath':
-      requireRule(run.castResult?.retryAvailable && run.prompt?.kind === 'math' && !c.mathRetryUsed, 'No math retry available');
-      c.mathRetryUsed = true; run.prompt.retry = true; run.prompt.hintUsed = false; run.castResult = null;
+      requireRule(run.castResult?.retryAvailable && run.prompt?.kind === 'math' && !run.prompt.retry, 'No math retry available');
+      run.prompt.retry = true; run.prompt.hintUsed = false; run.castResult = null;
       events.push({ type: 'castOpened', promptId: run.prompt.id }); return;
     case 'dismissCastResult':
       requireRule(run.castResult, 'No cast result to dismiss');

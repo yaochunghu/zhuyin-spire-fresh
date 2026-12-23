@@ -24,7 +24,7 @@ export function eligibleMath(cardId: CardId, preferences?: CastPreferences, hist
     const recent = history[lessonKey(cardId)]?.recent ?? [];
     const lowered = !!history[`lowered:math:${cast.family}`] || (!familyProgress && recent.slice(-5).filter(x => !x).length >= 2);
     const drop = preferences.adaptive && lowered ? 1 : 0;
-    requested = Math.max(preferences.mathFloor, Math.min(cast.tier - drop, preferences.mathCeiling)) as Tier;
+    requested = Math.min(cast.tier, Math.max(preferences.mathFloor, Math.min(cast.tier - drop, preferences.mathCeiling))) as Tier;
   }
   const supported = [...cells.keys()].filter(k => k.startsWith(`${cast.family}@`)).map(k => Number(k.split('@')[1]) as Tier);
   const tier = supported.filter(t => t <= requested).sort((a, b) => b - a)[0] ?? Math.min(...supported) as Tier;

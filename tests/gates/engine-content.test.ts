@@ -162,6 +162,9 @@ describe('G2 slice curriculum and reachable math variants', () => {
     preferences.mathFloor = 2;
     expect(eligibleMath('ab_m011', preferences, history).every(m => m.tier === 2)).toBe(true);
     expect(eligibleMath('ab_m001', preferences).every(m => m.tier === 1)).toBe(true);
+    // A high parent floor cannot turn a nominal T1 card into a T2 question.
+    expect(eligibleMath('ab_m003', preferences).every(m => m.tier === 1)).toBe(true);
+    expect(eligibleMath('ab_m002', preferences).every(m => m.tier === 1)).toBe(true);
   });
 });
 

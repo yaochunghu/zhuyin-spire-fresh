@@ -7,7 +7,7 @@
 - Render `getState()` before subscribing. Subscription does not immediately call the listener.
 - Give `castResult` display priority over `prompt`. For an eligible math retry both are present: the result contains feedback and the retained prompt supplies `retryMath`. Dismissing feedback declines that retry. Selecting a card reserves it for free; cancel is available before its initial answer. The first answer spends the card and Energy. A retry cannot be cancelled and never pays again.
 - A successful cast also leaves feedback open. Dismiss it before another play or end turn. The final hit defers the reward transition until this dismissal. A wrong answer always retains correction until dismissal or retry.
-- `hint` is once per fight. A hinted wrong math answer does not consume the retry. Taking `retryMath` consumes the fight's retry; declining it does not. Successful exhaust cards enter exhaust; a fizzle enters discard. A retry's draw effect cannot draw the pending card itself.
+- `hint` is once per fight. A hinted wrong math answer does not consume the retry. The first eligible miss reserves the fight's retry, including when its offer is declined. Successful exhaust cards enter exhaust; a fizzle enters discard. A retry's draw effect cannot draw the pending card itself.
 - `EnemyState.intent` and `totalDamage` describe this enemy phase. Damage can change `nextIntent`, but cannot change that current promise. Guardian `phase`: 0 normal, 1 queued phase-entry shield, 2 phase pattern. Crossing 21 HP preserves the current action, then shield 8, heavy 10, shield 6 with a summon, three hits of 2, attack 7, repeat. Only the first summon step summons; the newborn waits until the following enemy phase. Defeated slots still count toward the three-slot limit, as in the reference.
 - Initial restoration of a fight rewinds the entire pre-entry map snapshot and re-enters the selected node. Render `restartedFight` immediately. Because subscriptions are not called on registration, the `fightRestarted` event is queued for the first dispatch. Stable map, reward and rest saves restore byte-for-byte. End saves open title.
 - The boss pick is a keepsake, never added to the playable deck. The ending step is 5 for both endings. Rest emits the real capped heal amount, including zero when already full.
@@ -45,14 +45,16 @@ The personas use the reference's baseline accuracy, family adjustments, retry/hi
 
 ## Latest verification
 
-All four requested commands passed: build, 62 unit/content tests, 20 content/palette gates, and the full simulation. Simulation runtime was 76.7 seconds for 2,000 runs plus 2,000 complete checkpoint replays.
+All four requested commands passed: build, 84 unit/content tests, 20 content/palette gates, and the full simulation. Simulation runtime was 69.6 seconds for 2,000 runs plus 2,000 complete checkpoint replays.
 
 | Persona | 共鳴武者 wins / 200 | Win rate | 琉 wins / 200 | Win rate |
 | --- | --- | --- | --- | --- |
 | steady | 132 | 66.0% | 189 | 94.5% |
 | struggling | 41 | 20.5% | 2 | 1.0% |
 | confusable | 13 | 6.5% | 189 | 94.5% |
-| mistap | 76 | 38.0% | 148 | 74.0% |
+| mistap | 76 | 38.0% | 191 | 95.5% |
 | fast | 196 | 98.0% | 200 | 100.0% |
 
 The low struggling and 注音-confusable results deserve review; no approved combat or card numbers were changed. Median steady cast-response estimates were 10.46 minutes for 共鳴武者 and 16.59 minutes for 琉, excluding map/reward/rest time. The latter exceeds the proposed twelve-minute target. These are synthetic observations, not new difficulty rulings.
+
+The adversarial parity audit, reference and controlled-policy simulation tables, fixes and remaining intentional differences are recorded in `docs/OPEN_QUESTIONS.md`. The production heuristic is not the reference decision policy; the reported win rates must retain that qualification.
