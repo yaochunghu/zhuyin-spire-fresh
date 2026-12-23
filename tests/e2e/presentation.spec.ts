@@ -62,17 +62,19 @@ for (const theme of ["light", "dark"] as const)
             });
         }
         if (scene === "wrong") {
-          await expect(
-            page.getByText("一起看看答案", { exact: true }),
-          ).toBeVisible();
-          if (hero === "abacusFist")
+          const heading = page.getByText("一起看看答案", { exact: true });
+          if (hero === "abacusFist") {
+            await expect(heading).toHaveCount(0);
+            await expect(page.locator(".correction")).toHaveCount(0);
             await expect(
               page.getByRole("button", { name: "再算一次" }),
             ).toBeVisible();
-          else
+          } else {
+            await expect(heading).toBeVisible();
             await expect(
               page.getByRole("button", { name: "再算一次" }),
             ).toHaveCount(0);
+          }
         }
         if (scene === "battle")
           await expect(
@@ -193,7 +195,8 @@ test("keyboard cast, accessible groups, mandatory prompt and correction", async 
   await page.getByRole("button", { name: "4", exact: true }).press("Enter");
   await expect(
     page.getByRole("heading", { name: "一起看看答案" }),
-  ).toBeVisible();
+  ).toHaveCount(0);
+  await expect(page.locator(".correction")).toHaveCount(0);
   await page.getByRole("button", { name: "再算一次" }).press("Enter");
   await expect(
     page.getByRole("button", { name: "5", exact: true }),

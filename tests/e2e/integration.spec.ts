@@ -99,7 +99,12 @@ for (const hero of ['echoMage', 'abacusFist'] as const) for (const theme of ['li
         }
         if (r.castResult) {
           if (!r.castResult.correct) {
-            await expect(page.locator('.correction')).toHaveText(r.castResult.correction);
+            if (r.castResult.retryAvailable) {
+              await expect(page.getByText('一起看看答案', { exact: true })).toHaveCount(0);
+              await expect(page.locator('.correction')).toHaveCount(0);
+              await expect(page.locator('.notice').filter({ hasText: '答案是' })).toHaveCount(0);
+              await expect(page.getByRole('dialog')).not.toContainText(r.castResult.correction);
+            } else await expect(page.locator('.correction')).toHaveText(r.castResult.correction);
             await expect(page.getByRole('button', { name: '再算一次', exact: true })).toHaveCount(r.castResult.retryAvailable ? 1 : 0);
           }
           if (r.castResult.retryAvailable) await expect(page.getByRole('button', {name:'再算一次',exact:true})).toBeFocused();

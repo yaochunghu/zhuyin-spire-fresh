@@ -13,7 +13,7 @@ import { persistSave } from "../platform/save";
 import { browserStorage, clearSliceData } from "../platform/storage";
 import { createSettingsStore, resolveTheme } from "../platform/settings";
 import { applyTheme } from "../theme";
-import type { CardId, Command, Engine, HeroId } from "../types";
+import type { CardId, CastResult, Command, Engine, HeroId } from "../types";
 import { art, artFace, enemyArt, heroArt } from "./art";
 import { startPencil } from "./pencil";
 import "./shell.css";
@@ -27,6 +27,9 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
     promptId = "",
     audio: HTMLAudioElement | null = null,
     fallback = false;
+  let revealedResultId = "";
+  const offersRetry = (result: CastResult) =>
+    result.retryAvailable && result.promptId !== revealedResultId;
   let hurtTargets: string[] = [];
   let lastPrompt = "",
     feedback = "",
@@ -520,21 +523,27 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
       modal.append(button("設定", openSettings, "cast-settings"));
       if (run.castResult) {
         const result = run.castResult;
+        const retryOffered = offersRetry(result);
+        if (!retryOffered)
+          modal.append(el("h2", result.correct ? "答對了！" : "一起看看答案"));
         modal.append(
-          el("h2", result.correct ? "答對了！" : "一起看看答案"),
           art(
             result.correct ? "fx.right" : "fx.wrong",
             result.correct ? "burst" : "static",
           ),
-          el(
-            "p",
-            result.correct ? "這張牌出招了！" : result.correction,
-            "correction",
-          ),
         );
-        if (!result.correct && fallback)
-          modal.append(el("p", `${COPY.readAloud}${result.correction}`, "notice"));
-        if (result.retryAvailable)
+        if (!retryOffered) {
+          modal.append(
+            el(
+              "p",
+              result.correct ? "這張牌出招了！" : result.correction,
+              "correction",
+            ),
+          );
+          if (!result.correct && fallback)
+            modal.append(el("p", `${COPY.readAloud}${result.correction}`, "notice"));
+        }
+        if (retryOffered)
           modal.append(
             decorated(
               COPY.retry,
@@ -546,8 +555,17 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
         modal.append(
           button(
             "繼續",
-            () => send({ type: "dismissCastResult" }),
-            "secondary",
+            () => {
+              if (retryOffered) {
+                revealedResultId = result.promptId;
+                live.textContent = result.correction;
+                render();
+                say(null, result.correction);
+                root.querySelector<HTMLButtonElement>(".result-continue")
+                  ?.focus({ preventScroll: true });
+              } else send({ type: "dismissCastResult" });
+            },
+            "secondary result-continue",
           ),
         );
       } else if (run.prompt) {
@@ -622,7 +640,24 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
             ),
           );
         } else {
-          answer.append(el("p", p.question, "question"));
+          const question = el("p", p.question, "question");
+          const count = p.question.match(
+            /^(\p{Extended_Pictographic}\uFE0F?)\1{10,19}(?=\s)/u,
+          );
+          if (count) {
+            const icons = Array<string>(count[0].length / count[1]!.length)
+              .fill(count[1]!);
+            question.classList.add("count-question");
+            question.setAttribute("aria-label", p.question);
+            question.replaceChildren();
+            const grid = el("span", "", "count-icons");
+            for (const icon of icons) grid.append(el("span", icon, "count-icon"));
+            question.append(
+              grid,
+              el("span", p.question.slice(count[0].length), "count-text"),
+            );
+          }
+          answer.append(question);
           const choices = el("div", "", "choices");
           for (const choice of p.choices)
             choices.append(
@@ -827,7 +862,11 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
             : "",
       )
       .join("，");
-    live.textContent = t.state.run.castResult?.correction ?? feedback ?? "";
+    const result = t.state.run.castResult;
+    if (!result) revealedResultId = "";
+    live.textContent = result && offersRetry(result)
+      ? "再數數看"
+      : result?.correction ?? feedback ?? "";
     render();
     const p = t.state.run.prompt;
     const correction = t.events.find(
@@ -843,12 +882,18 @@ export function mountApp(root: HTMLElement, engine: Engine): () => void {
     }
     if (!p) lastPrompt = "";
     if (correction?.type === "castResolved")
-      say(null, correction.result.correction);
+      say(null, offersRetry(correction.result)
+        ? "再數數看" : correction.result.correction);
   });
   persistSave(browserStorage(), engine.getState());
   render();
   const initialPrompt = engine.getState().run.prompt;
-  if (initialPrompt) {
+  const initialResult = engine.getState().run.castResult;
+  if (initialResult && offersRetry(initialResult)) {
+    lastPrompt = initialPrompt?.id ?? "";
+    live.textContent = "再數數看";
+    say(null, "再數數看");
+  } else if (initialPrompt) {
     lastPrompt = initialPrompt.id;
     say(initialPrompt.audioId, initialPrompt.speechText);
   }

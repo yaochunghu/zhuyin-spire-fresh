@@ -1287,3 +1287,20 @@ html[data-pencil="on"] .pencil-trace {
 .earned > .keepsake {
   flex-shrink: 0;
 }
+
+.count-icons {
+  display: grid;
+  grid-template-columns: repeat(5, 1.2em);
+  justify-content: center;
+  gap: 0.08em 0.12em;
+  line-height: 1.2;
+}
+.count-icon:nth-child(n + 11):nth-child(-n + 15) {
+  margin-top: 0.4em;
+}
+.count-text {
+  display: block;
+  line-height: 1.2;
+  margin-top: 0.2em;
+  white-space: nowrap;
+}
