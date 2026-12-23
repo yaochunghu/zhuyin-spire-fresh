@@ -1,0 +1,11 @@
+import { createFakeEngine } from '../../src/fixtures/fakeEngine';
+import { createFixture, createPromptFixture } from '../../src/fixtures/game';
+import { mountApp } from '../../src/ui/app';
+import type { HeroId, Phase } from '../../src/types';
+const params = new URLSearchParams(location.search);
+const hero = (params.get('hero') ?? 'echoMage') as HeroId;
+const phase = (params.get('phase') ?? 'title') as Phase;
+const state = createFixture(phase, hero);
+if (params.has('prompt')) state.run.prompt = createPromptFixture(hero);
+if (params.has('faint')) state.run.ending = 'faint';
+mountApp(document.querySelector('#app')!, createFakeEngine({save:{format:'zhuyin-spire-slice',version:1,game:state}}));
