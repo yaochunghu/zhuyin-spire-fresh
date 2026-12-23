@@ -1,3 +1,14 @@
-// Agent A replaces this entry point with the 200-seed, two-hero simulation.
-console.log('Foundation only: combat simulation is pending engine implementation.');
-process.exitCode = 1;
+import { createServer } from 'vite';
+// Vite supplies the same TypeScript/JSON module loading used by the app; no extra runtime dependency.
+const server = await createServer({ server: { middlewareMode: true }, appType: 'custom', logLevel: 'error' });
+try {
+  const { runSimulation } = await server.ssrLoadModule('/src/engine/simulation.ts');
+  const started = performance.now();
+  console.log(runSimulation());
+  console.log(`Runtime: ${((performance.now() - started) / 1000).toFixed(1)} seconds.`);
+} catch (error) {
+  console.error(error);
+  process.exitCode = 1;
+} finally {
+  await server.close();
+}
